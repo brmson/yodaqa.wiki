@@ -12,7 +12,23 @@ That is where the work is to date. I plan to edit this as I proceed.
 Known to do:
 * The file cz.brmlab.yodaqa.pipeline.YodaQA has a line of code (49) with a hard-coded reference to a specific Solr server: that line really needs, for example, to reference a Solr at localhost or some local server.  In the long run, it will be useful to create some sort of properties file for YodaQA where those hard-coded values can be configured.
 
-* It remains to be discovered how to use gradlew,bat inside Eclipse for the various runtime chores.
+* It remains to be discovered how to use gradlew.bat inside Eclipse for the various runtime chores.
+
+20150127 Update<br/>
+gradlew.bat --gui boots a nice user interface.
+
+What I am learning is that it's possible to use Eclipse, configured as a gradle project, to edit files and so forth, but not to build and exercise YodaQA. Instead, leave that to gradlew.bat. I am learning that, to rebuild the project, the command "clean" may not be enough; I ended up searching for places in the entire Eclipse build where source code created by gradle might exist and remove it. Following that, the system seems to build and perform as suggested in the main ReadMe.
+
+At this time, I am building the English Wikipedia files per instructions. Since this is a Windows project, thus far, Cygwin is serving well.
+
+Also, I made the shift from Solr 3.6 to Solr 4.5.1, which required changes to build.gradle, and which required two additional changes:
+* Recent Solr platforms now use the restlett platform which is not available in maven repos except their own. To work around that, I added mavenLocal() to the build.gradle repositories.
+* The file cz.brmlab.yodaqa.provider.solr.Solr.java, the method  createEmbeddedSolrServer  makes use of CoreContainer which has been changed; there is no Initializer class. The solution has been (though only partially tested -- it compiles and runs, but without data, there is no way to know it works) to use the constructor: new CoreContainer(<string>).  It is not at all clear this is a solution, since <string> points to the Solr installation, which cannot be correct for remote installations. I expect to continue exploring this issue.
+
+One additional change:
+* The class cz.brmlab.yodaqa.pipeline.YodaQA has a hard-wired URL for Solr. That must be changed to suit particular installations. For now, I changed it to <localhost>
+
+It will be useful to create some kind of runtime properties file which includes the URL for Solr. This might turn out to be non-trivial if SolrCloud is used.
 
 20150126 Update<br/>
 gradlew.bat build calls for the JDK javac code, whereas Eclipse uses its own internal compiler, which gradle knows nothing about. I am finding that one cannot tell Eclipse to use the JDK since it will then rely on the JRE found in the JDK install directory. It appears that gradlew.bat must be run from a console outside Eclipse.
