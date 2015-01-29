@@ -14,6 +14,12 @@ Known to do:
 
 * It remains to be discovered how to use gradlew.bat inside Eclipse for the various runtime chores.
 
+20140128 Update<br/>
+I was able to use Cygwin to create a directory enwiki-text and fill it with bz2 files from a Wikipedia dump. But, I was unable to coax the script extracted2xml.sh to work, so I wrote a tiny Java platform that did the trick. Its listing is here:
+[https://gist.github.com/KnowledgeGarden/90cecd04d0de14809253](https://gist.github.com/KnowledgeGarden/90cecd04d0de14809253)
+
+Next up: see if Solr will read the monster file it wrote.
+
 20150127 Update<br/>
 gradlew.bat --gui boots a nice user interface.
 
