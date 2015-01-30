@@ -14,6 +14,16 @@ Known to do:
 
 * It remains to be discovered how to use gradlew.bat inside Eclipse for the various runtime chores.
 
+20150130 Update<br/>
+Very interesting issues.
+* At the moment, bringing up Solr 4.5.1 has been problematic, so I finally downloaded 3.6.0 and am using the repo's /enwiki/ directory in its fullness. 
+* There's a kind of ambiguity going on. The repo's /enwiki/ directory includes solr.xml as does /example/solr/; couple that with the belief that you the directive -D.solr.solr.home=enwiki should indicate that /enwiki goes in /example/solr/enwiki, and not elsewhere, there are some problems. First, removing solr.xml from /solr doesn't change anything, but the system will not boot. Cannot make a core.
+* Remove solr.xml from /solr/enwiki/ and you now have problems finding solrconfig.xml: SEVERE: java.lang.RuntimeException: Can't find resource 'solrconfig.xml' in classpath or 'enwiki\.\conf/'
+It's looking in enwiki/conf rather than enwiki/collection1/conf
+* Suppose we take the idea that solr.xml in /enwiki means that's a root itself. Just as /solr/solr.xml exists, we now have /enwiki/solr.xml; so, why not move /enwiki outside /solr and try again. Doesn't work. So, for experiment's sake, we try -Dsolr.enwiki.home=enwiki, and that boots, but it will not perform the dataimport, even with the giant enwiki-text.xml file where it belongs. Get a "not found" error.
+
+There remains much work to do...
+
 20140128 Update<br/>
 I was able to use Cygwin to create a directory enwiki-text and fill it with bz2 files from a Wikipedia dump. But, I was unable to coax the script extracted2xml.sh to work, so I wrote a tiny Java platform that did the trick. Its listing is here:
 [https://gist.github.com/KnowledgeGarden/90cecd04d0de14809253](https://gist.github.com/KnowledgeGarden/90cecd04d0de14809253)
