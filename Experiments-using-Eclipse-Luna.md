@@ -14,6 +14,15 @@ Known to do:
 
 * It remains to be discovered how to use gradlew.bat inside Eclipse for the various runtime chores.
 
+20150202 Update -- It's Running!<br/>
+I got it running now by doing the following:
+* Update the gist https://gist.github.com/KnowledgeGarden/90cecd04d0de14809253 to properly wrap imported Wikipedia documents, followed by reimporting enwiki-text.xml
+* Start over with a fresh download of the recently-updated YodaQA repo
+* Modify just one file YodaQA to reflect "localhost" for Solr
+* Import enwiki-text.xml into Solr: Start with Solr 4.6.0. Install the repo's "/enwiki" directory into <solrinstalldirectory/examples/enwiki . Add enwiki-text.xml to that directory. I created a batch file which uses the command line suggested by the YodaQA readme, but giving Solr a 4gb heap, then boot with the browser URL given in the readme. That took just over an hour.
+* gradlew.bat build  to build the system
+* gradlew.bat run -q to run it and start asking questions
+
 20150130 Update<br/>
 Very interesting issues.
 * At the moment, bringing up Solr 4.5.1 has been problematic, so I finally downloaded 3.6.0 and am using the repo's /enwiki/ directory in its fullness. 
@@ -24,7 +33,7 @@ It's looking in enwiki/conf rather than enwiki/collection1/conf
 
 There remains much work to do...
 
-20140128 Update<br/>
+20150128 Update<br/>
 I was able to use Cygwin to create a directory enwiki-text and fill it with bz2 files from a Wikipedia dump. But, I was unable to coax the script extracted2xml.sh to work, so I wrote a tiny Java platform that did the trick. Its listing is here:
 [https://gist.github.com/KnowledgeGarden/90cecd04d0de14809253](https://gist.github.com/KnowledgeGarden/90cecd04d0de14809253)
 
