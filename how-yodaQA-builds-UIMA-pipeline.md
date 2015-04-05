@@ -1,0 +1,7 @@
+![yodaQA: High level view](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/how-yodaQA-builds-pipeline_Page_1.jpg)
+![yodaQA: Build pipeline](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/how-yodaQA-builds-pipeline_Page_2.jpg)
+![yodaQA: Build pipeline: questionAnalysis, answerAnalysis](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/how-yodaQA-builds-pipeline_Page_3.jpg)
+![yodaQA: Build pipeline: answerProducer](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/how-yodaQA-builds-pipeline_Page_4.jpg)
+![yodaQA: Build pipeline: solrFull](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/how-yodaQA-builds-pipeline_Page_5.jpg)
+![yodaQA: Build pipeline: answerScoring, answerEvidencing](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/how-yodaQA-builds-pipeline_Page_6.jpg)
+![yodaQA: Build pipeline: Train and Test models](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/how-yodaQA-builds-pipeline_Page_7.jpg)
