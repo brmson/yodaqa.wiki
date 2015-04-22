@@ -1,0 +1,8 @@
+![YodaQA: A Modular Question Answering System Pipeline, Page 1](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/Petr-Baudis-Poster-2015-Prague-May-14_Page_1.jpg)
+![YodaQA: A Modular Question Answering System Pipeline, Page 2](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/Petr-Baudis-Poster-2015-Prague-May-14_Page_2.jpg)
+![YodaQA: A Modular Question Answering System Pipeline, Page 3](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/Petr-Baudis-Poster-2015-Prague-May-14_Page_3.jpg)
+![YodaQA: A Modular Question Answering System Pipeline, Page 4](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/Petr-Baudis-Poster-2015-Prague-May-14_Page_4.jpg)
+![YodaQA: A Modular Question Answering System Pipeline, Page 5](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/Petr-Baudis-Poster-2015-Prague-May-14_Page_5.jpg)
+![YodaQA: A Modular Question Answering System Pipeline, Page 6](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/Petr-Baudis-Poster-2015-Prague-May-14_Page_6.jpg)
+![YodaQA: A Modular Question Answering System Pipeline, Page 7](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/Petr-Baudis-Poster-2015-Prague-May-14_Page_7.jpg)
+![YodaQA: A Modular Question Answering System Pipeline, Page 8](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/Petr-Baudis-Poster-2015-Prague-May-14_Page_8.jpg)
