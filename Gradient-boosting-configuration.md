@@ -1,3 +1,5 @@
+As of July 1, we are using logistic regression for scoring candidate answers, but in the f/dectree branch we are experimenting with decision forests trained using sklearn's GradientBoosting algorithm.
+
 ### First
 Parameters: n_estimators=200,max_depth=2,min_samples_split=10,min_samples_leaf=5,max_features='sqrt',exclude=['\!.*'].pkl
 
