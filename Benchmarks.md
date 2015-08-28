@@ -4,7 +4,8 @@ To keep the size of this page in check,
 we remove obsolete measurements (either abandoned
 
 Each dataset has train and test splits.  Our primary comparison factor
-is **IR Recall (IRR)** and **Mean Reciprocal Rank (MRR)** on the test split.
+is **AP Recall (APR)** and **Mean Reciprocal Rank (MRR)** on the test split
+(see below).
 (When talking to outsiders, accuracy-at-one is the easiest measure to use,
 but it is much more noisy than MRR, so it's brittle for day-to-day evaluation.)
 Unless otherwise specified,
@@ -61,12 +62,16 @@ typicaly senselessly overfit).
 
 The format of each line is:
 
-	dataset-split commit  commitdate Commit message          ans/irr/tot ACC1%/ IRR% mrr 0.mrr avgtime xyz
+	dataset-split commit  commitdate Commit message          ans/irr/tot ACC1%/ APR% mrr 0.mrr avgtime xyz
 
 *ans* and *ACC1* is the accuracy-at-one --- number (and percentage)
-of questions where the top answer is correct.  *IRR* is Information
-Retrieval Recall, i.e. number of questions where the correct answer
+of questions where the top answer is correct.
+*APR* is Answer Production Recall,
+i.e. number of questions where the correct answer
 is generated as a hypothesis.
+*MRR* is the mean of reciprocial rank over all questions; a question
+with top answer correct will have RR=1, a question with second answer
+correct will have RR=0.5, etc.
 Ignore the avgtime, it's currently garbage, unfortunately.
 
 
@@ -77,7 +82,7 @@ Baselines
 
 We use the **master** branch to measure TREC-based QA.
 
-**v1.0** (the first YodaQA paper) --- curated IRR **79.3%**, MRR **0.420**:
+**v1.0** (the first YodaQA paper) --- curated APR **79.3%**, MRR **0.420**:
 
 	curated-test  0ae3b79 2015-04-14 Merge branch 'master... 137/292/430 31.9%/67.9% mrr 0.413 avgtime 6767.419
 	curated-test u0ae3b79 2015-04-14 Merge branch 'master... 139/341/430 32.3%/79.3% mrr 0.420 avgtime 6549.246
@@ -89,7 +94,7 @@ We use the **master** branch to measure TREC-based QA.
 	trecnew-raw-      ovt 2015-04-14 Merge branch 'master... 112/278/447 25.1%/62.2% mrr 0.323 avgtime 6056.471
 	trecnew-raw-      ovt 2015-04-14 Merge branch 'master... 112/237/447 25.1%/53.0% mrr 0.326 avgtime 6159.455
 
-**v1.1** without decision forest and label-lookup --- curated IRR **79.3%**, MRR **0.436**; large2180 IRR **76.5%**, MRR **0.399**:
+**v1.1** without decision forest and label-lookup --- curated APR **79.3%**, MRR **0.436**; large2180 APR **76.5%**, MRR **0.399**:
 
 	curated-test  20ab096 2015-07-28 Merge commit '0e52a1... 124/286/430 28.8%/66.5% mrr 0.386 avgtime 5522.054
 	curated-test u20ab096 2015-07-28 Merge commit '0e52a1... 150/341/430 34.9%/79.3% mrr 0.436 avgtime 5242.850
@@ -104,7 +109,7 @@ We use the **master** branch to measure TREC-based QA.
 	large2180-tr u20ab096 2015-07-28 Merge commit '0e52a1... 415/1058/1479 28.1%/71.5% mrr 0.366 avgtime 11938.729
 	large2180-tr v20ab096 2015-07-28 Merge commit '0e52a1... 408/905/1479 27.6%/61.2% mrr 0.367 avgtime 12385.858
 
-**v1.1** without decision forest, with label-lookup --- curated IRR **77.2%**, MRR **0.413**; large2180 IRR **74.8%**, MRR **0.399**:
+**v1.1** without decision forest, with label-lookup --- curated APR **77.2%**, MRR **0.413**; large2180 APR **74.8%**, MRR **0.399**:
 
 	curated-test  a6ee873 2015-08-21 Mark: label-lookup 1... 119/281/430 27.7%/65.3% mrr 0.372 avgtime 2388.535
 	curated-test ua6ee873 2015-08-21 Mark: label-lookup 1... 140/332/430 32.6%/77.2% mrr 0.413 avgtime 2170.687
@@ -155,7 +160,7 @@ or benchmark instructions yet --- for simplicity to keep the common
 approach for both TREC and WQ based scenarios.  We'll probably drop
 this soon, though.
 
-**v1.1** without decision forest and label-lookup --- moviesC IRR **72.1%**, MRR **0.499**:
+**v1.1** without decision forest and label-lookup --- moviesC APR **72.1%**, MRR **0.499**:
 
 	moviesC-test  fb80dc3 2015-08-20 data/eval/moviesC-*:... 92/157/233 39.5%/67.4% mrr 0.483 avgtime 842.395
 	moviesC-test ufb80dc3 2015-08-20 data/eval/moviesC-*:... 81/168/233 34.8%/72.1% mrr 0.449 avgtime 710.244
@@ -164,7 +169,7 @@ this soon, though.
 	moviesC-trai ufb80dc3 2015-08-20 data/eval/moviesC-*:... 185/379/542 34.1%/69.9% mrr 0.429 avgtime 1432.278
 	moviesC-trai vfb80dc3 2015-08-20 data/eval/moviesC-*:... 207/350/542 38.2%/64.6% mrr 0.466 avgtime 1588.147
 
-**v1.1** without decision forest, with label-lookup --- wq IRR **67.3%**, MRR **0.408**:
+**v1.1** without decision forest, with label-lookup --- wq APR **67.3%**, MRR **0.408**:
 
 	moviesC: TODO
 	wq-test-ovt-  0d660b4 2015-08-27 Merge remote-trackin... 730/1232/2032 35.9%/60.6% mrr 0.433 avgtime 3639.533
