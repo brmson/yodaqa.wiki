@@ -59,6 +59,14 @@ is the one with the commit prefixed by **u** as that's the initial
 pipeline stage (followup stages create user-friendly output, but
 typicaly senselessly overfit).
 
+The format of each line is:
+
+	dataset-split commit  commitdate Commit message          ans/irr/tot ACC1%/ IRR% mrr 0.mrr avgtime xyz
+
+*ans* and *ACC1* is the accuracy-at-one --- number (and percentage)
+of questions where the top answer is correct.  *IRR* is Information
+Retrieval Recall, i.e. number of questions where the correct answer
+is generated as a hypothesis.
 Ignore the avgtime, it's currently garbage, unfortunately.
 
 
@@ -143,7 +151,9 @@ out of curiosity) are denoted as ``+enwiki``.
 
 Also note that the pipeline phase1 (v- prefixed commits) actually
 seems non-overfitted here.  We didn't factor that into our reports
-or benchmark instructions yet.
+or benchmark instructions yet --- for simplicity to keep the common
+approach for both TREC and WQ based scenarios.  We'll probably drop
+this soon, though.
 
 **v1.1** without decision forest and label-lookup --- moviesC IRR **72.1%**, MRR **0.499**:
 
