@@ -160,7 +160,7 @@ on our decision forest.)
 
 ### WebQuestions-based baseline
 
-We primarily use the **d/movies-dt** branch for WebQuestions style
+We primarily use the **d/movies** branch for WebQuestions style
 questions - this branch has disabled enwiki as a data source since
 our primary motivation in the movies-based questions is QA just on
 structured knowledge bases.  Results that do include enwiki (just
@@ -172,7 +172,7 @@ or benchmark instructions yet --- for simplicity to keep the common
 approach for both TREC and WQ based scenarios.  We'll probably drop
 this soon, though.
 
-**v1.1** without decision forest and label-lookup --- moviesC APR **72.1%**, MRR **0.499**:
+**v1.1** without decision forest and label-lookup --- moviesC APR **72.1%**, MRR **0.449**:
 
 	moviesC-test  fb80dc3 2015-08-20 data/eval/moviesC-*:... 92/157/233 39.5%/67.4% mrr 0.483 avgtime 842.395
 	moviesC-test ufb80dc3 2015-08-20 data/eval/moviesC-*:... 81/168/233 34.8%/72.1% mrr 0.449 avgtime 710.244
@@ -181,9 +181,14 @@ this soon, though.
 	moviesC-trai ufb80dc3 2015-08-20 data/eval/moviesC-*:... 185/379/542 34.1%/69.9% mrr 0.429 avgtime 1432.278
 	moviesC-trai vfb80dc3 2015-08-20 data/eval/moviesC-*:... 207/350/542 38.2%/64.6% mrr 0.466 avgtime 1588.147
 
-**v1.1** without decision forest, with label-lookup --- wq APR **67.3%**, MRR **0.408**:
+**v1.1** without decision forest, with label-lookup --- moviesC APR **75.5%**, MRR **0.468**; wq APR **67.3%**, MRR **0.408**:
 
-	moviesC: TODO
+	moviesC-test  0d660b4 2015-08-27 Merge remote-trackin... 94/161/233 40.3%/69.1% mrr 0.490 avgtime 788.321
+	moviesC-test u0d660b4 2015-08-27 Merge remote-trackin... 86/176/233 36.9%/75.5% mrr 0.468 avgtime 656.824
+	moviesC-test v0d660b4 2015-08-27 Merge remote-trackin... 94/161/233 40.3%/69.1% mrr 0.497 avgtime 735.070
+	moviesC-trai  0d660b4 2015-08-27 Merge remote-trackin... 217/365/542 40.0%/67.3% mrr 0.487 avgtime 1417.650
+	moviesC-trai u0d660b4 2015-08-27 Merge remote-trackin... 185/399/542 34.1%/73.6% mrr 0.438 avgtime 1148.684
+	moviesC-trai v0d660b4 2015-08-27 Merge remote-trackin... 215/365/542 39.7%/67.3% mrr 0.482 avgtime 1315.276
 	wq-test-ovt-  0d660b4 2015-08-27 Merge remote-trackin... 730/1232/2032 35.9%/60.6% mrr 0.433 avgtime 3639.533
 	wq-test-ovt- u0d660b4 2015-08-27 Merge remote-trackin... 665/1368/2032 32.7%/67.3% mrr 0.408 avgtime 3095.558
 	wq-test-ovt- v0d660b4 2015-08-27 Merge remote-trackin... 728/1232/2032 35.8%/60.6% mrr 0.431 avgtime 3462.939
