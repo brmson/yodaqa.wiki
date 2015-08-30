@@ -65,7 +65,9 @@ The format of each line is:
 	dataset-split commit  commitdate Commit message          ans/irr/tot ACC1%/ APR% mrr 0.mrr avgtime xyz
 
 *ans* and *ACC1* is the accuracy-at-one --- number (and percentage)
-of questions where the top answer is correct.
+of questions where the top answer is correct
+(since we attempt to answer all questions, this would be precision@100
+in DeepQA parlance).
 *APR* is Answer Production Recall,
 i.e. number of questions where the correct answer
 is generated as a hypothesis.
