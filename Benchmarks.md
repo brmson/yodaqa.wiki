@@ -159,6 +159,38 @@ this soon, though.
 	wq-train-ovt v8795cd0 2015-08-27 Merge remote-trackin... 1673/2486/3778 44.3%/65.8% mrr 0.510 avgtime 22058.533
 
 
+Feature Experiments
+-------------------
+
+This section will be probably quite fluid.
+
+### PassFilter Aggregating All Search Results
+
+	curated-test  efcdf3e 2015-09-06 PassFilter comparato... 135/292/430 31.4%/67.9% mrr 0.409 avgtime 2882.092
+	curated-test uefcdf3e 2015-09-06 PassFilter comparato... 146/347/430 34.0%/80.7% mrr 0.431 avgtime 2602.012
+	curated-test vefcdf3e 2015-09-06 PassFilter comparato... 139/292/430 32.3%/67.9% mrr 0.413 avgtime 2810.312
+	curated-trai  efcdf3e 2015-09-06 PassFilter comparato... 312/317/430 72.6%/73.7% mrr 0.731 avgtime 3428.575
+	curated-trai uefcdf3e 2015-09-06 PassFilter comparato... 193/349/430 44.9%/81.2% mrr 0.535 avgtime 3063.320
+	curated-trai vefcdf3e 2015-09-06 PassFilter comparato... 281/317/430 65.3%/73.7% mrr 0.691 avgtime 3324.276
+	large2180-te  8c4c2b6 2015-09-07 AnswerScoreDecisionF... 231/455/694 33.3%/65.6% mrr 0.421 avgtime 4479.787
+	large2180-te u8c4c2b6 2015-09-07 AnswerScoreDecisionF... 215/538/694 31.0%/77.5% mrr 0.400 avgtime 4073.270
+	large2180-te v8c4c2b6 2015-09-07 AnswerScoreDecisionF... 233/455/694 33.6%/65.6% mrr 0.419 avgtime 4383.052
+	large2180-te uefcdf3e 2015-09-06 PassFilter comparato... 157/362/455 34.5%/79.6% mrr 0.426 avgtime 11.181
+	large2180-tr  efcdf3e 2015-09-06 PassFilter comparato... 736/933/1479 49.8%/63.1% mrr 0.552 avgtime 10803.541
+	large2180-tr uefcdf3e 2015-09-06 PassFilter comparato... 469/1093/1479 31.7%/73.9% mrr 0.398 avgtime 9807.870
+	large2180-tr vefcdf3e 2015-09-06 PassFilter comparato... 592/933/1479 40.0%/63.1% mrr 0.481 avgtime 10569.594
+
+Experiment with smaller number of filtered passages;
+overfitting issue?
+
+	curated-test  b977952 2015-09-06 PassFilter: 36 -> 18... 125/281/430 29.1%/65.3% mrr 0.391 avgtime 2116.870
+	curated-test ub977952 2015-09-06 PassFilter: 36 -> 18... 137/336/430 31.9%/78.1% mrr 0.413 avgtime 1890.348
+	curated-test vb977952 2015-09-06 PassFilter: 36 -> 18... 127/281/430 29.5%/65.3% mrr 0.397 avgtime 2068.418
+	curated-trai  b977952 2015-09-06 PassFilter: 36 -> 18... 309/316/430 71.9%/73.5% mrr 0.726 avgtime 2374.899
+	curated-trai ub977952 2015-09-06 PassFilter: 36 -> 18... 200/340/430 46.5%/79.1% mrr 0.547 avgtime 2088.684
+	curated-trai vb977952 2015-09-06 PassFilter: 36 -> 18... 278/316/430 64.7%/73.5% mrr 0.684 avgtime 2302.559
+
+
 Hold-out Experiments
 --------------------
 
