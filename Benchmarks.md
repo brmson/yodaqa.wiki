@@ -330,6 +330,34 @@ So the whole issue is that at some point, we had to retrain this
 and forgot.  It is too late to fix this for **v1.1**, so we will
 tag the retrained version as **v1.2** right after that.
 
+### v1.2 Merged passages Experiments
+
+**v1.2** PassageLogScore using word embedings --- curated APR **79.5%**, MRR **0.424**:
+
+	curated-test  3ca8dde 2015-09-07 PassageLogScore is n... 158/287/430 36.7%/66.7% mrr 0.443 avgtime 5583.548
+	curated-test u3ca8dde 2015-09-07 PassageLogScore is n... 149/342/430 34.7%/79.5% mrr 0.424 avgtime 5351.174
+	curated-test v3ca8dde 2015-09-07 PassageLogScore is n... 152/287/430 35.3%/66.7% mrr 0.437 avgtime 5523.453
+	curated-trai  3ca8dde 2015-09-07 PassageLogScore is n... 298/309/430 69.3%/71.9% mrr 0.705 avgtime 6067.949
+	curated-trai u3ca8dde 2015-09-07 PassageLogScore is n... 183/345/430 42.6%/80.2% mrr 0.506 avgtime 5771.900
+	curated-trai v3ca8dde 2015-09-07 PassageLogScore is n... 261/309/430 60.7%/71.9% mrr 0.656 avgtime 5987.042
+
+**v1.2** Same as above, using 18 wiki passages instead of 36 --- curated APR **76.3%**, MRR **0.409**:
+
+	curated-test  d8c1cdf 2015-09-09 Reverted to old pass... 141/288/430 32.8%/67.0% mrr 0.413 avgtime 4004.076
+	curated-test ud8c1cdf 2015-09-09 Reverted to old pass... 140/328/430 32.6%/76.3% mrr 0.409 avgtime 3800.090
+	curated-test vd8c1cdf 2015-09-09 Reverted to old pass... 145/288/430 33.7%/67.0% mrr 0.418 avgtime 3943.449
+	curated-trai  d8c1cdf 2015-09-09 Reverted to old pass... 293/305/430 68.1%/70.9% mrr 0.694 avgtime 4247.339
+	curated-trai ud8c1cdf 2015-09-09 Reverted to old pass... 169/334/430 39.3%/77.7% mrr 0.486 avgtime 3987.276
+	curated-trai vd8c1cdf 2015-09-09 Reverted to old pass... 260/305/430 60.5%/70.9% mrr 0.650 avgtime 4165.975
+
+**v1.2** 36 wiki passages, disabling 76 features with usages under 1% --- curated APR **79.5%**, MRR **0.399**:
+
+	curated-test  c98dfad 2015-09-10 Reverted to 36 wiki ... 142/280/430 33.0%/65.1% mrr 0.415 avgtime 5521.780
+	curated-test uc98dfad 2015-09-10 Reverted to 36 wiki ... 133/342/430 30.9%/79.5% mrr 0.399 avgtime 5289.513
+	curated-test vc98dfad 2015-09-10 Reverted to 36 wiki ... 136/280/430 31.6%/65.1% mrr 0.409 avgtime 5462.999
+	curated-trai  c98dfad 2015-09-10 Reverted to 36 wiki ... 251/313/430 58.4%/72.8% mrr 0.639 avgtime 6057.289
+	curated-trai uc98dfad 2015-09-10 Reverted to 36 wiki ... 163/345/430 37.9%/80.2% mrr 0.476 avgtime 5767.036
+	curated-trai vc98dfad 2015-09-10 Reverted to 36 wiki ... 261/313/430 60.7%/72.8% mrr 0.653 avgtime 5978.567
 
 ### v1.1 WebQuestions Hold-out Experiments
 
