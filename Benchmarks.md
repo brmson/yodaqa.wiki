@@ -30,6 +30,9 @@ and character, answerable primarily from Wikipedia:
     comparison with the "old" programs from the TREC challenges.
     We rarely use this dataset, just for some final benchmarks when writing papers.
 
+Raw measurements for various historical commits are available from
+http://pasky.or.cz/dev/brmson/yodaqa-eval/ ...
+
 The other family of datasets is originally based on WebQuestions,
 exhibiting more monotonous questions modelled around the Freebase
 knowledge base and always asking for entities (not for example for
@@ -47,6 +50,9 @@ numbers):
     other more complex questions, contain typos, etc.
     We also checked Google's performance on these (https://github.com/brmson/google-qa).
     *This is another of our current primary benchmarks.*
+
+Raw measurements for various historical commits are available from
+http://pasky.or.cz/dev/brmson/yodaqa-movies-eval/ ...
 
 
 Typically, our tests are done using ``data/eval/train-and-eval.sh``.
