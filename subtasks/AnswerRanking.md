@@ -21,7 +21,7 @@ Other Ideas
 More sophisticated ranking than pointwise, of course.
 
 Pairwise random forest ranker -
-[http://ad-publications.informatik.uni-freiburg.de/freebase-qa.pdf](Bast, Haussmann: More accurate question answering on freebase (2015)).
+[Bast, Haussmann: More accurate question answering on freebase (2015)](http://ad-publications.informatik.uni-freiburg.de/freebase-qa.pdf).
 
 TODO CMU ranking work on OpenEphyra
 

@@ -39,7 +39,7 @@ are not searched again.
 
 The fuzzy search does not do exhaustive edit distance, just sorted list
 approximation.  In general, this baseline is inspired by
-[http://www.aclweb.org/anthology/N15-3014](Yao: Lean question answering over freebase from scratch (2015)).
+[Yao: Lean question answering over freebase from scratch (2015)](http://www.aclweb.org/anthology/N15-3014).
 
 Code references: CluesToConcepts, DBpediaTitles, label-lookup.
 
@@ -95,7 +95,7 @@ relation extraction to predicate-argument structure (PAS); arguments
 are entities.  Unclear how disambiguation is done.
 
 **STAGG:** (2015 state-of-art on WebQuestions) Uses S-MART, proprietary
-NER/NED by Microsoft.  FIXME: Check with the [http://research.microsoft.com/en-us/um/people/minchang/](primary author)
+NER/NED by Microsoft.  FIXME: Check with the [primary author](http://research.microsoft.com/en-us/um/people/minchang/)
 about open
 source version, Kun Xu (Xser) suggests it was planned to be available.
 http://www.cc.gatech.edu/~yyang319/download/yang-acl-2015.pdf

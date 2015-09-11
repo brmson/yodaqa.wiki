@@ -30,7 +30,7 @@ Second, we produce answers from specific (fixed-label) relation paths.
 So, vocabulary is fixed; template subgraph is just a 1 or 2 entity path.
 Logistic regression based multi-label classifier based on (few) lexical
 question features.
-Based on [http://www.aclweb.org/anthology/N15-3014](Yao: Lean question answering over freebase from scratch (2015)).
+Based on [Yao: Lean question answering over freebase from scratch (2015)](http://www.aclweb.org/anthology/N15-3014).
 
 Investigated Alternatives
 -------------------------
@@ -58,14 +58,14 @@ This is enough to get huge WebQuestions coverage, apparently.
 Other Ideas
 -----------
 
-Many systems use semantic parsing first to produce a [QuestionAnalysis](logical form),
+Many systems use semantic parsing first to produce a [logical form](QuestionAnalysis),
 then learn rules that convert this logical form to a SPARQL query.
 Often, this SPARQL query is fixed to be essentially just a subgraph
 template like we do, e.g. the QALD5 winner Xser (the FBGraph
 subgraphs).
 
 Another subgraph template matching approach is
-[http://ad-publications.informatik.uni-freiburg.de/freebase-qa.pdf](Bast, Haussmann: More accurate question answering on freebase (2015)).
+[Bast, Haussmann: More accurate question answering on freebase (2015)](http://ad-publications.informatik.uni-freiburg.de/freebase-qa.pdf).
 It matches the FBGraph subgraphs.  Answers are produced aggressively,
 and for vocabulary, it measures
 Freebase relation(s) alignment with the question - number
