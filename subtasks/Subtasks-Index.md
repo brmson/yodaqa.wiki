@@ -12,17 +12,17 @@ to a particular architecture.  We focus on the **movies** task
 in the subtask analysis at first; this e.g. means no unstructured
 data processing.
 
-[Question Analysis](QuestionAnalysis) - how to analyze the question
+[Question Analysis](Question-Analysis) - how to analyze the question
 and how to internally represent it?
 
-[Entity Linking](EntityLinking) - a particular question analysis
+[Entity Linking](Entity-Linking) - a particular question analysis
 aspect that deserves special attention due to its difficulty
 and importance.
 
-[Movies Knowledge Base](KBMovies) - we do IR on top of this; does
+[Movies Knowledge Base](KB-Movies) - we do IR on top of this; does
 it have all we need, the way we need it?
 
-[Knowledge Base Relations](KBRelations) - how to query the knowledge
+[Knowledge Base Relations](KB-Relations) - how to query the knowledge
 base and determine which data is *relevant*.
 
 Answer Evidencing
