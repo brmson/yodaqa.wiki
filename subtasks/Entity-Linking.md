@@ -90,15 +90,19 @@ We have a CRF implementation for answer production already anyway.
 Compared to many other systems, we can leverage deep parse data.
 This would help only with NER, not NED.
 
-**IBM Watson:** Statistical true-casing; custom deep parser (ESG) and
-relation extraction to predicate-argument structure (PAS); arguments
-are entities.  Unclear how disambiguation is done.
-
 **STAGG:** (2015 state-of-art on WebQuestions) Uses S-MART, proprietary
 NER/NED by Microsoft.  FIXME: Check with the [primary author](http://research.microsoft.com/en-us/um/people/minchang/)
 about open
 source version, Kun Xu (Xser) suggests it was planned to be available.
 http://www.cc.gatech.edu/~yyang319/download/yang-acl-2015.pdf
+
+**FOX:** http://fox-demo.aksw.org/#!/home open source framework for NER+NED.
+The demo is slow.  **AGDISTIS** for NED may be an option on its own.
+But a few informal tries were not convincing - wrong and slow.
+
+**IBM Watson:** Statistical true-casing; custom deep parser (ESG) and
+relation extraction to predicate-argument structure (PAS); arguments
+are entities.  Unclear how disambiguation is done.
 
 TODO clean up and sort links below.
 
