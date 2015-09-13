@@ -27,4 +27,4 @@ base and determine which data is *relevant*.
 
 Answer Evidencing
 
-Answer Ranking
+[Answer Ranking](Answer-Ranking)
