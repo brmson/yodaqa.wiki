@@ -23,9 +23,10 @@ Impact
 
 On v1.2, the impact of entity linking as measured on moviesC-concepts:
 
-	MRR for questions with exact match of concepts: 0.484126984127
-	MRR for questions with superfluous concepts:    0.313725490196
-	MRR for questions with missing concepts:        0.220588235294
+	MRR for questions with exact match of concepts: 0.593861785386
+	MRR for questions with superfluous concepts:    0.422891376295
+	MRR for questions with some concepts missing:   0.323527450722
+	MRR for questions with no concepts at all:      0.011142049163
 
 Baseline Approach [v1.2]
 ------------------------
