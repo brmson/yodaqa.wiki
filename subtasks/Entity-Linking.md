@@ -82,6 +82,20 @@ word embeddings (almost ready).  This should improve both NER and NED
 performance.  But we first need to verify no better openly available
 alternative exists.
 
+performance(''spotlight_performance.py'')
+
+	:: per-question statistics
+	exact match: 90 questions
+	partial_match: 270 questions
+	not found: 182 questions
+    	partial or exact match: 66.4206642066% questions
+    	precision 40.999%, recall 57.472%, F1 45.425%
+
+	:: per-entity statistics
+	precision: 406/767, 52.9335071708% 
+	recall: 406/72,1 56.3106796117% 
+	F1 54.570%
+
 Other Ideas
 -----------
 
