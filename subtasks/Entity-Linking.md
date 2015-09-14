@@ -23,10 +23,13 @@ Impact
 
 On v1.2, the impact of entity linking as measured on moviesC-concepts:
 
-	MRR for questions with exact match of concepts: 0.621576568838
-	MRR for questions with superfluous concepts:    0.511670811589
-	MRR for questions with some concepts missing:   0.427341227232
-	MRR for questions with no concepts at all:      0.007015343451
+	:: answer MRR per entity error type (wΔ is MRR drop against correct weighted by question proportion)
+	MRR for questions with exact match of concepts: 0.622
+	MRR for questions with superfluous concepts:    0.512 (wΔ 0.023)
+	MRR for questions with missing concepts:        0.427 (wΔ 0.019)
+	MRR for questions with no concepts at all:      0.007 (wΔ 0.058)
+	total MRR: 0.521
+
 
 Baseline Approach [v1.2]
 ------------------------
@@ -46,19 +49,17 @@ Code references: CluesToConcepts, DBpediaTitles, label-lookup.
 
 Performance (``concept_linking_performance.py``):
 
-	:: per-question statistics (macro measures)
-	exact match: 324 questions
-	partial_match: 167 questions
-	not found: 51 questions
-	partial or exact match: 90.59040590405904% questions
+	:: per-question statistics (macro measure)
+	exact match: 324 questions (59.779%)
+	partial_match (extra): 113 questions (20.849%)
+	partial_match (missing): 54 questions (9.963%)
+	not found: 51 questions (9.410%)
 	precision 68.144%, recall 86.285%, F1 70.291%
 
-	:: per-entity statistics (micro measures)
-	precision: 619/2890, 21.418685121107266% 
-	recall: 619/721, 85.85298196948682% 
+	:: per-entity statistics (micro measure)
+	precision: 619/2890, 21.419% 
+	recall: 619/721, 85.853% 
 	F1 34.284%
-
-The recall is indicative of 
 
 Investigated Alternatives
 -------------------------
