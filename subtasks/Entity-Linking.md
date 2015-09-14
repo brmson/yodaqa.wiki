@@ -88,8 +88,8 @@ performance(''spotlight_performance.py'')
 	exact match: 90 questions
 	partial_match: 270 questions
 	not found: 182 questions
-    	partial or exact match: 66.4206642066% questions
-    	precision 40.999%, recall 57.472%, F1 45.425%
+	partial or exact match: 66.4206642066% questions
+	precision 40.999%, recall 57.472%, F1 45.425%
 
 	:: per-entity statistics
 	precision: 406/767, 52.9335071708% 
