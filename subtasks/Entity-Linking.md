@@ -106,10 +106,12 @@ We have a CRF implementation for answer production already anyway.
 Compared to many other systems, we can leverage deep parse data.
 This would help only with NER, not NED.
 
+Extra set of entity labels: The CrossWikis dataset.  (As used in Bast
+and Haussmann, 2015.)  Also includes some relevance prediction.
+ClueWeb as processed by Google (ibid.) also contains popularity info.
+
 **STAGG:** (2015 state-of-art on WebQuestions) Uses S-MART, proprietary
-NER/NED by Microsoft.  FIXME: Check with the [primary author](http://research.microsoft.com/en-us/um/people/minchang/)
-about open
-source version, Kun Xu (Xser) suggests it was planned to be available.
+NER/NED by Microsoft.  Not open source.
 http://www.cc.gatech.edu/~yyang319/download/yang-acl-2015.pdf
 
 **FOX:** http://fox-demo.aksw.org/#!/home open source framework for NER+NED.
