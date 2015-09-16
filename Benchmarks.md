@@ -219,7 +219,7 @@ overfitting issue? Nope.
 	curated-trai ub977952 2015-09-06 PassFilter: 36 -> 18... 200/340/430 46.5%/79.1% mrr 0.547 avgtime 2088.684
 	curated-trai vb977952 2015-09-06 PassFilter: 36 -> 18... 278/316/430 64.7%/73.5% mrr 0.684 avgtime 2302.559
 
-PassageLogScore using word embedings; 36 wiki passages --- curated APR **79.5%**, MRR **0.424**:
+PassageLogScore using word embedings (f/sentence-selection branch); 36 wiki passages --- curated APR **79.5%**, MRR **0.424**:
 
 	curated-test  3ca8dde 2015-09-07 PassageLogScore is n... 158/287/430 36.7%/66.7% mrr 0.443 avgtime 5583.548
 	curated-test u3ca8dde 2015-09-07 PassageLogScore is n... 149/342/430 34.7%/79.5% mrr 0.424 avgtime 5351.174
@@ -245,6 +245,17 @@ Word embeddings, 36 wiki passages, disabling 76 features with usages under 1% --
 	curated-trai  c98dfad 2015-09-10 Reverted to 36 wiki ... 251/313/430 58.4%/72.8% mrr 0.639 avgtime 6057.289
 	curated-trai uc98dfad 2015-09-10 Reverted to 36 wiki ... 163/345/430 37.9%/80.2% mrr 0.476 avgtime 5767.036
 	curated-trai vc98dfad 2015-09-10 Reverted to 36 wiki ... 261/313/430 60.7%/72.8% mrr 0.653 avgtime 5978.567
+
+(Word embeddings based selection without passages merged across results was tested long in the past, also didn't work well.)
+
+**Conclusion:** This does not work in two aspects:
+
+  * Merged set of passages across results is worse than considering
+    top N passages of each result.
+
+  * Selection based on word embeddings does not work well in the
+    end-to-end system even though it should work well based on
+    task-specific MRR measurements.
 
 ### v1.2 Property Selection Experiments
 
