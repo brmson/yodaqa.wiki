@@ -234,7 +234,13 @@ Word embeddings, 36 wiki passages, disabling 76 features with usages under 1% --
 
 curated: no improvement (TODO paste results)
 
-moviesC: MRR 0.515 (TODO paste)
+moviesC: MRR 0.515
+	moviesC-test  3f30645 2015-09-15 Merge branch 'f/prop... 101/167/233 43.3%/71.7% mrr 0.514 avgtime 25277.966
+	moviesC-test u3f30645 2015-09-15 Merge branch 'f/prop... 103/176/233 44.2%/75.5% mrr 0.515 avgtime 25162.328
+	moviesC-test v3f30645 2015-09-15 Merge branch 'f/prop... 102/167/233 43.8%/71.7% mrr 0.515 avgtime 25234.205
+	moviesC-trai  3f30645 2015-09-15 Merge branch 'f/prop... 325/385/542 60.0%/71.0% mrr 0.638 avgtime 2096.183
+	moviesC-trai u3f30645 2015-09-15 Merge branch 'f/prop... 246/394/542 45.4%/72.7% mrr 0.532 avgtime 1838.907
+	moviesC-trai v3f30645 2015-09-15 Merge branch 'f/prop... 292/385/542 53.9%/71.0% mrr 0.603 avgtime 1994.927
 
 Mb model trained on moviesC, then ran on WebQuestions --- MRR 0.435
 
