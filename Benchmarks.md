@@ -230,6 +230,21 @@ Word embeddings, 36 wiki passages, disabling 76 features with usages under 1% --
 	curated-trai uc98dfad 2015-09-10 Reverted to 36 wiki ... 163/345/430 37.9%/80.2% mrr 0.476 avgtime 5767.036
 	curated-trai vc98dfad 2015-09-10 Reverted to 36 wiki ... 261/313/430 60.7%/72.8% mrr 0.653 avgtime 5978.567
 
+### v1.2 Property Selection Experiments
+
+curated: no improvement (TODO paste results)
+
+moviesC: MRR 0.515 (TODO paste)
+
+Mb model trained on moviesC, then ran on WebQuestions --- MRR 0.435
+
+	wq-test-ovt-  56ac456 2015-09-15 Merge branch 'd/movi... 778/1263/2032 38.3%/62.2% mrr 0.454 avgtime 3505.503
+	wq-test-ovt- u56ac456 2015-09-15 Merge branch 'd/movi... 726/1370/2032 35.7%/67.4% mrr 0.435 avgtime 2916.577
+	wq-test-ovt- v56ac456 2015-09-15 Merge branch 'd/movi... 752/1263/2032 37.0%/62.2% mrr 0.448 avgtime 3314.940
+	wq-train-ovt  56ac456 2015-09-15 Merge branch 'd/movi... 1717/2513/3778 45.4%/66.5% mrr 0.527 avgtime 8569.820
+	wq-train-ovt u56ac456 2015-09-15 Merge branch 'd/movi... 1551/2659/3778 41.1%/70.4% mrr 0.484 avgtime 7009.700
+	wq-train-ovt v56ac456 2015-09-15 Merge branch 'd/movi... 1647/2513/3778 43.6%/66.5% mrr 0.510 avgtime 8036.847
+
 
 Hold-out Experiments
 --------------------
