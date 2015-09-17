@@ -259,7 +259,7 @@ Word embeddings, 36 wiki passages, disabling 76 features with usages under 1% --
 
 ### v1.2 Property Selection Experiments
 
-curated: no improvement 
+Mb model trained on curated: no improvement
 
 	curated-test  1ed44e4 2015-09-16 descriptions made cl... 140/282/430 32.6%/65.6% mrr 0.406 avgtime 3992.203
 	curated-test u1ed44e4 2015-09-16 descriptions made cl... 144/329/430 33.5%/76.5% mrr 0.416 avgtime 3792.961
@@ -282,6 +282,16 @@ Mb model trained on moviesC --- on moviesC, MRR **0.515**; on WebQuestions, MRR 
 	wq-train-ovt  56ac456 2015-09-15 Merge branch 'd/movi... 1717/2513/3778 45.4%/66.5% mrr 0.527 avgtime 8569.820
 	wq-train-ovt u56ac456 2015-09-15 Merge branch 'd/movi... 1551/2659/3778 41.1%/70.4% mrr 0.484 avgtime 7009.700
 	wq-train-ovt v56ac456 2015-09-15 Merge branch 'd/movi... 1647/2513/3778 43.6%/66.5% mrr 0.510 avgtime 8036.847
+
+Mb model trained on moviesC; retrained by pasky with latest version:
+
+	moviesC-test  012f889 2015-09-17 Mbprop.txt: Retrain ... 105/166/233 45.1%/71.2% mrr 0.520 avgtime 1902.403
+	moviesC-test u012f889 2015-09-17 Mbprop.txt: Retrain ... 105/176/233 45.1%/75.5% mrr 0.522 avgtime 1755.262
+	moviesC-test v012f889 2015-09-17 Mbprop.txt: Retrain ... 101/166/233 43.3%/71.2% mrr 0.516 avgtime 1845.850
+	moviesC-trai  012f889 2015-09-17 Mbprop.txt: Retrain ... 326/389/542 60.1%/71.8% mrr 0.645 avgtime 2065.050
+	moviesC-trai u012f889 2015-09-17 Mbprop.txt: Retrain ... 252/399/542 46.5%/73.6% mrr 0.544 avgtime 1744.837
+	moviesC-trai v012f889 2015-09-17 Mbprop.txt: Retrain ... 286/389/542 52.8%/71.8% mrr 0.598 avgtime 1941.225
+
 
 
 Hold-out Experiments
