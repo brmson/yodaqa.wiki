@@ -259,7 +259,14 @@ Word embeddings, 36 wiki passages, disabling 76 features with usages under 1% --
 
 ### v1.2 Property Selection Experiments
 
-curated: no improvement (TODO paste results)
+curated: no improvement 
+
+	curated-test  1ed44e4 2015-09-16 descriptions made cl... 140/282/430 32.6%/65.6% mrr 0.406 avgtime 3992.203
+	curated-test u1ed44e4 2015-09-16 descriptions made cl... 144/329/430 33.5%/76.5% mrr 0.416 avgtime 3792.961
+	curated-test v1ed44e4 2015-09-16 descriptions made cl... 138/282/430 32.1%/65.6% mrr 0.415 avgtime 3932.634
+	curated-trai  1ed44e4 2015-09-16 descriptions made cl... 296/301/430 68.8%/70.0% mrr 0.693 avgtime 4307.725
+	curated-trai u1ed44e4 2015-09-16 descriptions made cl... 171/332/430 39.8%/77.2% mrr 0.489 avgtime 4052.422
+	curated-trai v1ed44e4 2015-09-16 descriptions made cl... 264/301/430 61.4%/70.0% mrr 0.652 avgtime 4225.322
 
 Mb model trained on moviesC --- on moviesC, MRR **0.515**; on WebQuestions, MRR **0.435**:
 
