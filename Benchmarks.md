@@ -90,7 +90,7 @@ Baselines
 
 We use the **master** branch to measure TREC-based QA.
 
-**v1.2** --- curated APR **72.%**, MRR **0.439**; large2180 APR **74.8%**, MRR **0.411**:
+**v1.2** --- curated APR **77.2%**, MRR **0.439**; large2180 APR **74.8%**, MRR **0.411**:
 
 	curated-test  0296763 2015-08-30 data/ml/biocrf/model... 146/287/430 34.0%/66.7% mrr 0.431 avgtime 2392.096
 	curated-test u0296763 2015-08-30 data/ml/biocrf/model... 152/332/430 35.3%/77.2% mrr 0.439 avgtime 2157.916
@@ -276,12 +276,12 @@ Word embeddings, 36 wiki passages, disabling 76 features with usages under 1% --
 
 Mb model trained on curated: no improvement
 
-	curated-test  1ed44e4 2015-09-16 descriptions made cl... 140/282/430 32.6%/65.6% mrr 0.406 avgtime 3992.203
-	curated-test u1ed44e4 2015-09-16 descriptions made cl... 144/329/430 33.5%/76.5% mrr 0.416 avgtime 3792.961
-	curated-test v1ed44e4 2015-09-16 descriptions made cl... 138/282/430 32.1%/65.6% mrr 0.415 avgtime 3932.634
-	curated-trai  1ed44e4 2015-09-16 descriptions made cl... 296/301/430 68.8%/70.0% mrr 0.693 avgtime 4307.725
-	curated-trai u1ed44e4 2015-09-16 descriptions made cl... 171/332/430 39.8%/77.2% mrr 0.489 avgtime 4052.422
-	curated-trai v1ed44e4 2015-09-16 descriptions made cl... 264/301/430 61.4%/70.0% mrr 0.652 avgtime 4225.322
+	curated-test  cd209ba 2015-09-18 Mbprop.txt: Retraine... 143/288/430 33.3%/67.0% mrr 0.423 avgtime 2269.243
+	curated-test ucd209ba 2015-09-18 Mbprop.txt: Retraine... 152/332/430 35.3%/77.2% mrr 0.432 avgtime 2036.526
+	curated-test vcd209ba 2015-09-18 Mbprop.txt: Retraine... 143/288/430 33.3%/67.0% mrr 0.424 avgtime 2221.116
+	curated-trai  cd209ba 2015-09-18 Mbprop.txt: Retraine... 296/303/430 68.8%/70.5% mrr 0.696 avgtime 2967.843
+	curated-trai ucd209ba 2015-09-18 Mbprop.txt: Retraine... 180/332/430 41.9%/77.2% mrr 0.500 avgtime 2678.160
+	curated-trai vcd209ba 2015-09-18 Mbprop.txt: Retraine... 265/303/430 61.6%/70.5% mrr 0.657 avgtime 2896.898
 
 Mb model trained on moviesC --- on moviesC, MRR **0.515**; on WebQuestions, MRR **0.435**:
 
