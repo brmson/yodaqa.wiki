@@ -242,6 +242,26 @@ Mb model trained on wq --- interestingly, this is universally worse than on movi
 	wq-train-ovt udc291ac 2015-09-18 Mbprop.txt: Retrain ... 1519/2659/3778 40.2%/70.4% mrr 0.479 avgtime 7125.927
 	wq-train-ovt vdc291ac 2015-09-18 Mbprop.txt: Retrain ... 1646/2511/3778 43.6%/66.5% mrr 0.510 avgtime 8158.951
 
+### Fbpath Experiments
+
+Model for branched fbpaths trained on master branch on curated dataset:
+
+	curated-test  88085fb 2015-09-18 Added sparql query f... 141/286/430 32.8%/66.5% mrr 0.413 avgtime 4148.075
+	curated-test u88085fb 2015-09-18 Added sparql query f... 135/329/430 31.4%/76.5% mrr 0.408 avgtime 3921.207
+	curated-test v88085fb 2015-09-18 Added sparql query f... 146/286/430 34.0%/66.5% mrr 0.427 avgtime 4081.619
+	curated-trai  88085fb 2015-09-18 Added sparql query f... 299/304/430 69.5%/70.7% mrr 0.700 avgtime 4844.747
+	curated-trai u88085fb 2015-09-18 Added sparql query f... 181/332/430 42.1%/77.2% mrr 0.506 avgtime 4556.272
+	curated-trai v88085fb 2015-09-18 Added sparql query f... 255/304/430 59.3%/70.7% mrr 0.644 avgtime 4752.346
+
+Model for branched fbpaths trained on master branch on moviesC dataset:
+
+	moviesC-test  88085fb 2015-09-18 Added sparql query f... 108/178/233 46.4%/76.4% mrr 0.553 avgtime 2511.970
+	moviesC-test u88085fb 2015-09-18 Added sparql query f... 92/197/233 39.5%/84.5% mrr 0.499 avgtime 2358.390
+	moviesC-test v88085fb 2015-09-18 Added sparql query f... 109/178/233 46.8%/76.4% mrr 0.557 avgtime 2466.820
+	moviesC-trai  88085fb 2015-09-18 Added sparql query f... 398/427/542 73.4%/78.8% mrr 0.754 avgtime 5399.823
+	moviesC-trai u88085fb 2015-09-18 Added sparql query f... 249/465/542 45.9%/85.8% mrr 0.553 avgtime 5033.969
+	moviesC-trai v88085fb 2015-09-18 Added sparql query f... 335/427/542 61.8%/78.8% mrr 0.688 avgtime 5286.623
+
 
 Hold-out Experiments
 --------------------
@@ -432,23 +452,3 @@ tag the retrained version as **v1.2** right after that.
 	wq-train-ovt  94ba475 2015-08-26 Merge branch 'f/labe... 1622/2664/3778 42.9%/70.5% mrr 0.512 avgtime 54641.405
 	wq-train-ovt u94ba475 2015-08-26 Merge branch 'f/labe... 1451/3057/3778 38.4%/80.9% mrr 0.473 avgtime 52529.836
 	wq-train-ovt v94ba475 2015-08-26 Merge branch 'f/labe... 1637/2664/3778 43.3%/70.5% mrr 0.515 avgtime 54082.333
-
-### Fbpath Experiments
-
-Model for branched fbpaths trained on master branch on curated dataset:
-
-	curated-test  88085fb 2015-09-18 Added sparql query f... 141/286/430 32.8%/66.5% mrr 0.413 avgtime 4148.075
-	curated-test u88085fb 2015-09-18 Added sparql query f... 135/329/430 31.4%/76.5% mrr 0.408 avgtime 3921.207
-	curated-test v88085fb 2015-09-18 Added sparql query f... 146/286/430 34.0%/66.5% mrr 0.427 avgtime 4081.619
-	curated-trai  88085fb 2015-09-18 Added sparql query f... 299/304/430 69.5%/70.7% mrr 0.700 avgtime 4844.747
-	curated-trai u88085fb 2015-09-18 Added sparql query f... 181/332/430 42.1%/77.2% mrr 0.506 avgtime 4556.272
-	curated-trai v88085fb 2015-09-18 Added sparql query f... 255/304/430 59.3%/70.7% mrr 0.644 avgtime 4752.346
-
-Model for branched fbpaths trained on master branch on moviesC dataset:
-
-	moviesC-test  88085fb 2015-09-18 Added sparql query f... 108/178/233 46.4%/76.4% mrr 0.553 avgtime 2511.970
-	moviesC-test u88085fb 2015-09-18 Added sparql query f... 92/197/233 39.5%/84.5% mrr 0.499 avgtime 2358.390
-	moviesC-test v88085fb 2015-09-18 Added sparql query f... 109/178/233 46.8%/76.4% mrr 0.557 avgtime 2466.820
-	moviesC-trai  88085fb 2015-09-18 Added sparql query f... 398/427/542 73.4%/78.8% mrr 0.754 avgtime 5399.823
-	moviesC-trai u88085fb 2015-09-18 Added sparql query f... 249/465/542 45.9%/85.8% mrr 0.553 avgtime 5033.969
-	moviesC-trai v88085fb 2015-09-18 Added sparql query f... 335/427/542 61.8%/78.8% mrr 0.688 avgtime 5286.623
