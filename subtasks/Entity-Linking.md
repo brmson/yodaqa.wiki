@@ -142,3 +142,102 @@ Other papers (TODO read and decide):
   * http://nlp.cs.rpi.edu/paper/edl2014overview.pdf
   * http://nlp.cs.rpi.edu/paper/amrel.pdf
   * http://nlp.cs.rpi.edu/paper/morphdecoding15.pdf
+
+CrossWikis dataset experiments
+------------------------------
+Using the CrossWikis dataset in a WebApi, we gain the the correct label and it's probability given the query string. We tried several strategies on the moviesC-train dataset.
+
+The reference questionDump using the latest (21.9.2015) yodaQA pull and local label lookup, sorted by dbpedia popularity
+ 
+	dist = dist
+	score = popularity	
+	exact match: 252 questions
+	partial_match: 221 questions
+	not found: 69 questions
+	partial or exact match: 87.2693726937% questions
+	precision 81.765%, recall 57.919%, F1 60.845%
+
+	:: per-entity statistics (micro measure)
+	precision: 584/647, 90.2627511592% 
+	recall: 584/3891, 15.0089951169% 
+	F1 25.738%	
+   
+The sqlite label lookup, with no capitalization, sorted by dbpedia popularity (we simply used the probability as edit distance), 1 concept per clue
+
+	dist = probability
+	score = dbpedia popularity
+	:: per-question statistics (macro measure)
+	exact match: 198 questions
+	partial_match: 145 questions
+	not found: 199 questions
+	partial or exact match: 63.2841328413% questions
+	precision 51.008%, recall 55.197%, F1 50.923%
+
+	:: per-entity statistics (micro measure)
+	precision: 391/853, 45.8382180539% 
+	recall: 391/721, 54.2302357836% 
+	F1 49.682%
+
+The sqlite label lookup, with capitalization, sorted by dbpedia popularity (we simply used the probability as edit distance), 1 concept per clue
+
+	dist = probability
+	score = dbpedia popularity
+	:: per-question statistics (macro measure)
+	exact match: 274 questions
+	partial_match: 144 questions
+	not found: 124 questions
+	partial or exact match: 77.1217712177% questions
+	precision 65.088%, recall 70.941%, F1 65.878%
+
+	:: per-entity statistics (micro measure)
+	precision: 508/922, 55.0976138829% 
+	recall: 508/721, 70.4576976422% 
+	F1 61.838%
+
+The sqlite label lookup, with capitalization, sorted by dbpedia popularity (we simply used the probability as edit distance), 1 concept per clue, take only top 5 concepts after global sort
+
+	dist = probability
+	score = dbpedia popularity
+	:: per-question statistics (macro measure)
+	exact match: 274 questions
+	partial_match: 142 questions
+	not found: 126 questions
+	partial or exact match: 76.7527675277% questions
+	precision 65.293%, recall 70.572%, F1 66.174%
+
+	:: per-entity statistics (micro measure)
+	precision: 506/692, 73.1213872832% 
+	recall: 506/721, 70.1803051318% 
+	F1 71.621%
+
+The sqlite label lookup, with capitalization, sorted by probability (we set edit distance to 0), 1 concept per clue, take only top 5 concepts after global sort
+
+	dist = 0
+	score = probability
+	:: per-question statistics (macro measure)
+	exact match: 274 questions
+	partial_match: 143 questions
+	not found: 125 questions
+	partial or exact match: 76.9372693727% questions
+	precision 65.252%, recall 70.664%, F1 66.131%
+
+	:: per-entity statistics (micro measure)
+	precision: 506/708, 71.4689265537% 
+	recall: 506/721, 70.1803051318% 
+	F1 70.819%
+	
+The sqlite label lookup, with capitalization, sorted by 1 - probability (we set edit distance to 0), 1 concept per clue, take only top 5 concepts after global sort
+
+	dist = 0
+	score = 1 - probability
+	:: per-question statistics (macro measure)
+	exact match: 274 questions
+	partial_match: 133 questions
+	not found: 135 questions
+	partial or exact match: 75.0922509225% questions
+	precision 64.986%, recall 69.188%, F1 65.689%
+
+	:: per-entity statistics (micro measure)
+	precision: 496/633, 78.3570300158% 
+	recall: 496/721, 68.7933425798% 
+	F1 73.264%
