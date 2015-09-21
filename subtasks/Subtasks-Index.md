@@ -12,6 +12,10 @@ to a particular architecture.  We focus on the **movies** task
 in the subtask analysis at first; this e.g. means no unstructured
 data processing.
 
+
+Movies Pipeline
+---------------
+
 [Question Analysis](Question-Analysis) - how to analyze the question
 and how to internally represent it?
 
@@ -25,6 +29,22 @@ it have all we need, the way we need it?
 [Knowledge Base Relations](KB-Relations) - how to query the knowledge
 base and determine which data is *relevant*.
 
-Answer Evidencing
+Answer Evidencing - extra analysis, especially for selection of the
+right type of answers
 
 [Answer Ranking](Answer-Ranking)
+
+
+General Pipeline
+----------------
+
+Aside of the components of the movie pipeline, we also have:
+
+Fulltext Information Retrieval - finding documents that answer
+the question
+
+[Answering Sentence Selection](Answering-Sentence-Selection) - finding
+answer-bearing sentences in question-related documents
+
+Answer Extraction - extracting specific answer snippets from the
+answer-bearing sentences
