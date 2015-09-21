@@ -226,6 +226,24 @@ The sqlite label lookup, with capitalization, sorted by probability (we set edit
 	recall: 506/721, 70.1803051318% 
 	F1 70.819%
 	
+
+The sqlite label lookup, with capitalization, sorted by dbpedia popularity (we set edit distance to 1-probability), 1 concept per clue, take only top 5 concepts after global sort
+	
+	dist = 1 - probability
+	score = popularity
+	:: per-question statistics (macro measure)
+	exact match: 274 questions (50.554%)
+	partial_match (extra): 69 questions (12.731%)
+	partial_match (missing): 71 questions (13.100%)
+	not found: 126 questions (23.247%)
+	precision 65.293%, recall 70.572%, F1 66.174%
+
+	:: per-entity statistics (micro measure)
+	precision: 506/692, 73.121% 
+	recall: 506/721, 70.180% 
+	F1 71.621%
+
+
 The sqlite label lookup, with capitalization, sorted by 1 - probability (we set edit distance to 0), 1 concept per clue, take only top 5 concepts after global sort
 
 	dist = 0
