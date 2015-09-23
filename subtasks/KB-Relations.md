@@ -32,6 +32,15 @@ Logistic regression based multi-label classifier based on (few) lexical
 question features.
 Based on [Yao: Lean question answering over freebase from scratch (2015)](http://www.aclweb.org/anthology/N15-3014).
 
+### Extension of FBPath Baseline
+
+We call this extension "Branched fbpaths". Branched fbpaths try to cover question which have additional relation between two concepts in addition to relation between question entity and answer. These paths have to have one common relation. 
+
+For example one path: tv/tv_character/appeared_in_tv_program", "/tv/regular_tv_appearance/actor"
+and second path: tv/tv_character/appeared_in_tv_program", "/tv/regular_tv_appearance/series
+
+This is typical for question which looks like: Who played character X in film Y.
+
 Investigated Alternatives
 -------------------------
 
