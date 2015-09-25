@@ -268,6 +268,15 @@ Training on d/movies, with only structured sources:
 	moviesC-trai u58e6f15 2015-09-18 Added sparql query f... 240/394/542 44.3%/72.7% mrr 0.518 avgtime 1308.988
 	moviesC-trai v58e6f15 2015-09-18 Added sparql query f... 284/382/542 52.4%/70.5% mrr 0.586 avgtime 1479.523
 
+d/movies + f/property-movies:
+
+	moviesC-test  82127fb 2015-09-21 Merge remote-trackin... 105/167/233 45.1%/71.7% mrr 0.522 avgtime 859.591
+	moviesC-test u82127fb 2015-09-21 Merge remote-trackin... 99/177/233 42.5%/76.0% mrr 0.511 avgtime 734.601
+	moviesC-test v82127fb 2015-09-21 Merge remote-trackin... 108/167/233 46.4%/71.7% mrr 0.530 avgtime 812.619
+	moviesC-trai  82127fb 2015-09-21 Merge remote-trackin... 321/385/542 59.2%/71.0% mrr 0.636 avgtime 1580.068
+	moviesC-trai u82127fb 2015-09-21 Merge remote-trackin... 255/394/542 47.0%/72.7% mrr 0.541 avgtime 1292.447
+	moviesC-trai v82127fb 2015-09-21 Merge remote-trackin... 296/385/542 54.6%/71.0% mrr 0.602 avgtime 1469.397
+
 
 Hold-out Experiments
 --------------------
