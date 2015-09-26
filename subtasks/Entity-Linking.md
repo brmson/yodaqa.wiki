@@ -274,18 +274,31 @@ The sqlite label lookup, with capitalization, sorted by 1 - probability (we set 
 	recall: 496/721, 68.793% 
 	F1 73.264%
 
-The sqlite label lookup, with capitalization, sorted by dbpedia popularity (we set edit distance to 1-probability), 1 concept per clue, take top5 concepts after sort
-
-	dist = 1-prob
-	score = popularity
+Sqlite + fuzzy label lookup
+sorted by logistic regression classifier
+take top 5
 	:: per-question statistics (macro measure)
-	exact match: 274 questions (50.554%)
-	partial_match (extra): 69 questions (12.731%)
-	partial_match (missing): 71 questions (13.100%)
-	not found: 126 questions (23.247%)
-	precision 65.293%, recall 70.572%, F1 66.174%
-	
+	exact match: 251 questions (46.310%)
+	partial_match (extra): 124 questions (22.878%)
+	partial_match (missing): 79 questions (14.576%)
+	not found: 88 questions (16.236%)
+	precision 59.361%, recall 77.552%, F1 62.726%
+
 	:: per-entity statistics (micro measure)
-	precision: 506/692, 73.121% 
-	recall: 506/721, 70.180% 
-	F1 71.621%
+	precision: 547/1371, 39.898% 
+	recall: 547/721, 75.867% 
+	F1 52.294%
+
+Sqlite + fuzzy label lookup
+took only concepts with probability from classifier higher than 0.5
+	:: per-question statistics (macro measure)
+	exact match: 224 questions (41.328%)
+	partial_match (extra): 10 questions (1.845%)
+	partial_match (missing): 97 questions (17.897%)
+	not found: 211 questions (38.930%)
+	precision 59.314%, recall 52.460%, F1 54.125%
+
+	:: per-entity statistics (micro measure)
+	precision: 367/414, 88.647% 
+	recall: 367/721, 50.902% 
+	F1 64.670%
