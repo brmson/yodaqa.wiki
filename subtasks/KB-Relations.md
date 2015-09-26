@@ -41,6 +41,19 @@ and second path: tv/tv_character/appeared_in_tv_program", "/tv/regular_tv_appear
 
 This is typical for question which looks like: Who played character X in film Y.
 
+#### Dataset 
+
+The webquestion dataset (can be obtained from [here](https://github.com/brmson/dataset-factoid-webquestions/tree/branched-paths)) was used for training classifier for branched (T-shaped) fbpaths relations. You gen get the file from "d-freebase-rp" directory and then you need to create tsv format of these file using "scripts/json2tsv.py". Finally, you can follow the README file in the yodaqa repository in "data/ml/fbpath" to create classifier.
+
+#### Results
+
+Because this type of fbpath corresponds mostly to one type of question from questions about movies, it improves MRR on movies dataset. Unfortunately, it make MRR on curated dataset worse.
+
+	moviesC-test u58e6f15 2015-09-18 Added sparql query f... 100/177/233 42.9%/76.0% mrr 0.506 avgtime 745.413
+	curated-test u88085fb 2015-09-18 Added sparql query f... 135/329/430 31.4%/76.5% mrr 0.408 avgtime 3921.207
+
+For further information see [Benchmarks](https://github.com/brmson/yodaqa/wiki/Benchmarks) wiki page.
+
 Investigated Alternatives
 -------------------------
 
