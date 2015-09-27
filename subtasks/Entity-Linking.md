@@ -277,6 +277,7 @@ The sqlite label lookup, with capitalization, sorted by 1 - probability (we set 
 Sqlite + fuzzy label lookup
 sorted by logistic regression classifier
 take top 5
+
 	:: per-question statistics (macro measure)
 	exact match: 251 questions (46.310%)
 	partial_match (extra): 124 questions (22.878%)
@@ -291,6 +292,7 @@ take top 5
 
 Sqlite + fuzzy label lookup
 took only concepts with probability from classifier higher than 0.5
+
 	:: per-question statistics (macro measure)
 	exact match: 224 questions (41.328%)
 	partial_match (extra): 10 questions (1.845%)
