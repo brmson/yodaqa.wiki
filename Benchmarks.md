@@ -277,6 +277,19 @@ d/movies + f/property-movies:
 	moviesC-trai u82127fb 2015-09-21 Merge remote-trackin... 255/394/542 47.0%/72.7% mrr 0.541 avgtime 1292.447
 	moviesC-trai v82127fb 2015-09-21 Merge remote-trackin... 296/385/542 54.6%/71.0% mrr 0.602 avgtime 1469.397
 
+### Concept Classifier Experiments
+
+f/labels-classify branch to improve entity linking performance.
+
+Current state (with the classifier using parameters as stored in that commit):
+
+	moviesC-test  163e296 2015-09-27 Merge branch 'd/movi... 91/150/233 39.1%/64.4% mrr 0.460 avgtime 464.482
+	moviesC-test u163e296 2015-09-27 Merge branch 'd/movi... 85/160/233 36.5%/68.7% mrr 0.440 avgtime 322.222
+	moviesC-test v163e296 2015-09-27 Merge branch 'd/movi... 91/150/233 39.1%/64.4% mrr 0.460 avgtime 409.574
+	moviesC-trai  163e296 2015-09-27 Merge branch 'd/movi... 298/371/542 55.0%/68.5% mrr 0.603 avgtime 1058.538
+	moviesC-trai u163e296 2015-09-27 Merge branch 'd/movi... 231/377/542 42.6%/69.6% mrr 0.500 avgtime 776.668
+	moviesC-trai v163e296 2015-09-27 Merge branch 'd/movi... 276/371/542 50.9%/68.5% mrr 0.572 avgtime 938.676
+
 
 Hold-out Experiments
 --------------------
