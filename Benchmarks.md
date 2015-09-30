@@ -283,12 +283,12 @@ f/labels-classify branch to improve entity linking performance.
 
 Current state (with the classifier using parameters as stored in that commit):
 
-	moviesC-test  163e296 2015-09-27 Merge branch 'd/movi... 91/150/233 39.1%/64.4% mrr 0.460 avgtime 464.482
-	moviesC-test u163e296 2015-09-27 Merge branch 'd/movi... 85/160/233 36.5%/68.7% mrr 0.440 avgtime 322.222
-	moviesC-test v163e296 2015-09-27 Merge branch 'd/movi... 91/150/233 39.1%/64.4% mrr 0.460 avgtime 409.574
-	moviesC-trai  163e296 2015-09-27 Merge branch 'd/movi... 298/371/542 55.0%/68.5% mrr 0.603 avgtime 1058.538
-	moviesC-trai u163e296 2015-09-27 Merge branch 'd/movi... 231/377/542 42.6%/69.6% mrr 0.500 avgtime 776.668
-	moviesC-trai v163e296 2015-09-27 Merge branch 'd/movi... 276/371/542 50.9%/68.5% mrr 0.572 avgtime 938.676
+	moviesC-test  6fdfea0 2015-09-30 Merge branch 'f/labe... 95/154/233 40.8%/66.1% mrr 0.474 avgtime 499.823
+	moviesC-test u6fdfea0 2015-09-30 Merge branch 'f/labe... 96/165/233 41.2%/70.8% mrr 0.474 avgtime 368.893
+	moviesC-test v6fdfea0 2015-09-30 Merge branch 'f/labe... 95/154/233 40.8%/66.1% mrr 0.471 avgtime 444.174
+	moviesC-trai  6fdfea0 2015-09-30 Merge branch 'f/labe... 298/373/542 55.0%/68.8% mrr 0.603 avgtime 1130.185
+	moviesC-trai u6fdfea0 2015-09-30 Merge branch 'f/labe... 230/381/542 42.4%/70.3% mrr 0.505 avgtime 850.582
+	moviesC-trai v6fdfea0 2015-09-30 Merge branch 'f/labe... 279/373/542 51.5%/68.8% mrr 0.574 avgtime 1011.128
 
 
 Hold-out Experiments
