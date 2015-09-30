@@ -290,6 +290,24 @@ Current state (with the classifier using parameters as stored in that commit):
 	moviesC-trai u6fdfea0 2015-09-30 Merge branch 'f/labe... 230/381/542 42.4%/70.3% mrr 0.505 avgtime 850.582
 	moviesC-trai v6fdfea0 2015-09-30 Merge branch 'f/labe... 279/373/542 51.5%/68.8% mrr 0.574 avgtime 1011.128
 
+Without the top-5 restriction:
+
+	moviesC-test  ee501bb 2015-09-30 Experiment: Disable ... 107/170/233 45.9%/73.0% mrr 0.526 avgtime 632.164
+	moviesC-test uee501bb 2015-09-30 Experiment: Disable ... 102/180/233 43.8%/77.3% mrr 0.512 avgtime 485.298
+	moviesC-test vee501bb 2015-09-30 Experiment: Disable ... 105/170/233 45.1%/73.0% mrr 0.525 avgtime 575.647
+	moviesC-trai  ee501bb 2015-09-30 Experiment: Disable ... 329/401/542 60.7%/74.0% mrr 0.655 avgtime 1586.507
+	moviesC-trai uee501bb 2015-09-30 Experiment: Disable ... 259/410/542 47.8%/75.6% mrr 0.551 avgtime 1273.196
+	moviesC-trai vee501bb 2015-09-30 Experiment: Disable ... 293/401/542 54.1%/74.0% mrr 0.615 avgtime 1465.984
+
+With top-5 per clue instead of top-5 total:
+
+	moviesC-test  36942ad 2015-09-30 CluesToConcepts: Fil... 106/164/233 45.5%/70.4% mrr 0.525 avgtime 496.340
+	moviesC-test u36942ad 2015-09-30 CluesToConcepts: Fil... 106/176/233 45.5%/75.5% mrr 0.530 avgtime 361.547
+	moviesC-test v36942ad 2015-09-30 CluesToConcepts: Fil... 106/164/233 45.5%/70.4% mrr 0.529 avgtime 440.034
+	moviesC-trai  36942ad 2015-09-30 CluesToConcepts: Fil... 324/399/542 59.8%/73.6% mrr 0.649 avgtime 1198.090
+	moviesC-trai u36942ad 2015-09-30 CluesToConcepts: Fil... 260/406/542 48.0%/74.9% mrr 0.558 avgtime 907.253
+	moviesC-trai v36942ad 2015-09-30 CluesToConcepts: Fil... 300/399/542 55.4%/73.6% mrr 0.621 avgtime 1078.025
+
 
 Hold-out Experiments
 --------------------
