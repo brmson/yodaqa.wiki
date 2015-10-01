@@ -274,6 +274,9 @@ The sqlite label lookup, with capitalization, sorted by 1 - probability (we set 
 	recall: 496/721, 68.793% 
 	F1 73.264%
 
+Combined Lookup Experiments
+---------------------------
+
 Sqlite + fuzzy label lookup
 sorted by logistic regression classifier
 take top 5
@@ -304,3 +307,208 @@ took only concepts with probability from classifier higher than 0.5
 	precision: 367/414, 88.647% 
 	recall: 367/721, 50.902% 
 	F1 64.670%
+
+At this point, we made a few bugfixes and started end-to-end experiments too.
+
+Top-5 per clue, concept score AF contains logPopularity:
+
+	moviesC-test  36942ad 2015-09-30 CluesToConcepts: Fil... 106/164/233 45.5%/70.4% mrr 0.525 avgtime 496.340
+	moviesC-test u36942ad 2015-09-30 CluesToConcepts: Fil... 106/176/233 45.5%/75.5% mrr 0.530 avgtime 361.547
+	moviesC-test v36942ad 2015-09-30 CluesToConcepts: Fil... 106/164/233 45.5%/70.4% mrr 0.529 avgtime 440.034
+	moviesC-trai  36942ad 2015-09-30 CluesToConcepts: Fil... 324/399/542 59.8%/73.6% mrr 0.649 avgtime 1198.090
+	moviesC-trai u36942ad 2015-09-30 CluesToConcepts: Fil... 260/406/542 48.0%/74.9% mrr 0.558 avgtime 907.253
+	moviesC-trai v36942ad 2015-09-30 CluesToConcepts: Fil... 300/399/542 55.4%/73.6% mrr 0.621 avgtime 1078.025
+
+	:: per-question statistics (macro measure)
+	exact match: 217 questions (40.037%)
+	partial_match (extra): 184 questions (33.948%)
+	partial_match (missing): 57 questions (10.517%)
+	not found: 66 questions (12.177%)
+	precision 60.901%, recall 95.172%, F2.0 78.279%
+
+	:: per-entity statistics (micro measure)
+	precision: 683/1467, 46.558% 
+	recall: 683/721, 94.730% 
+	F2.0 78.488%
+
+	:: answer MRR per entity error type (wΔ is MRR drop against correct weighted by question proportion)
+	MRR for questions with exact match of concepts: 0.709
+	MRR for questions with superfluous concepts:    0.588 (wΔ 0.041)
+	MRR for questions with missing concepts:        0.426 (wΔ 0.030)
+	MRR for questions with no concepts at all:      0.051 (wΔ 0.080)
+	total MRR: 0.558
+
+Updating the score feature to contain classifier output:
+
+	moviesC-test  5d2c4c4 2015-09-30 Merge remote-trackin... 105/164/233 45.1%/70.4% mrr 0.521 avgtime 475.806
+	moviesC-test u5d2c4c4 2015-09-30 Merge remote-trackin... 102/176/233 43.8%/75.5% mrr 0.517 avgtime 330.033
+	moviesC-test v5d2c4c4 2015-09-30 Merge remote-trackin... 108/164/233 46.4%/70.4% mrr 0.524 avgtime 419.815
+	moviesC-trai  5d2c4c4 2015-09-30 Merge remote-trackin... 324/398/542 59.8%/73.4% mrr 0.645 avgtime 1108.730
+	moviesC-trai u5d2c4c4 2015-09-30 Merge remote-trackin... 260/406/542 48.0%/74.9% mrr 0.555 avgtime 817.373
+	moviesC-trai v5d2c4c4 2015-09-30 Merge remote-trackin... 298/398/542 55.0%/73.4% mrr 0.615 avgtime 987.876
+
+	:: per-question statistics (macro measure)
+	exact match: 217 questions (40.037%)
+	partial_match (extra): 184 questions (33.948%)
+	partial_match (missing): 57 questions (10.517%)
+	not found: 66 questions (12.177%)
+	precision 60.901%, recall 95.172%, F2.0 78.279%
+
+	:: per-entity statistics (micro measure)
+	precision: 683/1467, 46.558% 
+	recall: 683/721, 94.730% 
+	F2.0 78.488%
+
+	:: answer MRR per entity error type (wΔ is MRR drop against correct weighted by question proportion)
+	MRR for questions with exact match of concepts: 0.700
+	MRR for questions with superfluous concepts:    0.591 (wΔ 0.037)
+	MRR for questions with missing concepts:        0.415 (wΔ 0.030)
+	MRR for questions with no concepts at all:      0.056 (wΔ 0.078)
+	total MRR: 0.555
+
+Top 3 is much worse.
+
+Removing top5 restriction (**BEST MRR**):
+
+	moviesC-test  ccf35e4 2015-09-30 CluesToConcepts: Pro... 104/170/233 44.6%/73.0% mrr 0.525 avgtime 630.622
+	moviesC-test uccf35e4 2015-09-30 CluesToConcepts: Pro... 106/180/233 45.5%/77.3% mrr 0.532 avgtime 485.724
+	moviesC-test vccf35e4 2015-09-30 CluesToConcepts: Pro... 103/170/233 44.2%/73.0% mrr 0.525 avgtime 575.579
+	moviesC-trai  ccf35e4 2015-09-30 CluesToConcepts: Pro... 326/399/542 60.1%/73.6% mrr 0.651 avgtime 1573.871
+	moviesC-trai uccf35e4 2015-09-30 CluesToConcepts: Pro... 259/410/542 47.8%/75.6% mrr 0.555 avgtime 1257.217
+	moviesC-trai vccf35e4 2015-09-30 CluesToConcepts: Pro... 301/399/542 55.5%/73.6% mrr 0.619 avgtime 1453.219
+
+	:: per-question statistics (macro measure)
+	exact match: 217 questions (40.037%)
+	partial_match (extra): 190 questions (35.055%)
+	partial_match (missing): 53 questions (9.779%)
+	not found: 64 questions (11.808%)
+	precision 57.519%, recall 98.309%, F2.0 71.801%
+
+	:: per-entity statistics (micro measure)
+	precision: 712/3772, 18.876% 
+	recall: 712/721, 98.752% 
+	F2.0 53.486%
+
+	:: answer MRR per entity error type (wΔ is MRR drop against correct weighted by question proportion)
+	MRR for questions with exact match of concepts: 0.698
+	MRR for questions with superfluous concepts:    0.581 (wΔ 0.041)
+	MRR for questions with missing concepts:        0.447 (wΔ 0.024)
+	MRR for questions with no concepts at all:      0.042 (wΔ 0.077)
+	total MRR: 0.554
+
+Top 5 with max-score per concept (**pasky's choice**):
+
+	moviesC-test  c88c801 2015-10-01 CluesToConcepts: Use... 100/166/233 42.9%/71.2% mrr 0.509 avgtime 453.911
+	moviesC-test uc88c801 2015-10-01 CluesToConcepts: Use... 104/176/233 44.6%/75.5% mrr 0.525 avgtime 325.579
+	moviesC-test vc88c801 2015-10-01 CluesToConcepts: Use... 104/166/233 44.6%/71.2% mrr 0.522 avgtime 399.907
+	moviesC-trai  c88c801 2015-10-01 CluesToConcepts: Use... 321/397/542 59.2%/73.2% mrr 0.645 avgtime 1107.993
+	moviesC-trai uc88c801 2015-10-01 CluesToConcepts: Use... 255/406/542 47.0%/74.9% mrr 0.549 avgtime 825.427
+	moviesC-trai vc88c801 2015-10-01 CluesToConcepts: Use... 298/397/542 55.0%/73.2% mrr 0.615 avgtime 990.393
+
+	:: per-question statistics (macro measure)
+	exact match: 217 questions (40.037%)
+	partial_match (extra): 184 questions (33.948%)
+	partial_match (missing): 57 questions (10.517%)
+	not found: 66 questions (12.177%)
+	precision 60.901%, recall 95.172%, F2.0 78.279%
+
+	:: per-entity statistics (micro measure)
+	precision: 683/1467, 46.558% 
+	recall: 683/721, 94.730% 
+	F2.0 78.488%
+
+	:: answer MRR per entity error type (wΔ is MRR drop against correct weighted by question proportion)
+	MRR for questions with exact match of concepts: 0.710
+	MRR for questions with superfluous concepts:    0.567 (wΔ 0.048)
+	MRR for questions with missing concepts:        0.409 (wΔ 0.032)
+	MRR for questions with no concepts at all:      0.049 (wΔ 0.081)
+	total MRR: 0.549
+
+(we prefer this to the best MRR version as some of our other
+yet-unmerged work includes concept-sensitive things for which
+the lower precision could really hurt, plus we are a lot faster
+this way)
+
+Removing top5 restriction now:
+
+	moviesC-test  fb58877 2015-10-01 CluesToConcepts: Pro... 102/170/233 43.8%/73.0% mrr 0.518 avgtime 623.777
+	moviesC-test ufb58877 2015-10-01 CluesToConcepts: Pro... 100/180/233 42.9%/77.3% mrr 0.519 avgtime 478.693
+	moviesC-test vfb58877 2015-10-01 CluesToConcepts: Pro... 103/170/233 44.2%/73.0% mrr 0.526 avgtime 568.874
+	moviesC-trai  fb58877 2015-10-01 CluesToConcepts: Pro... 321/399/542 59.2%/73.6% mrr 0.647 avgtime 1552.976
+	moviesC-trai ufb58877 2015-10-01 CluesToConcepts: Pro... 257/410/542 47.4%/75.6% mrr 0.551 avgtime 1236.578
+	moviesC-trai vfb58877 2015-10-01 CluesToConcepts: Pro... 298/399/542 55.0%/73.6% mrr 0.615 avgtime 1432.990
+
+	:: per-question statistics (macro measure)
+	exact match: 217 questions (40.037%)
+	partial_match (extra): 190 questions (35.055%)
+	partial_match (missing): 53 questions (9.779%)
+	not found: 64 questions (11.808%)
+	precision 57.519%, recall 98.309%, F2.0 71.801%
+
+	:: per-entity statistics (micro measure)
+	precision: 712/3772, 18.876% 
+	recall: 712/721, 98.752% 
+	F2.0 53.486%
+
+	:: answer MRR per entity error type (wΔ is MRR drop against correct weighted by question proportion)
+	MRR for questions with exact match of concepts: 0.687
+	MRR for questions with superfluous concepts:    0.581 (wΔ 0.037)
+	MRR for questions with missing concepts:        0.448 (wΔ 0.023)
+	MRR for questions with no concepts at all:      0.041 (wΔ 0.076)
+	total MRR: 0.551
+
+Inst. of top5, include only concepts with p>0.5:
+
+	moviesC-test  c78bb40 2015-10-01 CluesToConcepts: Ign... 81/135/233 34.8%/57.9% mrr 0.409 avgtime 298.411
+	moviesC-test uc78bb40 2015-10-01 CluesToConcepts: Ign... 83/145/233 35.6%/62.2% mrr 0.417 avgtime 185.678
+	moviesC-test vc78bb40 2015-10-01 CluesToConcepts: Ign... 80/135/233 34.3%/57.9% mrr 0.413 avgtime 246.232
+	moviesC-trai  c78bb40 2015-10-01 CluesToConcepts: Ign... 264/321/542 48.7%/59.2% mrr 0.527 avgtime 676.335
+	moviesC-trai uc78bb40 2015-10-01 CluesToConcepts: Ign... 202/325/542 37.3%/60.0% mrr 0.437 avgtime 441.667
+	moviesC-trai vc78bb40 2015-10-01 CluesToConcepts: Ign... 242/321/542 44.6%/59.2% mrr 0.496 avgtime 570.315
+
+	:: per-question statistics (macro measure)
+	exact match: 271 questions (50.000%)
+	partial_match (extra): 15 questions (2.768%)
+	partial_match (missing): 88 questions (16.236%)
+	not found: 166 questions (30.627%)
+	precision 66.302%, recall 61.654%, F2.0 61.679%
+
+	:: per-entity statistics (micro measure)
+	precision: 433/482, 89.834% 
+	recall: 433/721, 60.055% 
+	F2.0 64.320%
+
+	:: answer MRR per entity error type (wΔ is MRR drop against correct weighted by question proportion)
+	MRR for questions with exact match of concepts: 0.665
+	MRR for questions with superfluous concepts:    0.641 (wΔ 0.001)
+	MRR for questions with missing concepts:        0.441 (wΔ 0.036)
+	MRR for questions with no concepts at all:      0.045 (wΔ 0.190)
+	total MRR: 0.437
+
+Concepts with p>0.25:
+
+	moviesC-test  d1d8279 2015-10-01 CluesToConcepts: Ign... 87/146/233 37.3%/62.7% mrr 0.446 avgtime 319.162
+	moviesC-test ud1d8279 2015-10-01 CluesToConcepts: Ign... 91/157/233 39.1%/67.4% mrr 0.454 avgtime 200.610
+	moviesC-test vd1d8279 2015-10-01 CluesToConcepts: Ign... 93/146/233 39.9%/62.7% mrr 0.464 avgtime 265.448
+	moviesC-trai  d1d8279 2015-10-01 CluesToConcepts: Ign... 297/355/542 54.8%/65.5% mrr 0.588 avgtime 740.900
+	moviesC-trai ud1d8279 2015-10-01 CluesToConcepts: Ign... 224/362/542 41.3%/66.8% mrr 0.486 avgtime 489.878
+	moviesC-trai vd1d8279 2015-10-01 CluesToConcepts: Ign... 270/355/542 49.8%/65.5% mrr 0.555 avgtime 628.950
+
+	:: per-question statistics (macro measure)
+	exact match: 293 questions (54.059%)
+	partial_match (extra): 38 questions (7.011%)
+	partial_match (missing): 76 questions (14.022%)
+	not found: 130 questions (23.985%)
+	precision 69.843%, recall 69.926%, F2.0 68.834%
+
+	:: per-entity statistics (micro measure)
+	precision: 496/589, 84.211% 
+	recall: 496/721, 68.793% 
+	F2.0 71.408%
+
+	:: answer MRR per entity error type (wΔ is MRR drop against correct weighted by question proportion)
+	MRR for questions with exact match of concepts: 0.678
+	MRR for questions with superfluous concepts:    0.501 (wΔ 0.012)
+	MRR for questions with missing concepts:        0.465 (wΔ 0.030)
+	MRR for questions with no concepts at all:      0.060 (wΔ 0.148)
+	total MRR: 0.486

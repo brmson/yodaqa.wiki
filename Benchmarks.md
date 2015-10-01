@@ -280,53 +280,7 @@ d/movies + f/property-movies:
 ### Concept Classifier Experiments
 
 f/labels-classify branch to improve entity linking performance.
-
-Current state (with the classifier using parameters as stored in that commit):
-
-	moviesC-test  6fdfea0 2015-09-30 Merge branch 'f/labe... 95/154/233 40.8%/66.1% mrr 0.474 avgtime 499.823
-	moviesC-test u6fdfea0 2015-09-30 Merge branch 'f/labe... 96/165/233 41.2%/70.8% mrr 0.474 avgtime 368.893
-	moviesC-test v6fdfea0 2015-09-30 Merge branch 'f/labe... 95/154/233 40.8%/66.1% mrr 0.471 avgtime 444.174
-	moviesC-trai  6fdfea0 2015-09-30 Merge branch 'f/labe... 298/373/542 55.0%/68.8% mrr 0.603 avgtime 1130.185
-	moviesC-trai u6fdfea0 2015-09-30 Merge branch 'f/labe... 230/381/542 42.4%/70.3% mrr 0.505 avgtime 850.582
-	moviesC-trai v6fdfea0 2015-09-30 Merge branch 'f/labe... 279/373/542 51.5%/68.8% mrr 0.574 avgtime 1011.128
-
-Without the top-5 restriction:
-
-	moviesC-test  ee501bb 2015-09-30 Experiment: Disable ... 107/170/233 45.9%/73.0% mrr 0.526 avgtime 632.164
-	moviesC-test uee501bb 2015-09-30 Experiment: Disable ... 102/180/233 43.8%/77.3% mrr 0.512 avgtime 485.298
-	moviesC-test vee501bb 2015-09-30 Experiment: Disable ... 105/170/233 45.1%/73.0% mrr 0.525 avgtime 575.647
-	moviesC-trai  ee501bb 2015-09-30 Experiment: Disable ... 329/401/542 60.7%/74.0% mrr 0.655 avgtime 1586.507
-	moviesC-trai uee501bb 2015-09-30 Experiment: Disable ... 259/410/542 47.8%/75.6% mrr 0.551 avgtime 1273.196
-	moviesC-trai vee501bb 2015-09-30 Experiment: Disable ... 293/401/542 54.1%/74.0% mrr 0.615 avgtime 1465.984
-
-With top-5 per clue instead of top-5 total:
-
-	moviesC-test  36942ad 2015-09-30 CluesToConcepts: Fil... 106/164/233 45.5%/70.4% mrr 0.525 avgtime 496.340
-	moviesC-test u36942ad 2015-09-30 CluesToConcepts: Fil... 106/176/233 45.5%/75.5% mrr 0.530 avgtime 361.547
-	moviesC-test v36942ad 2015-09-30 CluesToConcepts: Fil... 106/164/233 45.5%/70.4% mrr 0.529 avgtime 440.034
-	moviesC-trai  36942ad 2015-09-30 CluesToConcepts: Fil... 324/399/542 59.8%/73.6% mrr 0.649 avgtime 1198.090
-	moviesC-trai u36942ad 2015-09-30 CluesToConcepts: Fil... 260/406/542 48.0%/74.9% mrr 0.558 avgtime 907.253
-	moviesC-trai v36942ad 2015-09-30 CluesToConcepts: Fil... 300/399/542 55.4%/73.6% mrr 0.621 avgtime 1078.025
-
-Updating the score feature to contain classifier output:
-
-	moviesC-test  5d2c4c4 2015-09-30 Merge remote-trackin... 105/164/233 45.1%/70.4% mrr 0.521 avgtime 475.806
-	moviesC-test u5d2c4c4 2015-09-30 Merge remote-trackin... 102/176/233 43.8%/75.5% mrr 0.517 avgtime 330.033
-	moviesC-test v5d2c4c4 2015-09-30 Merge remote-trackin... 108/164/233 46.4%/70.4% mrr 0.524 avgtime 419.815
-	moviesC-trai  5d2c4c4 2015-09-30 Merge remote-trackin... 324/398/542 59.8%/73.4% mrr 0.645 avgtime 1108.730
-	moviesC-trai u5d2c4c4 2015-09-30 Merge remote-trackin... 260/406/542 48.0%/74.9% mrr 0.555 avgtime 817.373
-	moviesC-trai v5d2c4c4 2015-09-30 Merge remote-trackin... 298/398/542 55.0%/73.4% mrr 0.615 avgtime 987.876
-
-Top 3 is much worse.  Removing top5 restriction:
-
-	moviesC-test  ccf35e4 2015-09-30 CluesToConcepts: Pro... 104/170/233 44.6%/73.0% mrr 0.525 avgtime 630.622
-	moviesC-test uccf35e4 2015-09-30 CluesToConcepts: Pro... 106/180/233 45.5%/77.3% mrr 0.532 avgtime 485.724
-	moviesC-test vccf35e4 2015-09-30 CluesToConcepts: Pro... 103/170/233 44.2%/73.0% mrr 0.525 avgtime 575.579
-	moviesC-trai  ccf35e4 2015-09-30 CluesToConcepts: Pro... 326/399/542 60.1%/73.6% mrr 0.651 avgtime 1573.871
-	moviesC-trai uccf35e4 2015-09-30 CluesToConcepts: Pro... 259/410/542 47.8%/75.6% mrr 0.555 avgtime 1257.217
-	moviesC-trai vccf35e4 2015-09-30 CluesToConcepts: Pro... 301/399/542 55.5%/73.6% mrr 0.619 avgtime 1453.219
-
-Top 5 with max-score per concept:
+Currently:
 
 	moviesC-test  c88c801 2015-10-01 CluesToConcepts: Use... 100/166/233 42.9%/71.2% mrr 0.509 avgtime 453.911
 	moviesC-test uc88c801 2015-10-01 CluesToConcepts: Use... 104/176/233 44.6%/75.5% mrr 0.525 avgtime 325.579
@@ -335,33 +289,7 @@ Top 5 with max-score per concept:
 	moviesC-trai uc88c801 2015-10-01 CluesToConcepts: Use... 255/406/542 47.0%/74.9% mrr 0.549 avgtime 825.427
 	moviesC-trai vc88c801 2015-10-01 CluesToConcepts: Use... 298/397/542 55.0%/73.2% mrr 0.615 avgtime 990.393
 
-Removing top5 restriction now:
-
-	moviesC-test  fb58877 2015-10-01 CluesToConcepts: Pro... 102/170/233 43.8%/73.0% mrr 0.518 avgtime 623.777
-	moviesC-test ufb58877 2015-10-01 CluesToConcepts: Pro... 100/180/233 42.9%/77.3% mrr 0.519 avgtime 478.693
-	moviesC-test vfb58877 2015-10-01 CluesToConcepts: Pro... 103/170/233 44.2%/73.0% mrr 0.526 avgtime 568.874
-	moviesC-trai  fb58877 2015-10-01 CluesToConcepts: Pro... 321/399/542 59.2%/73.6% mrr 0.647 avgtime 1552.976
-	moviesC-trai ufb58877 2015-10-01 CluesToConcepts: Pro... 257/410/542 47.4%/75.6% mrr 0.551 avgtime 1236.578
-	moviesC-trai vfb58877 2015-10-01 CluesToConcepts: Pro... 298/399/542 55.0%/73.6% mrr 0.615 avgtime 1432.990
-
-Inst. of top5, include only concepts with p>0.5:
-
-	moviesC-test  c78bb40 2015-10-01 CluesToConcepts: Ign... 81/135/233 34.8%/57.9% mrr 0.409 avgtime 298.411
-	moviesC-test uc78bb40 2015-10-01 CluesToConcepts: Ign... 83/145/233 35.6%/62.2% mrr 0.417 avgtime 185.678
-	moviesC-test vc78bb40 2015-10-01 CluesToConcepts: Ign... 80/135/233 34.3%/57.9% mrr 0.413 avgtime 246.232
-	moviesC-trai  c78bb40 2015-10-01 CluesToConcepts: Ign... 264/321/542 48.7%/59.2% mrr 0.527 avgtime 676.335
-	moviesC-trai uc78bb40 2015-10-01 CluesToConcepts: Ign... 202/325/542 37.3%/60.0% mrr 0.437 avgtime 441.667
-	moviesC-trai vc78bb40 2015-10-01 CluesToConcepts: Ign... 242/321/542 44.6%/59.2% mrr 0.496 avgtime 570.315
-
-Concepts with p>0.25:
-
-	moviesC-test  d1d8279 2015-10-01 CluesToConcepts: Ign... 87/146/233 37.3%/62.7% mrr 0.446 avgtime 319.162
-	moviesC-test ud1d8279 2015-10-01 CluesToConcepts: Ign... 91/157/233 39.1%/67.4% mrr 0.454 avgtime 200.610
-	moviesC-test vd1d8279 2015-10-01 CluesToConcepts: Ign... 93/146/233 39.9%/62.7% mrr 0.464 avgtime 265.448
-	moviesC-trai  d1d8279 2015-10-01 CluesToConcepts: Ign... 297/355/542 54.8%/65.5% mrr 0.588 avgtime 740.900
-	moviesC-trai ud1d8279 2015-10-01 CluesToConcepts: Ign... 224/362/542 41.3%/66.8% mrr 0.486 avgtime 489.878
-	moviesC-trai vd1d8279 2015-10-01 CluesToConcepts: Ign... 270/355/542 49.8%/65.5% mrr 0.555 avgtime 628.950
-
+For more experiments, see [[Entity-Linking]].
 
 
 Hold-out Experiments
