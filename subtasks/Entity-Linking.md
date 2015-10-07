@@ -607,4 +607,9 @@ Adding the (logPop, labelProb) concept features:
 
 Removing the top-5 restriction:
 
-	wip
+	moviesC-test  1a63f90 2015-10-01 CluesToConcepts: Pro... 101/172/233 43.3%/73.8% mrr 0.516 avgtime 589.359
+	moviesC-test u1a63f90 2015-10-01 CluesToConcepts: Pro... 97/180/233 41.6%/77.3% mrr 0.501 avgtime 448.405
+	moviesC-test v1a63f90 2015-10-01 CluesToConcepts: Pro... 108/172/233 46.4%/73.8% mrr 0.534 avgtime 534.349
+	moviesC-trai  1a63f90 2015-10-01 CluesToConcepts: Pro... 323/400/542 59.6%/73.8% mrr 0.652 avgtime 1628.066
+	moviesC-trai u1a63f90 2015-10-01 CluesToConcepts: Pro... 250/410/542 46.1%/75.6% mrr 0.544 avgtime 1260.323
+	moviesC-trai v1a63f90 2015-10-01 CluesToConcepts: Pro... 288/400/542 53.1%/73.8% mrr 0.608 avgtime 1498.734
