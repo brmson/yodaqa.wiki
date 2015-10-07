@@ -309,8 +309,14 @@ took only concepts with probability from classifier higher than 0.5
 	F1 64.670%
 
 At this point, we made a few bugfixes and started end-to-end experiments too.
+The baseline pipeline performance here is:
 
-XXX remeasure with fixed baseline
+	moviesC-test  a770e5f 2015-08-21 Mark: label-lookup 1... 102/168/233 43.8%/72.1% mrr 0.509 avgtime 585.312
+	moviesC-test ua770e5f 2015-08-21 Mark: label-lookup 1... 95/176/233 40.8%/75.5% mrr 0.494 avgtime 447.181
+	moviesC-test va770e5f 2015-08-21 Mark: label-lookup 1... 104/168/233 44.6%/72.1% mrr 0.517 avgtime 530.785
+	moviesC-trai  a770e5f 2015-08-21 Mark: label-lookup 1... 313/388/542 57.7%/71.6% mrr 0.629 avgtime 1463.521
+	moviesC-trai ua770e5f 2015-08-21 Mark: label-lookup 1... 240/399/542 44.3%/73.6% mrr 0.522 avgtime 1176.910
+	moviesC-trai va770e5f 2015-08-21 Mark: label-lookup 1... 287/388/542 53.0%/71.6% mrr 0.596 avgtime 1351.434
 
 Top-5 per clue, concept score AF contains logPopularity:
 
@@ -546,3 +552,48 @@ The above plus same-label concepts sharing the same RR rank:
 	moviesC-trai uc2adc54 2015-10-02 CluesToConcepts Labe... 256/406/542 47.2%/74.9% mrr 0.549 avgtime 813.521
 	moviesC-trai vc2adc54 2015-10-02 CluesToConcepts Labe... 297/397/542 54.8%/73.2% mrr 0.612 avgtime 983.578
 
+Retesting with New Baseline
+---------------------------
+
+The new baseline is:
+
+	moviesC-test  fb0865b 2015-10-07 Merge branch 'master... 105/165/233 45.1%/70.8% mrr 0.520 avgtime 590.383
+	moviesC-test ufb0865b 2015-10-07 Merge branch 'master... 98/176/233 42.1%/75.5% mrr 0.500 avgtime 451.362
+	moviesC-test vfb0865b 2015-10-07 Merge branch 'master... 107/165/233 45.9%/70.8% mrr 0.525 avgtime 535.190
+	moviesC-trai  fb0865b 2015-10-07 Merge branch 'master... 316/389/542 58.3%/71.8% mrr 0.634 avgtime 1565.001
+	moviesC-trai ufb0865b 2015-10-07 Merge branch 'master... 243/399/542 44.8%/73.6% mrr 0.524 avgtime 1218.373
+	moviesC-trai vfb0865b 2015-10-07 Merge branch 'master... 286/389/542 52.8%/71.8% mrr 0.594 avgtime 1438.145
+
+The main entity-linking version is now **pasky's choice**
+(top 5 concepts per clue, sorted by score) with
+same-label concepts sharing the same RR rank
+and including RR of the source clue:
+
+	moviesC-test  ab04e7d 2015-10-02 CluesToConcepts Labe... 101/165/233 43.3%/70.8% mrr 0.511 avgtime 435.469
+	moviesC-test uab04e7d 2015-10-02 CluesToConcepts Labe... 100/175/233 42.9%/75.1% mrr 0.510 avgtime 306.597
+	moviesC-test vab04e7d 2015-10-02 CluesToConcepts Labe... 101/165/233 43.3%/70.8% mrr 0.512 avgtime 380.044
+	moviesC-trai  ab04e7d 2015-10-02 CluesToConcepts Labe... 328/400/542 60.5%/73.8% mrr 0.657 avgtime 1133.952
+	moviesC-trai uab04e7d 2015-10-02 CluesToConcepts Labe... 250/406/542 46.1%/74.9% mrr 0.547 avgtime 812.428
+	moviesC-trai vab04e7d 2015-10-02 CluesToConcepts Labe... 292/400/542 53.9%/73.8% mrr 0.613 avgtime 1003.900
+
+Hold-out test with disabled same-label rank-sharing:
+
+	moviesC-test  c4818d0 2015-10-07 Merge branch 'f/labe... 101/166/233 43.3%/71.2% mrr 0.508 avgtime 435.964
+	moviesC-test uc4818d0 2015-10-07 Merge branch 'f/labe... 97/175/233 41.6%/75.1% mrr 0.502 avgtime 307.855
+	moviesC-test vc4818d0 2015-10-07 Merge branch 'f/labe... 101/166/233 43.3%/71.2% mrr 0.511 avgtime 380.892
+	moviesC-trai  c4818d0 2015-10-07 Merge branch 'f/labe... 320/397/542 59.0%/73.2% mrr 0.644 avgtime 1151.758
+	moviesC-trai uc4818d0 2015-10-07 Merge branch 'f/labe... 260/406/542 48.0%/74.9% mrr 0.556 avgtime 828.326
+	moviesC-trai vc4818d0 2015-10-07 Merge branch 'f/labe... 296/397/542 54.6%/73.2% mrr 0.612 avgtime 1021.199
+
+Hold-out test with disabled RR of the source clue:
+
+	moviesC-test  9de9f9f 2015-10-07 Revert "ConceptRr ->... 96/163/233 41.2%/70.0% mrr 0.495 avgtime 437.958
+	moviesC-test u9de9f9f 2015-10-07 Revert "ConceptRr ->... 95/175/233 40.8%/75.1% mrr 0.493 avgtime 310.174
+	moviesC-test v9de9f9f 2015-10-07 Revert "ConceptRr ->... 99/163/233 42.5%/70.0% mrr 0.504 avgtime 382.783
+	moviesC-trai  9de9f9f 2015-10-07 Revert "ConceptRr ->... 323/398/542 59.6%/73.4% mrr 0.650 avgtime 1147.611
+	moviesC-trai u9de9f9f 2015-10-07 Revert "ConceptRr ->... 256/406/542 47.2%/74.9% mrr 0.553 avgtime 826.921
+	moviesC-trai v9de9f9f 2015-10-07 Revert "ConceptRr ->... 294/398/542 54.2%/73.4% mrr 0.611 avgtime 1016.627
+
+Adding the (logPop, labelProb) concept features:
+
+	wip
