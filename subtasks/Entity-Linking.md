@@ -310,6 +310,8 @@ took only concepts with probability from classifier higher than 0.5
 
 At this point, we made a few bugfixes and started end-to-end experiments too.
 
+XXX remeasure with fixed baseline
+
 Top-5 per clue, concept score AF contains logPopularity:
 
 	moviesC-test  36942ad 2015-09-30 CluesToConcepts: Fil... 106/164/233 45.5%/70.4% mrr 0.525 avgtime 496.340
@@ -512,3 +514,35 @@ Concepts with p>0.25:
 	MRR for questions with missing concepts:        0.465 (wΔ 0.030)
 	MRR for questions with no concepts at all:      0.060 (wΔ 0.148)
 	total MRR: 0.486
+
+Let's come back to **pasky's choice**.
+Interesting issue is reduction in score when changing the concept score AF
+to the classifier output.
+Unfortunately, adding the (logPop, labelProb) concept features overfits:
+
+	moviesC-test  c6fb40e 2015-10-01 AF: +ConceptLogPop, ... 101/165/233 43.3%/70.8% mrr 0.509 avgtime 467.276
+	moviesC-test uc6fb40e 2015-10-01 AF: +ConceptLogPop, ... 101/176/233 43.3%/75.5% mrr 0.512 avgtime 336.097
+	moviesC-test vc6fb40e 2015-10-01 AF: +ConceptLogPop, ... 106/165/233 45.5%/70.8% mrr 0.527 avgtime 411.957
+	moviesC-trai  c6fb40e 2015-10-01 AF: +ConceptLogPop, ... 323/399/542 59.6%/73.6% mrr 0.650 avgtime 1139.667
+	moviesC-trai uc6fb40e 2015-10-01 AF: +ConceptLogPop, ... 252/406/542 46.5%/74.9% mrr 0.547 avgtime 851.701
+	moviesC-trai vc6fb40e 2015-10-01 AF: +ConceptLogPop, ... 296/399/542 54.6%/73.6% mrr 0.612 avgtime 1016.868
+
+Also, adding RR of the source clue (sorted by produced concept scores)
+overfits:
+
+	moviesC-test  23620f9 2015-10-02 Merge remote-trackin... 98/166/233 42.1%/71.2% mrr 0.502 avgtime 473.172
+	moviesC-test u23620f9 2015-10-02 Merge remote-trackin... 97/176/233 41.6%/75.5% mrr 0.505 avgtime 338.977
+	moviesC-test v23620f9 2015-10-02 Merge remote-trackin... 102/166/233 43.8%/71.2% mrr 0.509 avgtime 416.514
+	moviesC-trai  23620f9 2015-10-02 Merge remote-trackin... 321/398/542 59.2%/73.4% mrr 0.644 avgtime 1112.087
+	moviesC-trai u23620f9 2015-10-02 Merge remote-trackin... 260/406/542 48.0%/74.9% mrr 0.554 avgtime 819.984
+	moviesC-trai v23620f9 2015-10-02 Merge remote-trackin... 297/398/542 54.8%/73.4% mrr 0.610 avgtime 989.856
+
+The above plus same-label concepts sharing the same RR rank:
+
+	moviesC-test  c2adc54 2015-10-02 CluesToConcepts Labe... 108/166/233 46.4%/71.2% mrr 0.520 avgtime 458.249
+	moviesC-test uc2adc54 2015-10-02 CluesToConcepts Labe... 99/176/233 42.5%/75.5% mrr 0.502 avgtime 325.615
+	moviesC-test vc2adc54 2015-10-02 CluesToConcepts Labe... 105/166/233 45.1%/71.2% mrr 0.515 avgtime 402.197
+	moviesC-trai  c2adc54 2015-10-02 CluesToConcepts Labe... 314/397/542 57.9%/73.2% mrr 0.636 avgtime 1104.468
+	moviesC-trai uc2adc54 2015-10-02 CluesToConcepts Labe... 256/406/542 47.2%/74.9% mrr 0.549 avgtime 813.521
+	moviesC-trai vc2adc54 2015-10-02 CluesToConcepts Labe... 297/397/542 54.8%/73.2% mrr 0.612 avgtime 983.578
+
