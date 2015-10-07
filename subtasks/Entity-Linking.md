@@ -613,3 +613,11 @@ Removing the top-5 restriction:
 	moviesC-trai  1a63f90 2015-10-01 CluesToConcepts: Pro... 323/400/542 59.6%/73.8% mrr 0.652 avgtime 1628.066
 	moviesC-trai u1a63f90 2015-10-01 CluesToConcepts: Pro... 250/410/542 46.1%/75.6% mrr 0.544 avgtime 1260.323
 	moviesC-trai v1a63f90 2015-10-01 CluesToConcepts: Pro... 288/400/542 53.1%/73.8% mrr 0.608 avgtime 1498.734
+
+TODO
+----
+
+  * curated with new baseline (wip)
+  * curated with new main entity-linking version (wip)
+  * commit new models for both curated, moviesC
+  * webquestions retest baseline, new
