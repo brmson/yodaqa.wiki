@@ -576,6 +576,8 @@ and including RR of the source clue:
 	moviesC-trai uab04e7d 2015-10-02 CluesToConcepts Labe... 250/406/542 46.1%/74.9% mrr 0.547 avgtime 812.428
 	moviesC-trai vab04e7d 2015-10-02 CluesToConcepts Labe... 292/400/542 53.9%/73.8% mrr 0.613 avgtime 1003.900
 
+Relative to this baseline, we have retested the following...
+
 Hold-out test with disabled same-label rank-sharing:
 
 	moviesC-test  c4818d0 2015-10-07 Merge branch 'f/labe... 101/166/233 43.3%/71.2% mrr 0.508 avgtime 435.964
@@ -595,5 +597,14 @@ Hold-out test with disabled RR of the source clue:
 	moviesC-trai v9de9f9f 2015-10-07 Revert "ConceptRr ->... 294/398/542 54.2%/73.4% mrr 0.611 avgtime 1016.627
 
 Adding the (logPop, labelProb) concept features:
+
+	moviesC-test  c6d061d 2015-10-01 AF: +ConceptLogPop, ... 97/165/233 41.6%/70.8% mrr 0.507 avgtime 445.602
+	moviesC-test uc6d061d 2015-10-01 AF: +ConceptLogPop, ... 99/175/233 42.5%/75.1% mrr 0.501 avgtime 316.490
+	moviesC-test vc6d061d 2015-10-01 AF: +ConceptLogPop, ... 97/165/233 41.6%/70.8% mrr 0.503 avgtime 390.746
+	moviesC-trai  c6d061d 2015-10-01 AF: +ConceptLogPop, ... 319/398/542 58.9%/73.4% mrr 0.646 avgtime 1158.988
+	moviesC-trai uc6d061d 2015-10-01 AF: +ConceptLogPop, ... 250/406/542 46.1%/74.9% mrr 0.547 avgtime 836.163
+	moviesC-trai vc6d061d 2015-10-01 AF: +ConceptLogPop, ... 295/398/542 54.4%/73.4% mrr 0.610 avgtime 1027.906
+
+Removing the top-5 restriction:
 
 	wip
