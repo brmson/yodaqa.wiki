@@ -55,8 +55,14 @@ Baseline:
 	moviesC-trai  ab04e7d 2015-10-02 CluesToConcepts Labe... 328/400/542 60.5%/73.8% mrr 0.657 avgtime 1133.952
 	moviesC-trai uab04e7d 2015-10-02 CluesToConcepts Labe... 250/406/542 46.1%/74.9% mrr 0.547 avgtime 812.428
 	moviesC-trai vab04e7d 2015-10-02 CluesToConcepts Labe... 292/400/542 53.9%/73.8% mrr 0.613 avgtime 1003.900
+	curated-test  1f0b793 2015-10-08 Merge branch 'f/labe... 153/282/430 35.6%/65.6% mrr 0.433 avgtime 2456.937
+	curated-test u1f0b793 2015-10-08 Merge branch 'f/labe... 147/333/430 34.2%/77.4% mrr 0.433 avgtime 2226.956
+	curated-test v1f0b793 2015-10-08 Merge branch 'f/labe... 153/282/430 35.6%/65.6% mrr 0.434 avgtime 2387.664
+	curated-trai  1f0b793 2015-10-08 Merge branch 'f/labe... 294/305/430 68.4%/70.9% mrr 0.694 avgtime 3316.498
+	curated-trai u1f0b793 2015-10-08 Merge branch 'f/labe... 173/334/430 40.2%/77.7% mrr 0.493 avgtime 2951.546
+	curated-trai v1f0b793 2015-10-08 Merge branch 'f/labe... 253/305/430 58.8%/70.9% mrr 0.641 avgtime 3206.849
 
-Using embeddings and transformation matrix:
+Using embeddings and transformation matrix, trained on moviesC...
 
 	moviesC-test  22f3433 2015-10-08 Mbprop.txt: Retrain ... 102/169/233 43.8%/72.5% mrr 0.510 avgtime 490.464
 	moviesC-test u22f3433 2015-10-08 Mbprop.txt: Retrain ... 101/175/233 43.3%/75.1% mrr 0.509 avgtime 356.568
@@ -64,6 +70,15 @@ Using embeddings and transformation matrix:
 	moviesC-trai  22f3433 2015-10-08 Mbprop.txt: Retrain ... 332/400/542 61.3%/73.8% mrr 0.662 avgtime 1223.704
 	moviesC-trai u22f3433 2015-10-08 Mbprop.txt: Retrain ... 275/406/542 50.7%/74.9% mrr 0.578 avgtime 891.278
 	moviesC-trai v22f3433 2015-10-08 Mbprop.txt: Retrain ... 298/400/542 55.0%/73.8% mrr 0.618 avgtime 1090.162
+
+...or on curated...
+
+	curated-test  4445206 2015-10-08 StructuredPrimarySea... 148/284/430 34.4%/66.0% mrr 0.426 avgtime 2524.334
+	curated-test u4445206 2015-10-08 StructuredPrimarySea... 146/333/430 34.0%/77.4% mrr 0.427 avgtime 2280.070
+	curated-test v4445206 2015-10-08 StructuredPrimarySea... 157/284/430 36.5%/66.0% mrr 0.444 avgtime 2451.670
+	curated-trai  4445206 2015-10-08 StructuredPrimarySea... 300/307/430 69.8%/71.4% mrr 0.705 avgtime 3197.488
+	curated-trai u4445206 2015-10-08 StructuredPrimarySea... 175/334/430 40.7%/77.7% mrr 0.494 avgtime 2818.837
+	curated-trai v4445206 2015-10-08 StructuredPrimarySea... 261/307/430 60.7%/71.4% mrr 0.653 avgtime 3084.787
 
 Pending further investigation - it seems this overfits a bit...
 
