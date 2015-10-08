@@ -30,6 +30,20 @@ On v1.2, the impact of entity linking as measured on moviesC-concepts:
 	MRR for questions with no concepts at all:      0.007 (wΔ 0.058)
 	total MRR: 0.521
 
+FIXME update for master
+
+
+Baseline Approach [1.3]
+-----------------------
+
+Extra set of entity labels: The CrossWikis dataset.  (As used in Bast
+and Haussmann, 2015.)  Contains many aliases for entities, including
+probability of mapping (disregarding context).
+
+Performance (``concept_linking_performance.py``):
+
+	TODO
+
 
 Baseline Approach [v1.2]
 ------------------------
@@ -61,41 +75,18 @@ Performance (``concept_linking_performance.py``):
 	recall: 619/721, 85.853% 
 	F1 34.284%
 
+
 Investigated Alternatives
 -------------------------
 
-### DBpedia Spotlight
+We plan to add interactive entity selection step to the QA process
+as an optional part (mainly for the web interface).
 
-DBpedia Spotlight is a popular de facto reference in simple QA pipelines,
-apparently (e.g. some QALD, BioASQ contestants used it).  It can do
-both NER and NED, at once or separately.
+ClueWeb as processed by Google (Bast and Haussmann, 2015) also contains
+popularity info.
 
-Using DBpedia Spotlight should be pretty easy and might improve baseline
-significantly,
-though manual inspection shows that it also makes a lot of errors.
-**Work in progress** (just measuring moviesC-concepts impact for starters)
-by Roman now.
-
-**Outlook:** Augmenting DBpedia Spotlight (opensource) with our POS-tagging / deep
-parsing info (so that "win" is not translated to some baseballist
-with given name "Win") might be interesting.  We might also include
-word embeddings (almost ready).  This should improve both NER and NED
-performance.  But we first need to verify no better openly available
-alternative exists.
-
-performance(''spotlight_performance.py'')
-
-	:: per-question statistics
-	exact match: 90 questions
-	partial_match: 270 questions
-	not found: 182 questions
-	partial or exact match: 66.4206642066% questions
-	precision 40.999%, recall 57.472%, F1 45.425%
-
-	:: per-entity statistics
-	precision: 406/767, 52.9335071708% 
-	recall: 406/72,1 56.3106796117% 
-	F1 54.570%
+We should take question context in account, probably using semantic
+enrichment (vector embedding of entities using their descriptions).
 
 Other Ideas
 -----------
@@ -105,10 +96,6 @@ and low-effort.
 We have a CRF implementation for answer production already anyway.
 Compared to many other systems, we can leverage deep parse data.
 This would help only with NER, not NED.
-
-Extra set of entity labels: The CrossWikis dataset.  (As used in Bast
-and Haussmann, 2015.)  Also includes some relevance prediction.
-ClueWeb as processed by Google (ibid.) also contains popularity info.
 
 **STAGG:** (2015 state-of-art on WebQuestions) Uses S-MART, proprietary
 NER/NED by Microsoft.  Not open source.
@@ -274,8 +261,7 @@ The sqlite label lookup, with capitalization, sorted by 1 - probability (we set 
 	recall: 496/721, 68.793% 
 	F1 73.264%
 
-Combined Lookup Experiments
----------------------------
+### Combined Lookup Experiments
 
 Sqlite + fuzzy label lookup
 sorted by logistic regression classifier
@@ -552,8 +538,9 @@ The above plus same-label concepts sharing the same RR rank:
 	moviesC-trai uc2adc54 2015-10-02 CluesToConcepts Labe... 256/406/542 47.2%/74.9% mrr 0.549 avgtime 813.521
 	moviesC-trai vc2adc54 2015-10-02 CluesToConcepts Labe... 297/397/542 54.8%/73.2% mrr 0.612 avgtime 983.578
 
-Retesting with New Baseline
----------------------------
+**Verdict:** Merged into master!
+
+### Retesting with New Baseline
 
 The new baseline is:
 
@@ -634,8 +621,39 @@ curated main new version:
 	curated-trai u1f0b793 2015-10-08 Merge branch 'f/labe... 173/334/430 40.2%/77.7% mrr 0.493 avgtime 2951.546
 	curated-trai v1f0b793 2015-10-08 Merge branch 'f/labe... 253/305/430 58.8%/70.9% mrr 0.641 avgtime 3206.849
 
+**TODO:** webquestions retest baseline, new
 
-TODO
-----
 
-  * webquestions retest baseline, new
+DBpedia Spotlight Experiments
+-----------------------------
+
+DBpedia Spotlight is a popular de facto reference in simple QA pipelines,
+apparently (e.g. some QALD, BioASQ contestants used it).  It can do
+both NER and NED, at once or separately.
+
+Using DBpedia Spotlight should be pretty easy and might improve baseline
+significantly,
+though manual inspection shows that it also makes a lot of errors.
+
+**Outlook:** Augmenting DBpedia Spotlight (opensource) with our POS-tagging / deep
+parsing info (so that "win" is not translated to some baseballist
+with given name "Win") might be interesting.  We might also include
+word embeddings (almost ready).  This should improve both NER and NED
+performance.  But we first need to verify no better openly available
+alternative exists.
+
+performance(''spotlight_performance.py'')
+
+	:: per-question statistics
+	exact match: 90 questions
+	partial_match: 270 questions
+	not found: 182 questions
+	partial or exact match: 66.4206642066% questions
+	precision 40.999%, recall 57.472%, F1 45.425%
+
+	:: per-entity statistics
+	precision: 406/767, 52.9335071708% 
+	recall: 406/72,1 56.3106796117% 
+	F1 54.570%
+
+**Verdict:** Too weak recall, slow.
