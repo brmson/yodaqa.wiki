@@ -67,6 +67,12 @@ Using embeddings and transformation matrix:
 
 Pending further investigation - it seems this overfits a bit...
 
+Ideas:
+
+  * LAT or some "wide-LAT" instead of full question (or in ensemble, a second matrix)
+  * CNN
+  * "informed convolution" with max-pool integrating wide-LAT and rest of sentence (or possibly some other identified chunks)
+
 
 In Progress: Branched FBpaths (or, FBgraph)
 -------------------------------------------
