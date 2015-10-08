@@ -79,6 +79,9 @@ Performance (``concept_linking_performance.py``):
 Investigated Alternatives
 -------------------------
 
+We should create a blacklist of common but never appropriate concepts
+(like "name").
+
 We plan to add interactive entity selection step to the QA process
 as an optional part (mainly for the web interface).
 

@@ -82,6 +82,25 @@ Using embeddings and transformation matrix, trained on moviesC...
 
 Pending further investigation - it seems this overfits a bit...
 
+Actually, what happens if we train on curated but apply to moviesC,
+or vice versa?
+
+	moviesC-test  2f685d4 2015-10-08 Mbprop on curated... 101/166/233 43.3%/71.2% mrr 0.514 avgtime 461.919
+	moviesC-test u2f685d4 2015-10-08 Mbprop on curated... 101/175/233 43.3%/75.1% mrr 0.516 avgtime 327.857
+	moviesC-test v2f685d4 2015-10-08 Mbprop on curated... 106/166/233 45.5%/71.2% mrr 0.526 avgtime 406.005
+	moviesC-trai  2f685d4 2015-10-08 Mbprop on curated... 328/400/542 60.5%/73.8% mrr 0.657 avgtime 1201.842
+	moviesC-trai u2f685d4 2015-10-08 Mbprop on curated... 262/406/542 48.3%/74.9% mrr 0.564 avgtime 875.238
+	moviesC-trai v2f685d4 2015-10-08 Mbprop on curated... 305/400/542 56.3%/73.8% mrr 0.627 avgtime 1070.478
+
+	curated-test  a44d2e2 2015-10-08 Mbprop on moviesC... 145/286/430 33.7%/66.5% mrr 0.417 avgtime 4122.357
+	curated-test ua44d2e2 2015-10-08 Mbprop on moviesC... 146/333/430 34.0%/77.4% mrr 0.426 avgtime 3933.659
+	curated-test va44d2e2 2015-10-08 Mbprop on moviesC... 143/286/430 33.3%/66.5% mrr 0.423 avgtime 4071.076
+	curated-trai  a44d2e2 2015-10-08 Mbprop on moviesC... 295/302/430 68.6%/70.2% mrr 0.694 avgtime 4563.561
+	curated-trai ua44d2e2 2015-10-08 Mbprop on moviesC... 180/334/430 41.9%/77.7% mrr 0.504 avgtime 4277.613
+	curated-trai va44d2e2 2015-10-08 Mbprop on moviesC... 252/302/430 58.6%/70.2% mrr 0.637 avgtime 4487.528
+
+Definitely helps overfitting on moviesC!
+
 
 In Progress: Branched FBpaths (or, FBgraph)
 -------------------------------------------
