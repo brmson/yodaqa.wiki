@@ -604,6 +604,15 @@ Removing the top-5 restriction:
 	moviesC-trai u1a63f90 2015-10-01 CluesToConcepts: Pro... 250/410/542 46.1%/75.6% mrr 0.544 avgtime 1260.323
 	moviesC-trai v1a63f90 2015-10-01 CluesToConcepts: Pro... 288/400/542 53.1%/73.8% mrr 0.608 avgtime 1498.734
 
+An extension - inhibiting entity linking on clue labels ``name|script|music|director|film|voice``:
+
+	moviesC-test  9fd9e63 2015-10-09 ConceptClassifier: R... 101/162/233 43.3%/69.5% mrr 0.503 avgtime 442.820
+	moviesC-test u9fd9e63 2015-10-09 ConceptClassifier: R... 102/176/233 43.8%/75.5% mrr 0.514 avgtime 310.597
+	moviesC-test v9fd9e63 2015-10-09 ConceptClassifier: R... 105/162/233 45.1%/69.5% mrr 0.518 avgtime 387.072
+	moviesC-trai  9fd9e63 2015-10-09 ConceptClassifier: R... 321/397/542 59.2%/73.2% mrr 0.649 avgtime 1228.061
+	moviesC-trai u9fd9e63 2015-10-09 ConceptClassifier: R... 250/405/542 46.1%/74.7% mrr 0.543 avgtime 904.139
+	moviesC-trai v9fd9e63 2015-10-09 ConceptClassifier: R... 294/397/542 54.2%/73.2% mrr 0.611 avgtime 1098.522
+
 ### Results on other datasets
 
 curated baseline:
