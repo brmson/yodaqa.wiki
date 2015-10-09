@@ -321,6 +321,12 @@ Baseline (v1.2 + some bugfixes) for this was:
 	moviesC-trai  fb0865b 2015-10-07 Merge branch 'master... 316/389/542 58.3%/71.8% mrr 0.634 avgtime 1565.001
 	moviesC-trai ufb0865b 2015-10-07 Merge branch 'master... 243/399/542 44.8%/73.6% mrr 0.524 avgtime 1218.373
 	moviesC-trai vfb0865b 2015-10-07 Merge branch 'master... 286/389/542 52.8%/71.8% mrr 0.594 avgtime 1438.145
+	wq-test-ovt-  ef7b591 2015-10-08 AnswerScoreDecisionF... 737/1237/2032 36.3%/60.9% mrr 0.436 avgtime 4360.088
+	wq-test-ovt- uef7b591 2015-10-08 AnswerScoreDecisionF... 695/1349/2032 34.2%/66.4% mrr 0.418 avgtime 3781.112
+	wq-test-ovt- vef7b591 2015-10-08 AnswerScoreDecisionF... 742/1237/2032 36.5%/60.9% mrr 0.437 avgtime 4148.053
+	wq-train-ovt  4fb633b 2015-10-08 .... 1677/2449/3778 44.4%/64.8% mrr 0.512 avgtime 13400.522
+	wq-train-ovt u4fb633b 2015-10-08 .... 1500/2616/3778 39.7%/69.2% mrr 0.471 avgtime 11812.501
+	wq-train-ovt v4fb633b 2015-10-08 .... 1624/2449/3778 43.0%/64.8% mrr 0.499 avgtime 12872.868
 	curated-test  542b74d 2015-10-07 Merge branch 'master... 139/287/430 32.3%/66.7% mrr 0.412 avgtime 2506.641
 	curated-test u542b74d 2015-10-07 Merge branch 'master... 148/332/430 34.4%/77.2% mrr 0.429 avgtime 2265.224
 	curated-test v542b74d 2015-10-07 Merge branch 'master... 137/287/430 31.9%/66.7% mrr 0.417 avgtime 2434.493
