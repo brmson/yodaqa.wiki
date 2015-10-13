@@ -303,6 +303,17 @@ d/movies + f/property-movies:
 	moviesC-trai u82127fb 2015-09-21 Merge remote-trackin... 255/394/542 47.0%/72.7% mrr 0.541 avgtime 1292.447
 	moviesC-trai v82127fb 2015-09-21 Merge remote-trackin... 296/385/542 54.6%/71.0% mrr 0.602 avgtime 1469.397
 
+Master baseline retrained on entity linking data instead of original key gold standard
+(no branching):
+
+	moviesC-test  2f815ed 2015-10-13 Merge branch 'd/movi... 98/161/233 42.1%/69.1% mrr 0.487 avgtime 497.351
+	moviesC-test u2f815ed 2015-10-13 Merge branch 'd/movi... 101/176/233 43.3%/75.5% mrr 0.504 avgtime 359.551
+	moviesC-test v2f815ed 2015-10-13 Merge branch 'd/movi... 101/161/233 43.3%/69.1% mrr 0.501 avgtime 442.481
+	moviesC-trai  2f815ed 2015-10-13 Merge branch 'd/movi... 322/398/542 59.4%/73.4% mrr 0.648 avgtime 1180.531
+	moviesC-trai u2f815ed 2015-10-13 Merge branch 'd/movi... 258/406/542 47.6%/74.9% mrr 0.557 avgtime 854.945
+	moviesC-trai v2f815ed 2015-10-13 Merge branch 'd/movi... 290/398/542 53.5%/73.4% mrr 0.607 avgtime 1051.068
+
+
 ### Concept Classifier Experiments
 
 f/labels-classify branch to improve entity linking performance.
