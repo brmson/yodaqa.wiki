@@ -189,7 +189,7 @@ or benchmark instructions yet --- for simplicity to keep the common
 approach for both TREC and WQ based scenarios.  We'll probably drop
 this soon, though.
 
-Master baseline --- moviesC APR **75.1%**, MRR **0.510**.
+Master baseline --- moviesC APR **75.1%**, MRR **0.510**:
 
 	moviesC-test  ab04e7d 2015-10-02 CluesToConcepts Labe... 101/165/233 43.3%/70.8% mrr 0.511 avgtime 435.469
 	moviesC-test uab04e7d 2015-10-02 CluesToConcepts Labe... 100/175/233 42.9%/75.1% mrr 0.510 avgtime 306.597
@@ -197,6 +197,14 @@ Master baseline --- moviesC APR **75.1%**, MRR **0.510**.
 	moviesC-trai  ab04e7d 2015-10-02 CluesToConcepts Labe... 328/400/542 60.5%/73.8% mrr 0.657 avgtime 1133.952
 	moviesC-trai uab04e7d 2015-10-02 CluesToConcepts Labe... 250/406/542 46.1%/74.9% mrr 0.547 avgtime 812.428
 	moviesC-trai vab04e7d 2015-10-02 CluesToConcepts Labe... 292/400/542 53.9%/73.8% mrr 0.613 avgtime 1003.900
+	wq-test-ovt-  5fa891c 2015-10-09 Merge branch 'master... 775/1294/2032 38.1%/63.7% mrr 0.455 avgtime 3013.460
+	wq-test-ovt- u5fa891c 2015-10-09 Merge branch 'master... 740/1404/2032 36.4%/69.1% mrr 0.441 avgtime 2456.164
+	wq-test-ovt- v5fa891c 2015-10-09 Merge branch 'master... 783/1294/2032 38.5%/63.7% mrr 0.457 avgtime 2797.760
+	wq-train-ovt  5fa891c 2015-10-09 Merge branch 'master... 1769/2576/3778 46.8%/68.2% mrr 0.541 avgtime 30111.045
+	wq-train-ovt u5fa891c 2015-10-09 Merge branch 'master... 1606/2730/3778 42.5%/72.3% mrr 0.500 avgtime 28608.792
+	wq-train-ovt v5fa891c 2015-10-09 Merge branch 'master... 1687/2576/3778 44.7%/68.2% mrr 0.523 avgtime 29555.165
+
+(XXX: the wq results are without the blacklist)
 
 **v1.2**, **v1.1** (both same results) --- moviesC APR **75.5%**, MRR **0.494**; wq APR **67.3%**, MRR **0.425**:
 
