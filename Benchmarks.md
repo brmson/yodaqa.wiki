@@ -338,6 +338,15 @@ With branching enabled:
 
 wow much improvement... we'll have to look into this
 
+Adding an AF to denote branched paths origin is not helpful either:
+
+	moviesC-test  c7694f4 2015-10-13 Merge branch 'f/bran... 97/164/233 41.6%/70.4% mrr 0.494 avgtime 442.326
+	moviesC-test uc7694f4 2015-10-13 Merge branch 'f/bran... 100/176/233 42.9%/75.5% mrr 0.501 avgtime 313.034
+	moviesC-test vc7694f4 2015-10-13 Merge branch 'f/bran... 99/164/233 42.5%/70.4% mrr 0.503 avgtime 386.355
+	moviesC-trai  c7694f4 2015-10-13 Merge branch 'f/bran... 327/397/542 60.3%/73.2% mrr 0.654 avgtime 1209.263
+	moviesC-trai uc7694f4 2015-10-13 Merge branch 'f/bran... 248/404/542 45.8%/74.5% mrr 0.544 avgtime 891.545
+	moviesC-trai vc7694f4 2015-10-13 Merge branch 'f/bran... 289/397/542 53.3%/73.2% mrr 0.605 avgtime 1080.002
+
 
 ### Concept Classifier Experiments
 
