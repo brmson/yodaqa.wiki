@@ -312,6 +312,31 @@ Master baseline retrained on entity linking data instead of original key gold st
 	moviesC-trai  2f815ed 2015-10-13 Merge branch 'd/movi... 322/398/542 59.4%/73.4% mrr 0.648 avgtime 1180.531
 	moviesC-trai u2f815ed 2015-10-13 Merge branch 'd/movi... 258/406/542 47.6%/74.9% mrr 0.557 avgtime 854.945
 	moviesC-trai v2f815ed 2015-10-13 Merge branch 'd/movi... 290/398/542 53.5%/73.4% mrr 0.607 avgtime 1051.068
+	wq-test-ovt-  2f815ed 2015-10-13 Merge branch 'd/movi... 768/1283/2032 37.8%/63.1% mrr 0.451 avgtime 2828.491
+	wq-test-ovt- u2f815ed 2015-10-13 Merge branch 'd/movi... 727/1399/2032 35.8%/68.8% mrr 0.437 avgtime 2276.505
+	wq-test-ovt- v2f815ed 2015-10-13 Merge branch 'd/movi... 761/1283/2032 37.5%/63.1% mrr 0.450 avgtime 2633.361
+	wq-train-ovt  2f815ed 2015-10-13 Merge branch 'd/movi... 1760/2595/3778 46.6%/68.7% mrr 0.540 avgtime 10442.763
+	wq-train-ovt u2f815ed 2015-10-13 Merge branch 'd/movi... 1597/2739/3778 42.3%/72.5% mrr 0.499 avgtime 8684.438
+	wq-train-ovt v2f815ed 2015-10-13 Merge branch 'd/movi... 1689/2595/3778 44.7%/68.7% mrr 0.524 avgtime 9839.874
+
+(so we are slightly worse off, but not much; we'll fix this again later)
+
+With branching enabled:
+
+	moviesC-test  05fd8c9 2015-10-13 Merge branch 'f/bran... 94/164/233 40.3%/70.4% mrr 0.488 avgtime 600.736
+	moviesC-test u05fd8c9 2015-10-13 Merge branch 'f/bran... 102/176/233 43.8%/75.5% mrr 0.503 avgtime 496.980
+	moviesC-test v05fd8c9 2015-10-13 Merge branch 'f/bran... 98/164/233 42.1%/70.4% mrr 0.497 avgtime 556.811
+	moviesC-trai  05fd8c9 2015-10-13 Merge branch 'f/bran... 325/399/542 60.0%/73.6% mrr 0.653 avgtime 1148.128
+	moviesC-trai u05fd8c9 2015-10-13 Merge branch 'f/bran... 253/405/542 46.7%/74.7% mrr 0.549 avgtime 886.998
+	moviesC-trai v05fd8c9 2015-10-13 Merge branch 'f/bran... 293/399/542 54.1%/73.6% mrr 0.612 avgtime 1039.303
+	wq-test-ovt-  05fd8c9 2015-10-13 Merge branch 'f/bran... 762/1276/2032 37.5%/62.8% mrr 0.448 avgtime 3071.066
+	wq-test-ovt- u05fd8c9 2015-10-13 Merge branch 'f/bran... 725/1396/2032 35.7%/68.7% mrr 0.436 avgtime 2516.684
+	wq-test-ovt- v05fd8c9 2015-10-13 Merge branch 'f/bran... 751/1276/2032 37.0%/62.8% mrr 0.444 avgtime 2854.658
+	wq-train-ovt  05fd8c9 2015-10-13 Merge branch 'f/bran... 1778/2579/3778 47.1%/68.3% mrr 0.542 avgtime 9641.624
+	wq-train-ovt u05fd8c9 2015-10-13 Merge branch 'f/bran... 1603/2737/3778 42.4%/72.4% mrr 0.499 avgtime 8174.906
+	wq-train-ovt v05fd8c9 2015-10-13 Merge branch 'f/bran... 1701/2579/3778 45.0%/68.3% mrr 0.524 avgtime 9083.129
+
+wow much improvement... we'll have to look into this
 
 
 ### Concept Classifier Experiments
