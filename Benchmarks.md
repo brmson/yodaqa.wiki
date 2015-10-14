@@ -347,6 +347,15 @@ Adding an AF to denote branched paths origin is not helpful either:
 	moviesC-trai uc7694f4 2015-10-13 Merge branch 'f/bran... 248/404/542 45.8%/74.5% mrr 0.544 avgtime 891.545
 	moviesC-trai vc7694f4 2015-10-13 Merge branch 'f/bran... 289/397/542 53.3%/73.2% mrr 0.605 avgtime 1080.002
 
+What *is* helpful is adding a substring label match as an alternative to precise mid match:
+
+	moviesC-test  e30c190 2015-10-14 Merge branch 'f/bran... 108/166/233 46.4%/71.2% mrr 0.531 avgtime 699.670
+	moviesC-test ue30c190 2015-10-14 Merge branch 'f/bran... 109/179/233 46.8%/76.8% mrr 0.540 avgtime 560.314
+	moviesC-test ve30c190 2015-10-14 Merge branch 'f/bran... 111/166/233 47.6%/71.2% mrr 0.542 avgtime 644.027
+	moviesC-trai  e30c190 2015-10-14 Merge branch 'f/bran... 345/409/542 63.7%/75.5% mrr 0.681 avgtime 1939.033
+	moviesC-trai ue30c190 2015-10-14 Merge branch 'f/bran... 263/420/542 48.5%/77.5% mrr 0.568 avgtime 1594.000
+	moviesC-trai ve30c190 2015-10-14 Merge branch 'f/bran... 306/409/542 56.5%/75.5% mrr 0.630 avgtime 1805.225
+
 
 ### Concept Classifier Experiments
 
