@@ -356,6 +356,51 @@ What *is* helpful is adding a substring label match as an alternative to precise
 	moviesC-trai ue30c190 2015-10-14 Merge branch 'f/bran... 263/420/542 48.5%/77.5% mrr 0.568 avgtime 1594.000
 	moviesC-trai ve30c190 2015-10-14 Merge branch 'f/bran... 306/409/542 56.5%/75.5% mrr 0.630 avgtime 1805.225
 
+A series of tweaks ('sv=', sv lemmas, including freebaseKeys in concepts) is a regression, though:
+
+	moviesC-test  cc2525e 2015-10-15 Merge branch 'd/movi... 114/167/233 48.9%/71.7% mrr 0.551 avgtime 629.644  
+	moviesC-test ucc2525e 2015-10-15 Merge branch 'd/movi... 98/179/233 42.1%/76.8% mrr 0.503 avgtime 492.429
+	moviesC-test vcc2525e 2015-10-15 Merge branch 'd/movi... 109/167/233 46.8%/71.7% mrr 0.538 avgtime 573.378
+	moviesC-trai  cc2525e 2015-10-15 Merge branch 'd/movi... 342/409/542 63.1%/75.5% mrr 0.677 avgtime 2371.658
+	moviesC-trai ucc2525e 2015-10-15 Merge branch 'd/movi... 249/417/542 45.9%/76.9% mrr 0.549 avgtime 1707.177
+	moviesC-trai vcc2525e 2015-10-15 Merge branch 'd/movi... 310/409/542 57.2%/75.5% mrr 0.635 avgtime 2238.887
+
+On top of that, blending substring label and mid witness matches distinction in paths gives a gain again:
+
+	moviesC-test  f2bd7ea 2015-10-15 Merge remote-trackin... 120/169/233 51.5%/72.5% mrr 0.566 avgtime 557.040
+	moviesC-test uf2bd7ea 2015-10-15 Merge remote-trackin... 108/179/233 46.4%/76.8% mrr 0.536 avgtime 415.805
+	moviesC-test vf2bd7ea 2015-10-15 Merge remote-trackin... 117/169/233 50.2%/72.5% mrr 0.561 avgtime 500.180
+	moviesC-trai  f2bd7ea 2015-10-15 Merge remote-trackin... 345/413/542 63.7%/76.2% mrr 0.684 avgtime 18331.533
+	moviesC-trai uf2bd7ea 2015-10-15 Merge remote-trackin... 255/417/542 47.0%/76.9% mrr 0.558 avgtime 1574.822
+	moviesC-trai vf2bd7ea 2015-10-15 Merge remote-trackin... 301/413/542 55.5%/76.2% mrr 0.625 avgtime 18199.613
+
+Seems like sv lemmas is the troublesome part - switching back to the surface form, we get:
+
+	moviesC-test  ba19554 2015-10-15 .... 116/170/233 49.8%/73.0% mrr 0.564 avgtime 569.032
+	moviesC-test uba19554 2015-10-15 .... 111/179/233 47.6%/76.8% mrr 0.549 avgtime 430.559
+	moviesC-test vba19554 2015-10-15 .... 114/170/233 48.9%/73.0% mrr 0.558 avgtime 513.425
+	moviesC-trai  ba19554 2015-10-15 .... 355/414/542 65.5%/76.4% mrr 0.697 avgtime 2473.663
+	moviesC-trai uba19554 2015-10-15 .... 267/418/542 49.3%/77.1% mrr 0.567 avgtime 1780.444
+	moviesC-trai vba19554 2015-10-15 .... 316/414/542 58.3%/76.4% mrr 0.644 avgtime 2338.498
+
+Having both sv surface and lemma forms seems like an okay compromise:
+
+	moviesC-test  77557f9 2015-10-15 Merge branch 'd/movi... 111/166/233 47.6%/71.2% mrr 0.540 avgtime 558.860
+	moviesC-test u77557f9 2015-10-15 Merge branch 'd/movi... 108/179/233 46.4%/76.8% mrr 0.537 avgtime 420.908
+	moviesC-test v77557f9 2015-10-15 Merge branch 'd/movi... 111/166/233 47.6%/71.2% mrr 0.543 avgtime 503.856
+	moviesC-trai  77557f9 2015-10-15 Merge branch 'd/movi... 350/413/542 64.6%/76.2% mrr 0.689 avgtime 2313.882
+	moviesC-trai u77557f9 2015-10-15 Merge branch 'd/movi... 263/420/542 48.5%/77.5% mrr 0.570 avgtime 1649.458
+	moviesC-trai v77557f9 2015-10-15 Merge branch 'd/movi... 297/413/542 54.8%/76.2% mrr 0.620 avgtime 2183.519
+
+Relative to e30c190, n-gram matching (f/ngram-fbpath) improves AP recall but tends to overfit:
+
+	moviesC-test  3ec3e57 2015-10-15 DBpediaTitles: Also ... 111/174/233 47.6%/74.7% mrr 0.555 avgtime 1168.290
+	moviesC-test u3ec3e57 2015-10-15 DBpediaTitles: Also ... 104/184/233 44.6%/79.0% mrr 0.528 avgtime 1066.482
+	moviesC-test v3ec3e57 2015-10-15 DBpediaTitles: Also ... 108/174/233 46.4%/74.7% mrr 0.548 avgtime 1131.598
+	moviesC-trai  3ec3e57 2015-10-15 DBpediaTitles: Also ... 374/440/542 69.0%/81.2% mrr 0.735 avgtime 2627.041
+	moviesC-trai u3ec3e57 2015-10-15 DBpediaTitles: Also ... 280/450/542 51.7%/83.0% mrr 0.602 avgtime 2340.940
+	moviesC-trai v3ec3e57 2015-10-15 DBpediaTitles: Also ... 334/440/542 61.6%/81.2% mrr 0.685 avgtime 2526.941
+
 
 ### Concept Classifier Experiments
 
