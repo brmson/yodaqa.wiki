@@ -392,7 +392,8 @@ Having both sv surface and lemma forms seems like an okay compromise:
 	moviesC-trai u77557f9 2015-10-15 Merge branch 'd/movi... 263/420/542 48.5%/77.5% mrr 0.570 avgtime 1649.458
 	moviesC-trai v77557f9 2015-10-15 Merge branch 'd/movi... 297/413/542 54.8%/76.2% mrr 0.620 avgtime 2183.519
 
-Relative to e30c190, n-gram matching (f/ngram-fbpath) improves AP recall but tends to overfit:
+Relative to e30c190, n-gram matching (f/ngram-fbpath) improves AP recall but tends to overfit
+(but it also has a bug - many concepts appear twice!):
 
 	moviesC-test  3ec3e57 2015-10-15 DBpediaTitles: Also ... 111/174/233 47.6%/74.7% mrr 0.555 avgtime 1168.290
 	moviesC-test u3ec3e57 2015-10-15 DBpediaTitles: Also ... 104/184/233 44.6%/79.0% mrr 0.528 avgtime 1066.482
@@ -400,6 +401,32 @@ Relative to e30c190, n-gram matching (f/ngram-fbpath) improves AP recall but ten
 	moviesC-trai  3ec3e57 2015-10-15 DBpediaTitles: Also ... 374/440/542 69.0%/81.2% mrr 0.735 avgtime 2627.041
 	moviesC-trai u3ec3e57 2015-10-15 DBpediaTitles: Also ... 280/450/542 51.7%/83.0% mrr 0.602 avgtime 2340.940
 	moviesC-trai v3ec3e57 2015-10-15 DBpediaTitles: Also ... 334/440/542 61.6%/81.2% mrr 0.685 avgtime 2526.941
+
+With the bugfix and relative to 77557f9, we have a clear gain:
+
+	moviesC-test  91aae7e 2015-10-15 Merge branch 'd/movi... 115/174/233 49.4%/74.7% mrr 0.562 avgtime 638.154
+	moviesC-test u91aae7e 2015-10-15 Merge branch 'd/movi... 109/183/233 46.8%/78.5% mrr 0.546 avgtime 498.559
+	moviesC-test v91aae7e 2015-10-15 Merge branch 'd/movi... 114/174/233 48.9%/74.7% mrr 0.558 avgtime 582.849
+	moviesC-trai  91aae7e 2015-10-15 Merge branch 'd/movi... 354/437/542 65.3%/80.6% mrr 0.716 avgtime 2502.377
+	moviesC-trai u91aae7e 2015-10-15 Merge branch 'd/movi... 284/444/542 52.4%/81.9% mrr 0.609 avgtime 1811.138
+	moviesC-trai v91aae7e 2015-10-15 Merge branch 'd/movi... 322/437/542 59.4%/80.6% mrr 0.671 avgtime 2365.744
+
+Another improvement (precision, but also speed and memory!) is upper bound to total number of properties
+fetched for specific fbpaths (400).  This is the **final fbpath version**.  Huge improvement for moviesC,
+a slight step backwards for large2180 but we don't care that much right now.
+
+	moviesC-test  ed5d854 2015-10-16 Merge branch 'd/movi... 117/174/233 50.2%/74.7% mrr 0.563 avgtime 917.791
+	moviesC-test ued5d854 2015-10-16 Merge branch 'd/movi... 114/184/233 48.9%/79.0% mrr 0.562 avgtime 806.957
+	moviesC-test ved5d854 2015-10-16 Merge branch 'd/movi... 118/174/233 50.6%/74.7% mrr 0.570 avgtime 872.536
+	moviesC-trai  ed5d854 2015-10-16 Merge branch 'd/movi... 377/439/542 69.6%/81.0% mrr 0.739 avgtime 1879.071
+	moviesC-trai ued5d854 2015-10-16 Merge branch 'd/movi... 285/444/542 52.6%/81.9% mrr 0.607 avgtime 1589.188
+	moviesC-trai ved5d854 2015-10-16 Merge branch 'd/movi... 327/439/542 60.3%/81.0% mrr 0.678 avgtime 1766.049
+	large2180-te  0996891 2015-10-15 FreebaseOntology: PR... 216/432/694 31.1%/62.2% mrr 0.395 avgtime 4459.942
+	large2180-te u0996891 2015-10-15 FreebaseOntology: PR... 208/524/694 30.0%/75.5% mrr 0.382 avgtime 4093.394
+	large2180-te v0996891 2015-10-15 FreebaseOntology: PR... 216/432/694 31.1%/62.2% mrr 0.391 avgtime 4367.245
+	large2180-tr  0996891 2015-10-15 FreebaseOntology: PR... 709/924/1479 47.9%/62.5% mrr 0.538 avgtime 11800.529
+	large2180-tr u0996891 2015-10-15 FreebaseOntology: PR... 465/1063/1479 31.4%/71.9% mrr 0.396 avgtime 10655.322
+	large2180-tr v0996891 2015-10-15 FreebaseOntology: PR... 602/924/1479 40.7%/62.5% mrr 0.483 avgtime 11546.237
 
 
 ### Concept Classifier Experiments
