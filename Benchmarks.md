@@ -90,14 +90,14 @@ Baselines
 
 We use the **master** branch to measure TREC-based QA.
 
-Master baseline --- curated APR **77.4%**, MRR **0.433**:
+Master baseline --- large2180 APR **75.5%**, MRR **0.382**:
 
-	curated-test  1f0b793 2015-10-08 Merge branch 'f/labe... 153/282/430 35.6%/65.6% mrr 0.433 avgtime 2456.937
-	curated-test u1f0b793 2015-10-08 Merge branch 'f/labe... 147/333/430 34.2%/77.4% mrr 0.433 avgtime 2226.956
-	curated-test v1f0b793 2015-10-08 Merge branch 'f/labe... 153/282/430 35.6%/65.6% mrr 0.434 avgtime 2387.664
-	curated-trai  1f0b793 2015-10-08 Merge branch 'f/labe... 294/305/430 68.4%/70.9% mrr 0.694 avgtime 3316.498
-	curated-trai u1f0b793 2015-10-08 Merge branch 'f/labe... 173/334/430 40.2%/77.7% mrr 0.493 avgtime 2951.546
-	curated-trai v1f0b793 2015-10-08 Merge branch 'f/labe... 253/305/430 58.8%/70.9% mrr 0.641 avgtime 3206.849
+	large2180-te  0996891 2015-10-15 FreebaseOntology: PR... 216/432/694 31.1%/62.2% mrr 0.395 avgtime 4459.942
+	large2180-te u0996891 2015-10-15 FreebaseOntology: PR... 208/524/694 30.0%/75.5% mrr 0.382 avgtime 4093.394
+	large2180-te v0996891 2015-10-15 FreebaseOntology: PR... 216/432/694 31.1%/62.2% mrr 0.391 avgtime 4367.245
+	large2180-tr  0996891 2015-10-15 FreebaseOntology: PR... 709/924/1479 47.9%/62.5% mrr 0.538 avgtime 11800.529
+	large2180-tr u0996891 2015-10-15 FreebaseOntology: PR... 465/1063/1479 31.4%/71.9% mrr 0.396 avgtime 10655.322
+	large2180-tr v0996891 2015-10-15 FreebaseOntology: PR... 602/924/1479 40.7%/62.5% mrr 0.483 avgtime 11546.237
 
 **v1.2** --- curated APR **77.2%**, MRR **0.439**; large2180 APR **74.8%**, MRR **0.411**:
 
@@ -189,22 +189,20 @@ or benchmark instructions yet --- for simplicity to keep the common
 approach for both TREC and WQ based scenarios.  We'll probably drop
 this soon, though.
 
-Master baseline --- moviesC APR **75.1%**, MRR **0.510**:
+Master baseline --- moviesC APR **79.0%**, MRR **0.562**; wq APR **69.1%**, MRR **0.474**:
 
-	moviesC-test  ab04e7d 2015-10-02 CluesToConcepts Labe... 101/165/233 43.3%/70.8% mrr 0.511 avgtime 435.469
-	moviesC-test uab04e7d 2015-10-02 CluesToConcepts Labe... 100/175/233 42.9%/75.1% mrr 0.510 avgtime 306.597
-	moviesC-test vab04e7d 2015-10-02 CluesToConcepts Labe... 101/165/233 43.3%/70.8% mrr 0.512 avgtime 380.044
-	moviesC-trai  ab04e7d 2015-10-02 CluesToConcepts Labe... 328/400/542 60.5%/73.8% mrr 0.657 avgtime 1133.952
-	moviesC-trai uab04e7d 2015-10-02 CluesToConcepts Labe... 250/406/542 46.1%/74.9% mrr 0.547 avgtime 812.428
-	moviesC-trai vab04e7d 2015-10-02 CluesToConcepts Labe... 292/400/542 53.9%/73.8% mrr 0.613 avgtime 1003.900
-	wq-test-ovt-  5fa891c 2015-10-09 Merge branch 'master... 775/1294/2032 38.1%/63.7% mrr 0.455 avgtime 3013.460
-	wq-test-ovt- u5fa891c 2015-10-09 Merge branch 'master... 740/1404/2032 36.4%/69.1% mrr 0.441 avgtime 2456.164
-	wq-test-ovt- v5fa891c 2015-10-09 Merge branch 'master... 783/1294/2032 38.5%/63.7% mrr 0.457 avgtime 2797.760
-	wq-train-ovt  5fa891c 2015-10-09 Merge branch 'master... 1769/2576/3778 46.8%/68.2% mrr 0.541 avgtime 30111.045
-	wq-train-ovt u5fa891c 2015-10-09 Merge branch 'master... 1606/2730/3778 42.5%/72.3% mrr 0.500 avgtime 28608.792
-	wq-train-ovt v5fa891c 2015-10-09 Merge branch 'master... 1687/2576/3778 44.7%/68.2% mrr 0.523 avgtime 29555.165
-
-(XXX: the wq results are without the blacklist)
+	moviesC-test  ed5d854 2015-10-16 Merge branch 'd/movi... 117/174/233 50.2%/74.7% mrr 0.563 avgtime 917.791
+	moviesC-test ued5d854 2015-10-16 Merge branch 'd/movi... 114/184/233 48.9%/79.0% mrr 0.562 avgtime 806.957
+	moviesC-test ved5d854 2015-10-16 Merge branch 'd/movi... 118/174/233 50.6%/74.7% mrr 0.570 avgtime 872.536
+	moviesC-trai  ed5d854 2015-10-16 Merge branch 'd/movi... 377/439/542 69.6%/81.0% mrr 0.739 avgtime 1879.071
+	moviesC-trai ued5d854 2015-10-16 Merge branch 'd/movi... 285/444/542 52.6%/81.9% mrr 0.607 avgtime 1589.188
+	moviesC-trai ved5d854 2015-10-16 Merge branch 'd/movi... 327/439/542 60.3%/81.0% mrr 0.678 avgtime 1766.049
+	wq-test-ovt-  f88f363 2015-10-17 AnswerScoreDecisionF... 862/1395/2032 42.4%/68.7% mrr 0.501 avgtime 7378.246
+	wq-test-ovt- uf88f363 2015-10-17 AnswerScoreDecisionF... 798/1538/2032 39.3%/75.7% mrr 0.474 avgtime 6699.509
+	wq-test-ovt- vf88f363 2015-10-17 AnswerScoreDecisionF... 857/1395/2032 42.2%/68.7% mrr 0.497 avgtime 7148.369
+	wq-train-ovt  f88f363 2015-10-17 AnswerScoreDecisionF... 1901/2750/3778 50.3%/72.8% mrr 0.580 avgtime 15934.256
+	wq-train-ovt uf88f363 2015-10-17 AnswerScoreDecisionF... 1642/2968/3778 43.5%/78.6% mrr 0.524 avgtime 14038.696
+	wq-train-ovt vf88f363 2015-10-17 AnswerScoreDecisionF... 1833/2750/3778 48.5%/72.8% mrr 0.564 avgtime 15311.223
 
 **v1.2**, **v1.1** (both same results) --- moviesC APR **75.5%**, MRR **0.494**; wq APR **67.3%**, MRR **0.425**:
 
@@ -412,8 +410,8 @@ With the bugfix and relative to 77557f9, we have a clear gain:
 	moviesC-trai v91aae7e 2015-10-15 Merge branch 'd/movi... 322/437/542 59.4%/80.6% mrr 0.671 avgtime 2365.744
 
 Another improvement (precision, but also speed and memory!) is upper bound to total number of properties
-fetched for specific fbpaths (400).  This is the **final fbpath version**.  Huge improvement for moviesC,
-a slight step backwards for large2180 but we don't care that much right now.
+fetched for specific fbpaths (400).  This is the **final fbpath version**.  Huge improvement for moviesC
+(**MRR 0.562**), a slight step backwards for large2180 but we don't care that much right now.
 
 	moviesC-test  ed5d854 2015-10-16 Merge branch 'd/movi... 117/174/233 50.2%/74.7% mrr 0.563 avgtime 917.791
 	moviesC-test ued5d854 2015-10-16 Merge branch 'd/movi... 114/184/233 48.9%/79.0% mrr 0.562 avgtime 806.957
@@ -427,6 +425,8 @@ a slight step backwards for large2180 but we don't care that much right now.
 	large2180-tr  0996891 2015-10-15 FreebaseOntology: PR... 709/924/1479 47.9%/62.5% mrr 0.538 avgtime 11800.529
 	large2180-tr u0996891 2015-10-15 FreebaseOntology: PR... 465/1063/1479 31.4%/71.9% mrr 0.396 avgtime 10655.322
 	large2180-tr v0996891 2015-10-15 FreebaseOntology: PR... 602/924/1479 40.7%/62.5% mrr 0.483 avgtime 11546.237
+
+**Merged**
 
 
 ### Concept Classifier Experiments
