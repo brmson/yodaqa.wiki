@@ -256,33 +256,33 @@ Mb model trained on curated: no improvement
 
 Mb model trained on moviesCl --- on moviesC, MRR **0.522**; on WebQuestions, MRR **0.434**:
 
-	moviesC-test  012f889 2015-09-17 Mbprop.txt: Retrain ... 105/166/233 45.1%/71.2% mrr 0.520 avgtime 1902.403
-	moviesC-test u012f889 2015-09-17 Mbprop.txt: Retrain ... 105/176/233 45.1%/75.5% mrr 0.522 avgtime 1755.262
-	moviesC-test v012f889 2015-09-17 Mbprop.txt: Retrain ... 101/166/233 43.3%/71.2% mrr 0.516 avgtime 1845.850
-	moviesC-trai  012f889 2015-09-17 Mbprop.txt: Retrain ... 326/389/542 60.1%/71.8% mrr 0.645 avgtime 2065.050
-	moviesC-trai u012f889 2015-09-17 Mbprop.txt: Retrain ... 252/399/542 46.5%/73.6% mrr 0.544 avgtime 1744.837
-	moviesC-trai v012f889 2015-09-17 Mbprop.txt: Retrain ... 286/389/542 52.8%/71.8% mrr 0.598 avgtime 1941.225
-	wq-test-ovt-  2030bc9 2015-09-18 AnswerScoreDecisionF... 764/1260/2032 37.6%/62.0% mrr 0.448 avgtime 4613.716
-	wq-test-ovt- u2030bc9 2015-09-18 AnswerScoreDecisionF... 724/1370/2032 35.6%/67.4% mrr 0.434 avgtime 4013.146
-	wq-test-ovt- v2030bc9 2015-09-18 AnswerScoreDecisionF... 764/1260/2032 37.6%/62.0% mrr 0.448 avgtime 4417.588
-	wq-train-ovt  2030bc9 2015-09-18 AnswerScoreDecisionF... 1723/2503/3778 45.6%/66.3% mrr 0.526 avgtime 8731.070
-	wq-train-ovt u2030bc9 2015-09-18 AnswerScoreDecisionF... 1543/2659/3778 40.8%/70.4% mrr 0.483 avgtime 7157.478
-	wq-train-ovt v2030bc9 2015-09-18 AnswerScoreDecisionF... 1646/2503/3778 43.6%/66.3% mrr 0.510 avgtime 8201.585
+	moviesC-test  6eadf12 2015-10-18 Mbprop.txt: Retrain ... 118/173/233 50.6%/74.2% mrr 0.577 avgtime 876.665
+	moviesC-test u6eadf12 2015-10-18 Mbprop.txt: Retrain ... 119/184/233 51.1%/79.0% mrr 0.573 avgtime 739.296
+	moviesC-test v6eadf12 2015-10-18 Mbprop.txt: Retrain ... 121/173/233 51.9%/74.2% mrr 0.585 avgtime 819.947
+	moviesC-trai  6eadf12 2015-10-18 Mbprop.txt: Retrain ... 379/438/542 69.9%/80.8% mrr 0.742 avgtime 1829.013
+	moviesC-trai u6eadf12 2015-10-18 Mbprop.txt: Retrain ... 290/444/542 53.5%/81.9% mrr 0.619 avgtime 1466.149
+	moviesC-trai v6eadf12 2015-10-18 Mbprop.txt: Retrain ... 347/438/542 64.0%/80.8% mrr 0.700 avgtime 1689.706
+	wq-test-ovt-  6eadf12 2015-10-18 Mbprop.txt: Retrain ... 863/1393/2032 42.5%/68.6% mrr 0.502 avgtime 5812.585
+	wq-test-ovt- u6eadf12 2015-10-18 Mbprop.txt: Retrain ... 795/1538/2032 39.1%/75.7% mrr 0.476 avgtime 5122.649
+	wq-test-ovt- v6eadf12 2015-10-18 Mbprop.txt: Retrain ... 857/1393/2032 42.2%/68.6% mrr 0.499 avgtime 5606.749
+	wq-train-ovt  6eadf12 2015-10-18 Mbprop.txt: Retrain ... 1906/2773/3778 50.4%/73.4% mrr 0.582 avgtime 17218.725
+	wq-train-ovt u6eadf12 2015-10-18 Mbprop.txt: Retrain ... 1689/2968/3778 44.7%/78.6% mrr 0.531 avgtime 15051.915
+	wq-train-ovt v6eadf12 2015-10-18 Mbprop.txt: Retrain ... 1839/2773/3778 48.7%/73.4% mrr 0.566 avgtime 16566.801
 
 Mb model trained on wq --- interestingly, this is universally worse than on moviesC (though better than baseline):
 
-	moviesC-test  dc291ac 2015-09-18 Mbprop.txt: Retrain ... 98/166/233 42.1%/71.2% mrr 0.503 avgtime 1014.365
-	moviesC-test udc291ac 2015-09-18 Mbprop.txt: Retrain ... 96/176/233 41.2%/75.5% mrr 0.497 avgtime 870.054
-	moviesC-test vdc291ac 2015-09-18 Mbprop.txt: Retrain ... 102/166/233 43.8%/71.2% mrr 0.511 avgtime 959.096
-	moviesC-trai  dc291ac 2015-09-18 Mbprop.txt: Retrain ... 320/391/542 59.0%/72.1% mrr 0.639 avgtime 2587.140
-	moviesC-trai udc291ac 2015-09-18 Mbprop.txt: Retrain ... 250/399/542 46.1%/73.6% mrr 0.538 avgtime 2268.156
-	moviesC-trai vdc291ac 2015-09-18 Mbprop.txt: Retrain ... 293/391/542 54.1%/72.1% mrr 0.608 avgtime 2465.522
-	wq-test-ovt-  dc291ac 2015-09-18 Mbprop.txt: Retrain ... 766/1268/2032 37.7%/62.4% mrr 0.449 avgtime 3365.208
-	wq-test-ovt- udc291ac 2015-09-18 Mbprop.txt: Retrain ... 714/1370/2032 35.1%/67.4% mrr 0.430 avgtime 2776.371
-	wq-test-ovt- vdc291ac 2015-09-18 Mbprop.txt: Retrain ... 746/1268/2032 36.7%/62.4% mrr 0.445 avgtime 3171.726
-	wq-train-ovt  dc291ac 2015-09-18 Mbprop.txt: Retrain ... 1726/2511/3778 45.7%/66.5% mrr 0.528 avgtime 8694.214
-	wq-train-ovt udc291ac 2015-09-18 Mbprop.txt: Retrain ... 1519/2659/3778 40.2%/70.4% mrr 0.479 avgtime 7125.927
-	wq-train-ovt vdc291ac 2015-09-18 Mbprop.txt: Retrain ... 1646/2511/3778 43.6%/66.5% mrr 0.510 avgtime 8158.951
+	moviesC-test  16485f4 2015-10-18 Mbprop.txt: Retrain ... 114/173/233 48.9%/74.2% mrr 0.564 avgtime 807.582
+	moviesC-test u16485f4 2015-10-18 Mbprop.txt: Retrain ... 116/184/233 49.8%/79.0% mrr 0.563 avgtime 710.788
+	moviesC-test v16485f4 2015-10-18 Mbprop.txt: Retrain ... 115/173/233 49.4%/74.2% mrr 0.565 avgtime 771.127
+	moviesC-trai  16485f4 2015-10-18 Mbprop.txt: Retrain ... 370/435/542 68.3%/80.3% mrr 0.732 avgtime 1780.481
+	moviesC-trai u16485f4 2015-10-18 Mbprop.txt: Retrain ... 287/444/542 53.0%/81.9% mrr 0.613 avgtime 1510.606
+	moviesC-trai v16485f4 2015-10-18 Mbprop.txt: Retrain ... 332/435/542 61.3%/80.3% mrr 0.683 avgtime 1680.832
+	wq-test-ovt-  16485f4 2015-10-18 Mbprop.txt: Retrain ... 860/1404/2032 42.3%/69.1% mrr 0.502 avgtime 5616.073
+	wq-test-ovt- u16485f4 2015-10-18 Mbprop.txt: Retrain ... 800/1538/2032 39.4%/75.7% mrr 0.478 avgtime 5054.244
+	wq-test-ovt- v16485f4 2015-10-18 Mbprop.txt: Retrain ... 869/1404/2032 42.8%/69.1% mrr 0.503 avgtime 5469.590
+	wq-train-ovt  16485f4 2015-10-18 Mbprop.txt: Retrain ... 1900/2774/3778 50.3%/73.4% mrr 0.582 avgtime 15660.163
+	wq-train-ovt u16485f4 2015-10-18 Mbprop.txt: Retrain ... 1664/2968/3778 44.0%/78.6% mrr 0.527 avgtime 13910.566
+	wq-train-ovt v16485f4 2015-10-18 Mbprop.txt: Retrain ... 1839/2774/3778 48.7%/73.4% mrr 0.566 avgtime 15178.427
 
 ### v1.2 Fbpath Experiments
 
