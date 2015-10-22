@@ -221,6 +221,14 @@ Master baseline --- moviesC APR **79.0%**, MRR **0.573**; wq APR **75.7%**, MRR 
 	moviesC-trai  6eadf12 2015-10-18 Mbprop.txt: Retrain ... 379/438/542 69.9%/80.8% mrr 0.742 avgtime 1829.013
 	moviesC-trai u6eadf12 2015-10-18 Mbprop.txt: Retrain ... 290/444/542 53.5%/81.9% mrr 0.619 avgtime 1466.149
 	moviesC-trai v6eadf12 2015-10-18 Mbprop.txt: Retrain ... 347/438/542 64.0%/80.8% mrr 0.700 avgtime 1689.706
+
+	moviesD-test  6c13b62 2015-10-19 +moviesD dataset... 127/190/260 48.8%/73.1% mrr 0.551 avgtime 630.581
+	moviesD-test u6c13b62 2015-10-19 +moviesD dataset... 117/199/260 45.0%/76.5% mrr 0.531 avgtime 482.417
+	moviesD-test v6c13b62 2015-10-19 +moviesD dataset... 124/190/260 47.7%/73.1% mrr 0.547 avgtime 571.359
+	moviesD-trai  6c13b62 2015-10-19 +moviesD dataset... 425/485/624 68.1%/77.7% mrr 0.719 avgtime 2140.000
+	moviesD-trai u6c13b62 2015-10-19 +moviesD dataset... 322/492/624 51.6%/78.8% mrr 0.595 avgtime 1735.939
+	moviesD-trai v6c13b62 2015-10-19 +moviesD dataset... 364/485/624 58.3%/77.7% mrr 0.658 avgtime 1984.069
+
 	wq-test-ovt-  6eadf12 2015-10-18 Mbprop.txt: Retrain ... 863/1393/2032 42.5%/68.6% mrr 0.502 avgtime 5812.585
 	wq-test-ovt- u6eadf12 2015-10-18 Mbprop.txt: Retrain ... 795/1538/2032 39.1%/75.7% mrr 0.476 avgtime 5122.649
 	wq-test-ovt- v6eadf12 2015-10-18 Mbprop.txt: Retrain ... 857/1393/2032 42.2%/68.6% mrr 0.499 avgtime 5606.749
@@ -517,6 +525,39 @@ Baseline (v1.2 + some bugfixes) for this was:
 For more experiments, see [[Entity-Linking]].
 
 **Merged**
+
+
+### moviesD Dataset
+
+Later, we tried moviesD dataset:
+
+	moviesC-test  6eadf12 2015-10-18 Mbprop.txt: Retrain ... 118/173/233 50.6%/74.2% mrr 0.577 avgtime 876.665
+	moviesC-test u6eadf12 2015-10-18 Mbprop.txt: Retrain ... 119/184/233 51.1%/79.0% mrr 0.573 avgtime 739.296
+	moviesC-test v6eadf12 2015-10-18 Mbprop.txt: Retrain ... 121/173/233 51.9%/74.2% mrr 0.585 avgtime 819.947
+	moviesC-trai  6eadf12 2015-10-18 Mbprop.txt: Retrain ... 379/438/542 69.9%/80.8% mrr 0.742 avgtime 1829.013
+	moviesC-trai u6eadf12 2015-10-18 Mbprop.txt: Retrain ... 290/444/542 53.5%/81.9% mrr 0.619 avgtime 1466.149
+	moviesC-trai v6eadf12 2015-10-18 Mbprop.txt: Retrain ... 347/438/542 64.0%/80.8% mrr 0.700 avgtime 1689.706
+	moviesD-test  0fecb05 2015-10-19 Merge remote-trackin... 127/186/260 48.8%/71.5% mrr 0.553 avgtime 841.682
+	moviesD-test u0fecb05 2015-10-19 Merge remote-trackin... 126/199/260 48.5%/76.5% mrr 0.546 avgtime 692.311
+	moviesD-test v0fecb05 2015-10-19 Merge remote-trackin... 129/186/260 49.6%/71.5% mrr 0.559 avgtime 782.316
+
+Retraining answer scoring on moviesD:
+
+	moviesD-test  6c13b62 2015-10-19 +moviesD dataset... 127/190/260 48.8%/73.1% mrr 0.551 avgtime 630.581
+	moviesD-test u6c13b62 2015-10-19 +moviesD dataset... 117/199/260 45.0%/76.5% mrr 0.531 avgtime 482.417
+	moviesD-test v6c13b62 2015-10-19 +moviesD dataset... 124/190/260 47.7%/73.1% mrr 0.547 avgtime 571.359
+	moviesD-trai  6c13b62 2015-10-19 +moviesD dataset... 425/485/624 68.1%/77.7% mrr 0.719 avgtime 2140.000
+	moviesD-trai u6c13b62 2015-10-19 +moviesD dataset... 322/492/624 51.6%/78.8% mrr 0.595 avgtime 1735.939
+	moviesD-trai v6c13b62 2015-10-19 +moviesD dataset... 364/485/624 58.3%/77.7% mrr 0.658 avgtime 1984.069
+
+However, retraining fbpath from moviesC to moviesD, we get:
+
+	moviesD-test  6b17784 2015-10-20 FBPathLogistic: Retr... 125/188/260 48.1%/72.3% mrr 0.549 avgtime 637.431
+	moviesD-test u6b17784 2015-10-20 FBPathLogistic: Retr... 116/199/260 44.6%/76.5% mrr 0.523 avgtime 491.086
+	moviesD-test v6b17784 2015-10-20 FBPathLogistic: Retr... 124/188/260 47.7%/72.3% mrr 0.545 avgtime 578.909
+	moviesD-trai  6b17784 2015-10-20 FBPathLogistic: Retr... 429/489/624 68.8%/78.4% mrr 0.723 avgtime 1786.007
+	moviesD-trai u6b17784 2015-10-20 FBPathLogistic: Retr... 335/498/624 53.7%/79.8% mrr 0.614 avgtime 1383.345
+	moviesD-trai v6b17784 2015-10-20 FBPathLogistic: Retr... 385/489/624 61.7%/78.4% mrr 0.678 avgtime 1633.547
 
 
 Hold-out Experiments
