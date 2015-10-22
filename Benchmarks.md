@@ -559,6 +559,10 @@ However, retraining fbpath from moviesC to moviesD, we get:
 	moviesD-trai u6b17784 2015-10-20 FBPathLogistic: Retr... 335/498/624 53.7%/79.8% mrr 0.614 avgtime 1383.345
 	moviesD-trai v6b17784 2015-10-20 FBPathLogistic: Retr... 385/489/624 61.7%/78.4% mrr 0.678 avgtime 1633.547
 
+Informal investigation suggests a lot of noise - changes in order
+with less obvious but still technically answer coming first now
+for whatever reason.
+
 
 Hold-out Experiments
 --------------------
