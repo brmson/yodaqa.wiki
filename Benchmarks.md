@@ -213,6 +213,15 @@ or benchmark instructions yet --- for simplicity to keep the common
 approach for both TREC and WQ based scenarios.  We'll probably drop
 this soon, though.
 
+Master:
+
+	moviesD-test  527359b 2015-10-22 FreebaseOntology: Al... 126/188/260 48.5%/72.3% mrr 0.547 avgtime 625.760
+	moviesD-test u527359b 2015-10-22 FreebaseOntology: Al... 122/199/260 46.9%/76.5% mrr 0.541 avgtime 477.711
+	moviesD-test v527359b 2015-10-22 FreebaseOntology: Al... 123/188/260 47.3%/72.3% mrr 0.542 avgtime 567.682
+	moviesD-trai  527359b 2015-10-22 FreebaseOntology: Al... 424/488/624 67.9%/78.2% mrr 0.721 avgtime 2900.750
+	moviesD-trai u527359b 2015-10-22 FreebaseOntology: Al... 335/498/624 53.7%/79.8% mrr 0.616 avgtime 2497.759
+	moviesD-trai v527359b 2015-10-22 FreebaseOntology: Al... 384/488/624 61.5%/78.2% mrr 0.678 avgtime 2749.857
+
 **v1.3** --- moviesC APR **79.0%**, MRR **0.573**; moviesD APR **76.5%**, MRR **0.531**; wq APR **75.7%**, MRR **0.476**:
 
 	moviesC-test  6eadf12 2015-10-18 Mbprop.txt: Retrain ... 118/173/233 50.6%/74.2% mrr 0.577 avgtime 876.665
@@ -257,6 +266,27 @@ Feature Experiments
 
 This section will be probably quite fluid.
 
+### fbpath - match witness clues, not just concepts
+
+Baseline (v1.3):
+
+	moviesD-test  6c13b62 2015-10-19 +moviesD dataset... 127/190/260 48.8%/73.1% mrr 0.551 avgtime 630.581
+	moviesD-test u6c13b62 2015-10-19 +moviesD dataset... 117/199/260 45.0%/76.5% mrr 0.531 avgtime 482.417
+	moviesD-test v6c13b62 2015-10-19 +moviesD dataset... 124/190/260 47.7%/73.1% mrr 0.547 avgtime 571.359
+	moviesD-trai  6c13b62 2015-10-19 +moviesD dataset... 425/485/624 68.1%/77.7% mrr 0.719 avgtime 2140.000
+	moviesD-trai u6c13b62 2015-10-19 +moviesD dataset... 322/492/624 51.6%/78.8% mrr 0.595 avgtime 1735.939
+	moviesD-trai v6c13b62 2015-10-19 +moviesD dataset... 364/485/624 58.3%/77.7% mrr 0.658 avgtime 1984.069
+
+Matching also ClueNE:
+
+	moviesD-test  527359b 2015-10-22 FreebaseOntology: Al... 126/188/260 48.5%/72.3% mrr 0.547 avgtime 625.760
+	moviesD-test u527359b 2015-10-22 FreebaseOntology: Al... 122/199/260 46.9%/76.5% mrr 0.541 avgtime 477.711
+	moviesD-test v527359b 2015-10-22 FreebaseOntology: Al... 123/188/260 47.3%/72.3% mrr 0.542 avgtime 567.682
+	moviesD-trai  527359b 2015-10-22 FreebaseOntology: Al... 424/488/624 67.9%/78.2% mrr 0.721 avgtime 2900.750
+	moviesD-trai u527359b 2015-10-22 FreebaseOntology: Al... 335/498/624 53.7%/79.8% mrr 0.616 avgtime 2497.759
+	moviesD-trai v527359b 2015-10-22 FreebaseOntology: Al... 384/488/624 61.5%/78.2% mrr 0.678 avgtime 2749.857
+
+**Merged**
 
 
 Hold-out Experiments
