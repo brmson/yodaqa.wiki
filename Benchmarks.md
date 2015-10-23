@@ -288,6 +288,18 @@ Matching also ClueNE:
 
 **Merged**
 
+Matching all clues:
+
+	moviesD-test  73cade3 2015-10-23 FreebaseOntology: In... 126/190/260 48.5%/73.1% mrr 0.550 avgtime 625.664
+	moviesD-test u73cade3 2015-10-23 FreebaseOntology: In... 120/199/260 46.2%/76.5% mrr 0.534 avgtime 478.084
+	moviesD-test v73cade3 2015-10-23 FreebaseOntology: In... 126/190/260 48.5%/73.1% mrr 0.553 avgtime 566.912
+	moviesD-trai  73cade3 2015-10-23 FreebaseOntology: In... 425/489/624 68.1%/78.4% mrr 0.724 avgtime 1720.036
+	moviesD-trai u73cade3 2015-10-23 FreebaseOntology: In... 339/499/624 54.3%/80.0% mrr 0.622 avgtime 1319.173
+	moviesD-trai v73cade3 2015-10-23 FreebaseOntology: In... 383/489/624 61.4%/78.4% mrr 0.676 avgtime 1569.961
+
+I.e. too aggressive, apparently.  (We could later try also adding
+indicator feature for witness clue types...)
+
 
 Hold-out Experiments
 --------------------
