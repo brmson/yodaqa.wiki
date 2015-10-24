@@ -300,6 +300,66 @@ Matching all clues:
 I.e. too aggressive, apparently.  (We could later try also adding
 indicator feature for witness clue types...)
 
+### Entity linking fixups
+
+Baseline:
+
+	moviesD-test  527359b 2015-10-22 FreebaseOntology: Al... 126/188/260 48.5%/72.3% mrr 0.547 avgtime 625.760
+	moviesD-test u527359b 2015-10-22 FreebaseOntology: Al... 122/199/260 46.9%/76.5% mrr 0.541 avgtime 477.711
+	moviesD-test v527359b 2015-10-22 FreebaseOntology: Al... 123/188/260 47.3%/72.3% mrr 0.542 avgtime 567.682
+	moviesD-trai  527359b 2015-10-22 FreebaseOntology: Al... 424/488/624 67.9%/78.2% mrr 0.721 avgtime 2900.750
+	moviesD-trai u527359b 2015-10-22 FreebaseOntology: Al... 335/498/624 53.7%/79.8% mrr 0.616 avgtime 2497.759
+	moviesD-trai v527359b 2015-10-22 FreebaseOntology: Al... 384/488/624 61.5%/78.2% mrr 0.678 avgtime 2749.857
+
+Fix lookup of Unicode-containing labels (e.g. Léon):
+
+	moviesD-test  27df843 2015-10-23 DBpediaTitles: Prope... 128/190/260 49.2%/73.1% mrr 0.556 avgtime 622.198
+	moviesD-test u27df843 2015-10-23 DBpediaTitles: Prope... 122/200/260 46.9%/76.9% mrr 0.535 avgtime 477.034
+	moviesD-test v27df843 2015-10-23 DBpediaTitles: Prope... 129/190/260 49.6%/73.1% mrr 0.559 avgtime 563.789
+	moviesD-trai  27df843 2015-10-23 DBpediaTitles: Prope... 427/488/624 68.4%/78.2% mrr 0.725 avgtime 1757.804
+	moviesD-trai u27df843 2015-10-23 DBpediaTitles: Prope... 341/501/624 54.6%/80.3% mrr 0.622 avgtime 1357.116
+	moviesD-trai v27df843 2015-10-23 DBpediaTitles: Prope... 385/488/624 61.7%/78.2% mrr 0.678 avgtime 1606.213
+
+The above is the new baseline for the following experiments to fix
+sometimes missing traversal from one concept to other interesting
+same-labeled concepts.
+
+DBpediaTitles: Try forcefully disambiguating (try looking up original concept label + _(disambiguation)):
+
+	moviesD-test  7bf2cf5 2015-10-24 DBpediaTitles: Try f... 125/190/260 48.1%/73.1% mrr 0.548 avgtime 854.869
+	moviesD-test u7bf2cf5 2015-10-24 DBpediaTitles: Try f... 123/203/260 47.3%/78.1% mrr 0.547 avgtime 696.834
+	moviesD-test v7bf2cf5 2015-10-24 DBpediaTitles: Try f... 126/190/260 48.5%/73.1% mrr 0.551 avgtime 795.554
+	moviesD-trai  7bf2cf5 2015-10-24 DBpediaTitles: Try f... 433/498/624 69.4%/79.8% mrr 0.737 avgtime 2249.852
+	moviesD-trai u7bf2cf5 2015-10-24 DBpediaTitles: Try f... 343/510/624 55.0%/81.7% mrr 0.629 avgtime 1814.573
+	moviesD-trai v7bf2cf5 2015-10-24 DBpediaTitles: Try f... 384/498/624 61.5%/79.8% mrr 0.683 avgtime 2093.427
+
+DBpediaTitles crosswiki: Include all crosswiki results, not just the top one:
+
+	moviesD-test  93fe2b7 2015-10-24 DBpediaTitles crossw... 132/198/260 50.8%/76.2% mrr 0.575 avgtime 750.356
+	moviesD-test u93fe2b7 2015-10-24 DBpediaTitles crossw... 126/208/260 48.5%/80.0% mrr 0.561 avgtime 599.164
+	moviesD-test v93fe2b7 2015-10-24 DBpediaTitles crossw... 131/198/260 50.4%/76.2% mrr 0.571 avgtime 691.532
+	moviesD-trai  93fe2b7 2015-10-24 DBpediaTitles crossw... 449/503/624 72.0%/80.6% mrr 0.753 avgtime 1959.004
+	moviesD-trai u93fe2b7 2015-10-24 DBpediaTitles crossw... 353/520/624 56.6%/83.3% mrr 0.641 avgtime 1535.214
+	moviesD-trai v93fe2b7 2015-10-24 DBpediaTitles crossw... 400/503/624 64.1%/80.6% mrr 0.701 avgtime 1801.339
+
+DBpediaTitles crosswiki: Include crosswiki results p>0.15 aside of the top one:
+
+	moviesD-test  d601139 2015-10-24 DBpediaTitles crossw... 139/193/260 53.5%/74.2% mrr 0.590 avgtime 678.944
+	moviesD-test ud601139 2015-10-24 DBpediaTitles crossw... 127/205/260 48.8%/78.8% mrr 0.559 avgtime 528.252
+	moviesD-test vd601139 2015-10-24 DBpediaTitles crossw... 133/193/260 51.2%/74.2% mrr 0.577 avgtime 619.692
+	moviesD-trai  d601139 2015-10-24 DBpediaTitles crossw... 444/507/624 71.2%/81.2% mrr 0.752 avgtime 1896.031
+	moviesD-trai ud601139 2015-10-24 DBpediaTitles crossw... 352/517/624 56.4%/82.9% mrr 0.640 avgtime 1472.555
+	moviesD-trai vd601139 2015-10-24 DBpediaTitles crossw... 398/507/624 63.8%/81.2% mrr 0.703 avgtime 1738.728
+
+DBpediaTitles: Handle a redirect+disambiguation chain, not that uncommon:
+
+	moviesD-test  5a18340 2015-10-24 DBpediaTitles: Handl... 128/191/260 49.2%/73.5% mrr 0.560 avgtime 642.183
+	moviesD-test u5a18340 2015-10-24 DBpediaTitles: Handl... 125/201/260 48.1%/77.3% mrr 0.546 avgtime 494.335
+	moviesD-test v5a18340 2015-10-24 DBpediaTitles: Handl... 127/191/260 48.8%/73.5% mrr 0.554 avgtime 582.887
+	moviesD-trai  5a18340 2015-10-24 DBpediaTitles: Handl... 427/489/624 68.4%/78.4% mrr 0.725 avgtime 1757.019
+	moviesD-trai u5a18340 2015-10-24 DBpediaTitles: Handl... 343/502/624 55.0%/80.4% mrr 0.624 avgtime 1347.687
+	moviesD-trai v5a18340 2015-10-24 DBpediaTitles: Handl... 381/489/624 61.1%/78.4% mrr 0.674 avgtime 1602.640
+
 
 Hold-out Experiments
 --------------------
