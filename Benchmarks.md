@@ -380,6 +380,15 @@ Adding also 7bf2cf5 to that isn't great:
 	moviesD-trai u1b98909 2015-10-24 DBpediaTitles: Try f... 357/524/624 57.2%/84.0% mrr 0.648 avgtime 1755.485
 	moviesD-trai v1b98909 2015-10-24 DBpediaTitles: Try f... 396/508/624 63.5%/81.4% mrr 0.703 avgtime 2038.855
 
+49dbb72 with retrained fbpath:
+
+	moviesD-test  c193b56 2015-10-25 FBPathLogistic: Retr... 133/197/260 51.2%/75.8% mrr 0.579 avgtime 1120.763
+	moviesD-test uc193b56 2015-10-25 FBPathLogistic: Retr... 129/208/260 49.6%/80.0% mrr 0.569 avgtime 994.114
+	moviesD-test vc193b56 2015-10-25 FBPathLogistic: Retr... 131/197/260 50.4%/75.8% mrr 0.576 avgtime 1072.042
+	moviesD-trai  c193b56 2015-10-25 FBPathLogistic: Retr... 442/505/624 70.8%/80.9% mrr 0.750 avgtime 2255.432
+	moviesD-trai uc193b56 2015-10-25 FBPathLogistic: Retr... 359/519/624 57.5%/83.2% mrr 0.651 avgtime 1894.118
+	moviesD-trai vc193b56 2015-10-25 FBPathLogistic: Retr... 399/505/624 63.9%/80.9% mrr 0.706 avgtime 2122.058
+
 
 Hold-out Experiments
 --------------------
