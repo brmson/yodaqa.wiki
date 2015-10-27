@@ -389,6 +389,15 @@ Adding also 7bf2cf5 to that isn't great:
 	moviesD-trai uc193b56 2015-10-25 FBPathLogistic: Retr... 359/519/624 57.5%/83.2% mrr 0.651 avgtime 1894.118
 	moviesD-trai vc193b56 2015-10-25 FBPathLogistic: Retr... 399/505/624 63.9%/80.9% mrr 0.706 avgtime 2122.058
 
+Plus movies-specific disambiguation:
+
+	moviesD-test  a802eb9 2015-10-26 FBPathLogistic: Retr... 132/203/260 50.8%/78.1% mrr 0.586 avgtime 921.442
+	moviesD-test ua802eb9 2015-10-26 FBPathLogistic: Retr... 132/211/260 50.8%/81.2% mrr 0.578 avgtime 765.577
+	moviesD-test va802eb9 2015-10-26 FBPathLogistic: Retr... 132/203/260 50.8%/78.1% mrr 0.584 avgtime 862.156
+	moviesD-trai  a802eb9 2015-10-26 FBPathLogistic: Retr... 448/510/624 71.8%/81.7% mrr 0.758 avgtime 2603.516
+	moviesD-trai ua802eb9 2015-10-26 FBPathLogistic: Retr... 363/527/624 58.2%/84.5% mrr 0.659 avgtime 2171.258
+	moviesD-trai va802eb9 2015-10-26 FBPathLogistic: Retr... 399/510/624 63.9%/81.7% mrr 0.710 avgtime 2444.939
+
 
 Hold-out Experiments
 --------------------
