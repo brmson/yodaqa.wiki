@@ -215,12 +215,12 @@ this soon, though.
 
 Master:
 
-	moviesD-test  49dbb72 2015-10-24 DBpediaTitles crossw... 133/197/260 51.2%/75.8% mrr 0.578 avgtime 721.900
-	moviesD-test u49dbb72 2015-10-24 DBpediaTitles crossw... 131/208/260 50.4%/80.0% mrr 0.571 avgtime 566.646
-	moviesD-test v49dbb72 2015-10-24 DBpediaTitles crossw... 133/197/260 51.2%/75.8% mrr 0.580 avgtime 661.912
-	moviesD-trai  49dbb72 2015-10-24 DBpediaTitles crossw... 446/505/624 71.5%/80.9% mrr 0.752 avgtime 1955.928
-	moviesD-trai u49dbb72 2015-10-24 DBpediaTitles crossw... 360/519/624 57.7%/83.2% mrr 0.650 avgtime 1529.097
-	moviesD-trai v49dbb72 2015-10-24 DBpediaTitles crossw... 401/505/624 64.3%/80.9% mrr 0.703 avgtime 1799.668
+	moviesD-test  2af88a0 2015-10-27 FBPathLogistic: Retr... 135/203/260 51.9%/78.1% mrr 0.594 avgtime 776.273
+	moviesD-test u2af88a0 2015-10-27 FBPathLogistic: Retr... 132/212/260 50.8%/81.5% mrr 0.588 avgtime 621.962
+	moviesD-test v2af88a0 2015-10-27 FBPathLogistic: Retr... 132/203/260 50.8%/78.1% mrr 0.591 avgtime 717.333
+	moviesD-trai  2af88a0 2015-10-27 FBPathLogistic: Retr... 459/513/624 73.6%/82.2% mrr 0.770 avgtime 2197.603
+	moviesD-trai u2af88a0 2015-10-27 FBPathLogistic: Retr... 360/528/624 57.7%/84.6% mrr 0.658 avgtime 1758.531
+	moviesD-trai v2af88a0 2015-10-27 FBPathLogistic: Retr... 407/513/624 65.2%/82.2% mrr 0.715 avgtime 2040.248
 
 **v1.3** --- moviesC APR **79.0%**, MRR **0.573**; moviesD APR **76.5%**, MRR **0.531**; wq APR **75.7%**, MRR **0.476**:
 
@@ -397,6 +397,44 @@ Plus movies-specific disambiguation:
 	moviesD-trai  a802eb9 2015-10-26 FBPathLogistic: Retr... 448/510/624 71.8%/81.7% mrr 0.758 avgtime 2603.516
 	moviesD-trai ua802eb9 2015-10-26 FBPathLogistic: Retr... 363/527/624 58.2%/84.5% mrr 0.659 avgtime 2171.258
 	moviesD-trai va802eb9 2015-10-26 FBPathLogistic: Retr... 399/510/624 63.9%/81.7% mrr 0.710 avgtime 2444.939
+
+**Merged (in d/movies)**
+
+Long LATs initiative
+--------------------
+
+f/longlat idea was to add longer subphrases as LATs as well, but it also extended
+to other ways to include discriminative features in questionDump, in particular
+shortest subject-covering NPs.
+
+Baseline:
+
+	moviesD-test  a802eb9 2015-10-26 FBPathLogistic: Retr... 132/203/260 50.8%/78.1% mrr 0.586 avgtime 921.442
+	moviesD-test ua802eb9 2015-10-26 FBPathLogistic: Retr... 132/211/260 50.8%/81.2% mrr 0.578 avgtime 765.577
+	moviesD-test va802eb9 2015-10-26 FBPathLogistic: Retr... 132/203/260 50.8%/78.1% mrr 0.584 avgtime 862.156
+	moviesD-trai  a802eb9 2015-10-26 FBPathLogistic: Retr... 448/510/624 71.8%/81.7% mrr 0.758 avgtime 2603.516
+	moviesD-trai ua802eb9 2015-10-26 FBPathLogistic: Retr... 363/527/624 58.2%/84.5% mrr 0.659 avgtime 2171.258
+	moviesD-trai va802eb9 2015-10-26 FBPathLogistic: Retr... 399/510/624 63.9%/81.7% mrr 0.710 avgtime 2444.939
+
+An intermediate version checked on curated (with baseline at v1.3):
+
+	curated-test  38c7d4a 2015-10-27 AnswerScoreDecisionF... 141/283/430 32.8%/65.8% mrr 0.411 avgtime 3734.638
+	curated-test u38c7d4a 2015-10-27 AnswerScoreDecisionF... 135/332/430 31.4%/77.2% mrr 0.409 avgtime 3518.258
+	curated-test v38c7d4a 2015-10-27 AnswerScoreDecisionF... 139/283/430 32.3%/65.8% mrr 0.414 avgtime 3686.419
+	curated-trai  7da0531 2015-10-27 SubjectGenerator: Al... 296/307/430 68.8%/71.4% mrr 0.699 avgtime 3795.974
+	curated-trai u7da0531 2015-10-27 SubjectGenerator: Al... 173/339/430 40.2%/78.8% mrr 0.487 avgtime 3440.216
+	curated-trai v7da0531 2015-10-27 SubjectGenerator: Al... 263/307/430 61.2%/71.4% mrr 0.655 avgtime 3714.648
+
+New version:
+
+	moviesD-test  2af88a0 2015-10-27 FBPathLogistic: Retr... 135/203/260 51.9%/78.1% mrr 0.594 avgtime 776.273
+	moviesD-test u2af88a0 2015-10-27 FBPathLogistic: Retr... 132/212/260 50.8%/81.5% mrr 0.588 avgtime 621.962
+	moviesD-test v2af88a0 2015-10-27 FBPathLogistic: Retr... 132/203/260 50.8%/78.1% mrr 0.591 avgtime 717.333
+	moviesD-trai  2af88a0 2015-10-27 FBPathLogistic: Retr... 459/513/624 73.6%/82.2% mrr 0.770 avgtime 2197.603
+	moviesD-trai u2af88a0 2015-10-27 FBPathLogistic: Retr... 360/528/624 57.7%/84.6% mrr 0.658 avgtime 1758.531
+	moviesD-trai v2af88a0 2015-10-27 FBPathLogistic: Retr... 407/513/624 65.2%/82.2% mrr 0.715 avgtime 2040.248
+
+**Merged**
 
 
 Hold-out Experiments
