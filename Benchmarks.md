@@ -215,12 +215,12 @@ this soon, though.
 
 Master:
 
-	moviesD-test  2af88a0 2015-10-27 FBPathLogistic: Retr... 135/203/260 51.9%/78.1% mrr 0.594 avgtime 776.273
-	moviesD-test u2af88a0 2015-10-27 FBPathLogistic: Retr... 132/212/260 50.8%/81.5% mrr 0.588 avgtime 621.962
-	moviesD-test v2af88a0 2015-10-27 FBPathLogistic: Retr... 132/203/260 50.8%/78.1% mrr 0.591 avgtime 717.333
-	moviesD-trai  2af88a0 2015-10-27 FBPathLogistic: Retr... 459/513/624 73.6%/82.2% mrr 0.770 avgtime 2197.603
-	moviesD-trai u2af88a0 2015-10-27 FBPathLogistic: Retr... 360/528/624 57.7%/84.6% mrr 0.658 avgtime 1758.531
-	moviesD-trai v2af88a0 2015-10-27 FBPathLogistic: Retr... 407/513/624 65.2%/82.2% mrr 0.715 avgtime 2040.248
+	moviesD-test  9d2039a 2015-10-28 FBPathLogistic: Retr... 139/204/260 53.5%/78.5% mrr 0.603 avgtime 772.537
+	moviesD-test u9d2039a 2015-10-28 FBPathLogistic: Retr... 128/213/260 49.2%/81.9% mrr 0.580 avgtime 616.760
+	moviesD-test v9d2039a 2015-10-28 FBPathLogistic: Retr... 135/204/260 51.9%/78.5% mrr 0.596 avgtime 711.310
+	moviesD-trai  9d2039a 2015-10-28 FBPathLogistic: Retr... 447/511/624 71.6%/81.9% mrr 0.757 avgtime 2108.053
+	moviesD-trai u9d2039a 2015-10-28 FBPathLogistic: Retr... 358/525/624 57.4%/84.1% mrr 0.654 avgtime 1672.431
+	moviesD-trai v9d2039a 2015-10-28 FBPathLogistic: Retr... 400/511/624 64.1%/81.9% mrr 0.708 avgtime 1951.538
 
 **v1.3** --- moviesC APR **79.0%**, MRR **0.573**; moviesD APR **76.5%**, MRR **0.531**; wq APR **75.7%**, MRR **0.476**:
 
