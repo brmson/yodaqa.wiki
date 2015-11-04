@@ -215,12 +215,12 @@ this soon, though.
 
 Master:
 
-	moviesD-test  9d2039a 2015-10-28 FBPathLogistic: Retr... 139/204/260 53.5%/78.5% mrr 0.603 avgtime 772.537
-	moviesD-test u9d2039a 2015-10-28 FBPathLogistic: Retr... 128/213/260 49.2%/81.9% mrr 0.580 avgtime 616.760
-	moviesD-test v9d2039a 2015-10-28 FBPathLogistic: Retr... 135/204/260 51.9%/78.5% mrr 0.596 avgtime 711.310
-	moviesD-trai  9d2039a 2015-10-28 FBPathLogistic: Retr... 447/511/624 71.6%/81.9% mrr 0.757 avgtime 2108.053
-	moviesD-trai u9d2039a 2015-10-28 FBPathLogistic: Retr... 358/525/624 57.4%/84.1% mrr 0.654 avgtime 1672.431
-	moviesD-trai v9d2039a 2015-10-28 FBPathLogistic: Retr... 400/511/624 64.1%/81.9% mrr 0.708 avgtime 1951.538
+	moviesD-test  e10cf37 2015-11-03 Mbprop.txt: Retrain ... 138/206/260 53.1%/79.2% mrr 0.609 avgtime 1571.417
+	moviesD-test ue10cf37 2015-11-03 Mbprop.txt: Retrain ... 130/213/260 50.0%/81.9% mrr 0.590 avgtime 1419.293
+	moviesD-test ve10cf37 2015-11-03 Mbprop.txt: Retrain ... 137/206/260 52.7%/79.2% mrr 0.609 avgtime 1512.312
+	moviesD-trai  e10cf37 2015-11-03 Mbprop.txt: Retrain ... 455/512/624 72.9%/82.1% mrr 0.766 avgtime 17632.270
+	moviesD-trai ue10cf37 2015-11-03 Mbprop.txt: Retrain ... 362/525/624 58.0%/84.1% mrr 0.658 avgtime 17203.644
+	moviesD-trai ve10cf37 2015-11-03 Mbprop.txt: Retrain ... 406/512/624 65.1%/82.1% mrr 0.715 avgtime 17474.994
 
 **v1.3** --- moviesC APR **79.0%**, MRR **0.573**; moviesD APR **76.5%**, MRR **0.531**; wq APR **75.7%**, MRR **0.476**:
 
@@ -400,8 +400,7 @@ Plus movies-specific disambiguation:
 
 **Merged (in d/movies)**
 
-Long LATs initiative
---------------------
+### Long LATs initiative
 
 f/longlat idea was to add longer subphrases as LATs as well, but it also extended
 to other ways to include discriminative features in questionDump, in particular
@@ -433,6 +432,32 @@ New version:
 	moviesD-trai  2af88a0 2015-10-27 FBPathLogistic: Retr... 459/513/624 73.6%/82.2% mrr 0.770 avgtime 2197.603
 	moviesD-trai u2af88a0 2015-10-27 FBPathLogistic: Retr... 360/528/624 57.7%/84.6% mrr 0.658 avgtime 1758.531
 	moviesD-trai v2af88a0 2015-10-27 FBPathLogistic: Retr... 407/513/624 65.2%/82.2% mrr 0.715 avgtime 2040.248
+
+**Merged**
+
+### Crisper Propsel
+
+f/propsel-partial idea is to reduce the number of words representing
+the question to just those that are likely to determine the property
+type.
+
+Baseline:
+
+	moviesD-test  9d2039a 2015-10-28 FBPathLogistic: Retr... 139/204/260 53.5%/78.5% mrr 0.603 avgtime 772.537
+	moviesD-test u9d2039a 2015-10-28 FBPathLogistic: Retr... 128/213/260 49.2%/81.9% mrr 0.580 avgtime 616.760
+	moviesD-test v9d2039a 2015-10-28 FBPathLogistic: Retr... 135/204/260 51.9%/78.5% mrr 0.596 avgtime 711.310
+	moviesD-trai  9d2039a 2015-10-28 FBPathLogistic: Retr... 447/511/624 71.6%/81.9% mrr 0.757 avgtime 2108.053
+	moviesD-trai u9d2039a 2015-10-28 FBPathLogistic: Retr... 358/525/624 57.4%/84.1% mrr 0.654 avgtime 1672.431
+	moviesD-trai v9d2039a 2015-10-28 FBPathLogistic: Retr... 400/511/624 64.1%/81.9% mrr 0.708 avgtime 1951.538
+
+New version:
+
+	moviesD-test  e10cf37 2015-11-03 Mbprop.txt: Retrain ... 138/206/260 53.1%/79.2% mrr 0.609 avgtime 1571.417
+	moviesD-test ue10cf37 2015-11-03 Mbprop.txt: Retrain ... 130/213/260 50.0%/81.9% mrr 0.590 avgtime 1419.293
+	moviesD-test ve10cf37 2015-11-03 Mbprop.txt: Retrain ... 137/206/260 52.7%/79.2% mrr 0.609 avgtime 1512.312
+	moviesD-trai  e10cf37 2015-11-03 Mbprop.txt: Retrain ... 455/512/624 72.9%/82.1% mrr 0.766 avgtime 17632.270
+	moviesD-trai ue10cf37 2015-11-03 Mbprop.txt: Retrain ... 362/525/624 58.0%/84.1% mrr 0.658 avgtime 17203.644
+	moviesD-trai ve10cf37 2015-11-03 Mbprop.txt: Retrain ... 406/512/624 65.1%/82.1% mrr 0.715 avgtime 17474.994
 
 **Merged**
 
