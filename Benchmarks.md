@@ -287,6 +287,41 @@ Feature Experiments
 
 This section will be probably quite fluid.
 
+### LAT by SV
+
+Baseline:
+
+	moviesD-test  e10cf37 2015-11-03 Mbprop.txt: Retrain ... 138/206/260 53.1%/79.2% mrr 0.609 avgtime 1571.417
+	moviesD-test ue10cf37 2015-11-03 Mbprop.txt: Retrain ... 130/213/260 50.0%/81.9% mrr 0.590 avgtime 1419.293
+	moviesD-test ve10cf37 2015-11-03 Mbprop.txt: Retrain ... 137/206/260 52.7%/79.2% mrr 0.609 avgtime 1512.312
+	moviesD-trai  e10cf37 2015-11-03 Mbprop.txt: Retrain ... 455/512/624 72.9%/82.1% mrr 0.766 avgtime 17632.270
+	moviesD-trai ue10cf37 2015-11-03 Mbprop.txt: Retrain ... 362/525/624 58.0%/84.1% mrr 0.658 avgtime 17203.644
+	moviesD-trai ve10cf37 2015-11-03 Mbprop.txt: Retrain ... 406/512/624 65.1%/82.1% mrr 0.715 avgtime 17474.994
+	large2180-te  2b85c94 2015-11-10 AnswerScoreDecisionF... 209/432/694 30.1%/62.2% mrr 0.387 avgtime 5137.313
+	large2180-te u2b85c94 2015-11-10 AnswerScoreDecisionF... 205/524/694 29.5%/75.5% mrr 0.379 avgtime 4828.143
+	large2180-te v2b85c94 2015-11-10 AnswerScoreDecisionF... 213/432/694 30.7%/62.2% mrr 0.389 avgtime 5076.575
+	large2180-tr  c92760c 2015-11-04 HIGHLEVEL.md constra... 726/926/1479 49.1%/62.6% mrr 0.543 avgtime 11820.064
+	large2180-tr uc92760c 2015-11-04 HIGHLEVEL.md constra... 453/1075/1479 30.6%/72.7% mrr 0.389 avgtime 10848.609
+	large2180-tr vc92760c 2015-11-04 HIGHLEVEL.md constra... 602/926/1479 40.7%/62.6% mrr 0.483 avgtime 11638.433
+
+LAT by SV nominalization in case of NSUBJ:
+
+	moviesD-test  43b438d 2015-11-12 AnswerScoreDecisionF... 127/203/260 48.8%/78.1% mrr 0.580 avgtime 1274.038
+	moviesD-test u43b438d 2015-11-12 AnswerScoreDecisionF... 130/213/260 50.0%/81.9% mrr 0.592 avgtime 1112.648
+	moviesD-test v43b438d 2015-11-12 AnswerScoreDecisionF... 131/203/260 50.4%/78.1% mrr 0.590 avgtime 1212.274
+	moviesD-test ud5233fa 2015-11-12 Merge remote-trackin... no answers generated
+	moviesD-trai  d5233fa 2015-11-12 Merge remote-trackin... 449/514/624 72.0%/82.4% mrr 0.761 avgtime 3496.390
+	moviesD-trai ud5233fa 2015-11-12 Merge remote-trackin... 355/525/624 56.9%/84.1% mrr 0.653 avgtime 3047.916
+	moviesD-trai vd5233fa 2015-11-12 Merge remote-trackin... 406/514/624 65.1%/82.4% mrr 0.714 avgtime 3338.435
+	large2180-te  d738df8 2015-11-12 LATBySV: Fix crash o... 206/434/694 29.7%/62.5% mrr 0.380 avgtime 4617.641
+	large2180-te ud738df8 2015-11-12 LATBySV: Fix crash o... 208/524/694 30.0%/75.5% mrr 0.382 avgtime 4313.823
+	large2180-te vd738df8 2015-11-12 LATBySV: Fix crash o... 206/434/694 29.7%/62.5% mrr 0.381 avgtime 4558.018
+	large2180-tr  d738df8 2015-11-12 LATBySV: Fix crash o... 718/921/1479 48.5%/62.3% mrr 0.544 avgtime 11262.440
+	large2180-tr ud738df8 2015-11-12 LATBySV: Fix crash o... 436/1075/1479 29.5%/72.7% mrr 0.383 avgtime 10310.996
+	large2180-tr vd738df8 2015-11-12 LATBySV: Fix crash o... 591/921/1479 40.0%/62.3% mrr 0.477 avgtime 11082.713
+
+**Merged.**
+
 ### Migrating Freebase from Fuseki to Virtuoso
 
 Baseline:
