@@ -234,6 +234,15 @@ or benchmark instructions yet --- for simplicity to keep the common
 approach for both TREC and WQ based scenarios.  We'll probably drop
 this soon, though.
 
+Master:
+
+	moviesD-test  e9f8721 2015-11-15 ConceptClassifier: R... 137/206/260 52.7%/79.2% mrr 0.605 avgtime 1251.465
+	moviesD-test ue9f8721 2015-11-15 ConceptClassifier: R... 132/215/260 50.8%/82.7% mrr 0.594 avgtime 1095.514
+	moviesD-test ve9f8721 2015-11-15 ConceptClassifier: R... 136/206/260 52.3%/79.2% mrr 0.609 avgtime 1192.673
+	moviesD-trai  e9f8721 2015-11-15 ConceptClassifier: R... 457/514/624 73.2%/82.4% mrr 0.769 avgtime 3616.423
+	moviesD-trai ue9f8721 2015-11-15 ConceptClassifier: R... 367/527/624 58.8%/84.5% mrr 0.664 avgtime 3182.397
+	moviesD-trai ve9f8721 2015-11-15 ConceptClassifier: R... 414/514/624 66.3%/82.4% mrr 0.724 avgtime 3459.919
+
 **v1.4** --- moviesD APR **81.9%**, MRR **0.590**:
 
 	moviesD-test  e10cf37 2015-11-03 Mbprop.txt: Retrain ... 138/206/260 53.1%/79.2% mrr 0.609 avgtime 1571.417
@@ -321,6 +330,29 @@ LAT by SV nominalization in case of NSUBJ:
 	large2180-tr vd738df8 2015-11-12 LATBySV: Fix crash o... 591/921/1479 40.0%/62.3% mrr 0.477 avgtime 11082.713
 
 **Merged.**
+
+### Concept Selection Semantic Enrichment
+
+Baseline:
+
+	moviesD-test  43b438d 2015-11-12 AnswerScoreDecisionF... 127/203/260 48.8%/78.1% mrr 0.580 avgtime 1274.038
+	moviesD-test u43b438d 2015-11-12 AnswerScoreDecisionF... 130/213/260 50.0%/81.9% mrr 0.592 avgtime 1112.648
+	moviesD-test v43b438d 2015-11-12 AnswerScoreDecisionF... 131/203/260 50.4%/78.1% mrr 0.590 avgtime 1212.274
+	moviesD-trai  d5233fa 2015-11-12 Merge remote-trackin... 449/514/624 72.0%/82.4% mrr 0.761 avgtime 3496.390
+	moviesD-trai ud5233fa 2015-11-12 Merge remote-trackin... 355/525/624 56.9%/84.1% mrr 0.653 avgtime 3047.916
+	moviesD-trai vd5233fa 2015-11-12 Merge remote-trackin... 406/514/624 65.1%/82.4% mrr 0.714 avgtime 3338.435
+
+Including question/description relatedness score in the concept classifier:
+
+	moviesD-test  e9f8721 2015-11-15 ConceptClassifier: R... 137/206/260 52.7%/79.2% mrr 0.605 avgtime 1251.465
+	moviesD-test ue9f8721 2015-11-15 ConceptClassifier: R... 132/215/260 50.8%/82.7% mrr 0.594 avgtime 1095.514
+	moviesD-test ve9f8721 2015-11-15 ConceptClassifier: R... 136/206/260 52.3%/79.2% mrr 0.609 avgtime 1192.673
+	moviesD-trai  e9f8721 2015-11-15 ConceptClassifier: R... 457/514/624 73.2%/82.4% mrr 0.769 avgtime 3616.423
+	moviesD-trai ue9f8721 2015-11-15 ConceptClassifier: R... 367/527/624 58.8%/84.5% mrr 0.664 avgtime 3182.397
+	moviesD-trai ve9f8721 2015-11-15 ConceptClassifier: R... 414/514/624 66.3%/82.4% mrr 0.724 avgtime 3459.919
+
+**Merged.**
+
 
 ### Migrating Freebase from Fuseki to Virtuoso
 
