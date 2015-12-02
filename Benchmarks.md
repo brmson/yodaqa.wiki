@@ -353,6 +353,29 @@ Including question/description relatedness score in the concept classifier:
 
 **Merged.**
 
+### Minor Tweaks
+
+Baseline:
+
+	moviesD-test  ea71748 2015-12-01 Merge branch 'master... 139/207/260 53.5%/79.6% mrr 0.612 avgtime 1240.304
+	moviesD-test uea71748 2015-12-01 Merge branch 'master... 136/215/260 52.3%/82.7% mrr 0.603 avgtime 1132.611
+	moviesD-test vea71748 2015-12-01 Merge branch 'master... 134/207/260 51.5%/79.6% mrr 0.602 avgtime 1202.870
+	moviesD-trai  ea71748 2015-12-01 Merge branch 'master... 447/514/624 71.6%/82.4% mrr 0.761 avgtime 3977.617
+	moviesD-trai uea71748 2015-12-01 Merge branch 'master... 358/527/624 57.4%/84.5% mrr 0.656 avgtime 3621.058
+	moviesD-trai vea71748 2015-12-01 Merge branch 'master... 401/514/624 64.3%/82.4% mrr 0.713 avgtime 3855.856
+
+Fix witness language multiplication of some branched properties:
+
+	moviesD-test  6b117b2 2015-12-01 Merge remote-trackin... 136/206/260 52.3%/79.2% mrr 0.601 avgtime 748.599
+	moviesD-test u6b117b2 2015-12-01 Merge remote-trackin... 133/215/260 51.2%/82.7% mrr 0.598 avgtime 588.144
+	moviesD-test v6b117b2 2015-12-01 Merge remote-trackin... 137/206/260 52.7%/79.2% mrr 0.606 avgtime 688.220
+	moviesD-trai  6b117b2 2015-12-01 Merge remote-trackin... 453/514/624 72.6%/82.4% mrr 0.766 avgtime 2215.680
+	moviesD-trai u6b117b2 2015-12-01 Merge remote-trackin... 355/527/624 56.9%/84.5% mrr 0.655 avgtime 1769.992
+	moviesD-trai v6b117b2 2015-12-01 Merge remote-trackin... 407/514/624 65.2%/82.4% mrr 0.720 avgtime 2056.199
+
+wip
+
+
 
 ### Migrating Freebase from Fuseki to Virtuoso
 
