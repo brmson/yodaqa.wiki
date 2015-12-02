@@ -236,12 +236,12 @@ this soon, though.
 
 Master:
 
-	moviesD-test  e9f8721 2015-11-15 ConceptClassifier: R... 137/206/260 52.7%/79.2% mrr 0.605 avgtime 1251.465
-	moviesD-test ue9f8721 2015-11-15 ConceptClassifier: R... 132/215/260 50.8%/82.7% mrr 0.594 avgtime 1095.514
-	moviesD-test ve9f8721 2015-11-15 ConceptClassifier: R... 136/206/260 52.3%/79.2% mrr 0.609 avgtime 1192.673
-	moviesD-trai  e9f8721 2015-11-15 ConceptClassifier: R... 457/514/624 73.2%/82.4% mrr 0.769 avgtime 3616.423
-	moviesD-trai ue9f8721 2015-11-15 ConceptClassifier: R... 367/527/624 58.8%/84.5% mrr 0.664 avgtime 3182.397
-	moviesD-trai ve9f8721 2015-11-15 ConceptClassifier: R... 414/514/624 66.3%/82.4% mrr 0.724 avgtime 3459.919
+	moviesD-test  ea71748 2015-12-01 Merge branch 'master... 139/207/260 53.5%/79.6% mrr 0.612 avgtime 1240.304
+	moviesD-test uea71748 2015-12-01 Merge branch 'master... 136/215/260 52.3%/82.7% mrr 0.603 avgtime 1132.611
+	moviesD-test vea71748 2015-12-01 Merge branch 'master... 134/207/260 51.5%/79.6% mrr 0.602 avgtime 1202.870
+	moviesD-trai  ea71748 2015-12-01 Merge branch 'master... 447/514/624 71.6%/82.4% mrr 0.761 avgtime 3977.617
+	moviesD-trai uea71748 2015-12-01 Merge branch 'master... 358/527/624 57.4%/84.5% mrr 0.656 avgtime 3621.058
+	moviesD-trai vea71748 2015-12-01 Merge branch 'master... 401/514/624 64.3%/82.4% mrr 0.713 avgtime 3855.856
 
 **v1.4** --- moviesD APR **81.9%**, MRR **0.590**:
 
