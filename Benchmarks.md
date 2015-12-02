@@ -236,12 +236,12 @@ this soon, though.
 
 Master:
 
-	moviesD-test  ea71748 2015-12-01 Merge branch 'master... 139/207/260 53.5%/79.6% mrr 0.612 avgtime 1240.304
-	moviesD-test uea71748 2015-12-01 Merge branch 'master... 136/215/260 52.3%/82.7% mrr 0.603 avgtime 1132.611
-	moviesD-test vea71748 2015-12-01 Merge branch 'master... 134/207/260 51.5%/79.6% mrr 0.602 avgtime 1202.870
-	moviesD-trai  ea71748 2015-12-01 Merge branch 'master... 447/514/624 71.6%/82.4% mrr 0.761 avgtime 3977.617
-	moviesD-trai uea71748 2015-12-01 Merge branch 'master... 358/527/624 57.4%/84.5% mrr 0.656 avgtime 3621.058
-	moviesD-trai vea71748 2015-12-01 Merge branch 'master... 401/514/624 64.3%/82.4% mrr 0.713 avgtime 3855.856
+	moviesD-test  7bbda27 2015-12-02 FocusGenerator addFo... 141/205/260 54.2%/78.8% mrr 0.614 avgtime 801.693
+	moviesD-test u7bbda27 2015-12-02 FocusGenerator addFo... 135/215/260 51.9%/82.7% mrr 0.604 avgtime 635.000
+	moviesD-test v7bbda27 2015-12-02 FocusGenerator addFo... 138/205/260 53.1%/78.8% mrr 0.613 avgtime 742.282
+	moviesD-trai  7bbda27 2015-12-02 FocusGenerator addFo... 454/513/624 72.8%/82.2% mrr 0.765 avgtime 2061.984
+	moviesD-trai u7bbda27 2015-12-02 FocusGenerator addFo... 356/527/624 57.1%/84.5% mrr 0.653 avgtime 1612.969
+	moviesD-trai v7bbda27 2015-12-02 FocusGenerator addFo... 413/513/624 66.2%/82.2% mrr 0.722 avgtime 1898.797
 
 **v1.4** --- moviesD APR **81.9%**, MRR **0.590**:
 
@@ -373,7 +373,16 @@ Fix witness language multiplication of some branched properties:
 	moviesD-trai u6b117b2 2015-12-01 Merge remote-trackin... 355/527/624 56.9%/84.5% mrr 0.655 avgtime 1769.992
 	moviesD-trai v6b117b2 2015-12-01 Merge remote-trackin... 407/514/624 65.2%/82.4% mrr 0.720 avgtime 2056.199
 
-wip
+Adding features on nature of focus in answers:
+
+	moviesD-test  7bbda27 2015-12-02 FocusGenerator addFo... 141/205/260 54.2%/78.8% mrr 0.614 avgtime 801.693
+	moviesD-test u7bbda27 2015-12-02 FocusGenerator addFo... 135/215/260 51.9%/82.7% mrr 0.604 avgtime 635.000
+	moviesD-test v7bbda27 2015-12-02 FocusGenerator addFo... 138/205/260 53.1%/78.8% mrr 0.613 avgtime 742.282
+	moviesD-trai  7bbda27 2015-12-02 FocusGenerator addFo... 454/513/624 72.8%/82.2% mrr 0.765 avgtime 2061.984
+	moviesD-trai u7bbda27 2015-12-02 FocusGenerator addFo... 356/527/624 57.1%/84.5% mrr 0.653 avgtime 1612.969
+	moviesD-trai v7bbda27 2015-12-02 FocusGenerator addFo... 413/513/624 66.2%/82.2% mrr 0.722 avgtime 1898.797
+
+**Merged.**
 
 
 
