@@ -495,6 +495,15 @@ Building witness-based relations:
 	moviesD-trai u6ed5826 2015-12-07 question FocusGenera... 316/531/624 50.6%/85.1% mrr 0.606 avgtime 2368.257
 	moviesD-trai v6ed5826 2015-12-07 question FocusGenera... 389/509/624 62.3%/81.6% mrr 0.697 avgtime 2676.699
 
+[Building witness-based relations] Further improved question focus:
+
+	moviesD-test  b60fc43 2015-12-08 .... 129/204/260 49.6%/78.5% mrr 0.578 avgtime 13134.762
+	moviesD-test ub60fc43 2015-12-08 .... 116/219/260 44.6%/84.2% mrr 0.543 avgtime 12973.969
+	moviesD-test vb60fc43 2015-12-08 .... 124/204/260 47.7%/78.5% mrr 0.570 avgtime 13074.393
+	moviesD-trai  b60fc43 2015-12-08 .... 441/509/624 70.7%/81.6% mrr 0.751 avgtime 18169.388
+	moviesD-trai ub60fc43 2015-12-08 .... 328/531/624 52.6%/85.1% mrr 0.618 avgtime 17716.420
+	moviesD-trai vb60fc43 2015-12-08 .... 392/509/624 62.8%/81.6% mrr 0.698 avgtime 18011.466
+
 
 
 ### Migrating Freebase from Fuseki to Virtuoso
