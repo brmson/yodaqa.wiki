@@ -504,6 +504,14 @@ Building witness-based relations:
 	moviesD-trai ub60fc43 2015-12-08 .... 328/531/624 52.6%/85.1% mrr 0.618 avgtime 17716.420
 	moviesD-trai vb60fc43 2015-12-08 .... 392/509/624 62.8%/81.6% mrr 0.698 avgtime 18011.466
 
+[a24f2f7, i.e. disabling witnesses again] Check again with non-link relations and question fixes:
+
+	moviesD-test  99168ac 2015-12-08 Merge branch 'fbpath... 130/206/260 50.0%/79.2% mrr 0.587 avgtime 1020.503
+	moviesD-test u99168ac 2015-12-08 Merge branch 'fbpath... 135/218/260 51.9%/83.8% mrr 0.601 avgtime 855.166
+	moviesD-test v99168ac 2015-12-08 Merge branch 'fbpath... 131/206/260 50.4%/79.2% mrr 0.594 avgtime 960.256
+	moviesD-trai  99168ac 2015-12-08 Merge branch 'fbpath... 440/508/624 70.5%/81.4% mrr 0.752 avgtime 2726.236
+	moviesD-trai u99168ac 2015-12-08 Merge branch 'fbpath... 348/530/624 55.8%/84.9% mrr 0.641 avgtime 2254.485
+	moviesD-trai v99168ac 2015-12-08 Merge branch 'fbpath... 391/508/624 62.7%/81.4% mrr 0.700 avgtime 2570.305
 
 
 ### Migrating Freebase from Fuseki to Virtuoso
