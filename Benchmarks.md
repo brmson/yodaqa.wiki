@@ -514,6 +514,28 @@ Building witness-based relations:
 	moviesD-trai v99168ac 2015-12-08 Merge branch 'fbpath... 391/508/624 62.7%/81.4% mrr 0.700 avgtime 2570.305
 
 
+### Transition moviesD->moviesE
+
+When trained on moviesD:
+
+	moviesE-test  e497349 2015-12-10 data/eval/moviesE-*.... 209/328/431 48.5%/76.1% mrr 0.561 avgtime 1079.873
+	moviesE-test ue497349 2015-12-10 data/eval/moviesE-*.... 198/356/431 45.9%/82.6% mrr 0.548 avgtime 867.455
+	moviesE-test ve497349 2015-12-10 data/eval/moviesE-*.... 211/328/431 49.0%/76.1% mrr 0.570 avgtime 1002.851
+
+After retraining answer scoring model:
+
+	moviesE-test  e497349 2015-12-10 data/eval/moviesE-*.... 245/336/431 56.8%/78.0% mrr 0.630 avgtime 1083.526
+	moviesE-test ue497349 2015-12-10 data/eval/moviesE-*.... 233/356/431 54.1%/82.6% mrr 0.614 avgtime 875.855
+	moviesE-test ve497349 2015-12-10 data/eval/moviesE-*.... 247/336/431 57.3%/78.0% mrr 0.633 avgtime 1008.300
+	moviesE-trai  e497349 2015-12-10 data/eval/moviesE-*.... 771/928/1140 67.6%/81.4% mrr 0.731 avgtime 3930.017
+	moviesE-trai ue497349 2015-12-10 data/eval/moviesE-*.... 656/963/1140 57.5%/84.5% mrr 0.650 avgtime 3146.361
+	moviesE-trai ve497349 2015-12-10 data/eval/moviesE-*.... 723/928/1140 63.4%/81.4% mrr 0.699 avgtime 3627.867
+
+After retraining auxiliary models (fbpath, propsel):
+
+	wip
+
+
 ### Migrating Freebase from Fuseki to Virtuoso
 
 Baseline:
