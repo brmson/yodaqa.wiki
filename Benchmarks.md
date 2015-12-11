@@ -236,12 +236,20 @@ this soon, though.
 
 Master:
 
+	moviesE-test  66417f1 2015-12-10 Mbprop.txt: Retrain ... 271/354/431 62.9%/82.1% mrr 0.690 avgtime 1247.231
+	moviesE-test u66417f1 2015-12-10 Mbprop.txt: Retrain ... 269/373/431 62.4%/86.5% mrr 0.690 avgtime 1026.623
+	moviesE-test v66417f1 2015-12-10 Mbprop.txt: Retrain ... 270/354/431 62.6%/82.1% mrr 0.690 avgtime 1171.421
+	moviesE-trai  66417f1 2015-12-10 Mbprop.txt: Retrain ... 856/992/1140 75.1%/87.0% mrr 0.800 avgtime 3827.673
+	moviesE-trai u66417f1 2015-12-10 Mbprop.txt: Retrain ... 770/1021/1140 67.5%/89.6% mrr 0.741 avgtime 3102.732
+	moviesE-trai v66417f1 2015-12-10 Mbprop.txt: Retrain ... 821/992/1140 72.0%/87.0% mrr 0.777 avgtime 3573.315
+
 	moviesD-test  7bbda27 2015-12-02 FocusGenerator addFo... 141/205/260 54.2%/78.8% mrr 0.614 avgtime 801.693
 	moviesD-test u7bbda27 2015-12-02 FocusGenerator addFo... 135/215/260 51.9%/82.7% mrr 0.604 avgtime 635.000
 	moviesD-test v7bbda27 2015-12-02 FocusGenerator addFo... 138/205/260 53.1%/78.8% mrr 0.613 avgtime 742.282
 	moviesD-trai  7bbda27 2015-12-02 FocusGenerator addFo... 454/513/624 72.8%/82.2% mrr 0.765 avgtime 2061.984
 	moviesD-trai u7bbda27 2015-12-02 FocusGenerator addFo... 356/527/624 57.1%/84.5% mrr 0.653 avgtime 1612.969
 	moviesD-trai v7bbda27 2015-12-02 FocusGenerator addFo... 413/513/624 66.2%/82.2% mrr 0.722 avgtime 1898.797
+	(will re-benchmark moviesD on 1.5)
 
 **v1.4** --- moviesD APR **81.9%**, MRR **0.590**:
 
@@ -533,7 +541,14 @@ After retraining answer scoring model:
 
 After retraining auxiliary models (fbpath, propsel):
 
-	wip
+	moviesE-test  66417f1 2015-12-10 Mbprop.txt: Retrain ... 271/354/431 62.9%/82.1% mrr 0.690 avgtime 1247.231
+	moviesE-test u66417f1 2015-12-10 Mbprop.txt: Retrain ... 269/373/431 62.4%/86.5% mrr 0.690 avgtime 1026.623
+	moviesE-test v66417f1 2015-12-10 Mbprop.txt: Retrain ... 270/354/431 62.6%/82.1% mrr 0.690 avgtime 1171.421
+	moviesE-trai  66417f1 2015-12-10 Mbprop.txt: Retrain ... 856/992/1140 75.1%/87.0% mrr 0.800 avgtime 3827.673
+	moviesE-trai u66417f1 2015-12-10 Mbprop.txt: Retrain ... 770/1021/1140 67.5%/89.6% mrr 0.741 avgtime 3102.732
+	moviesE-trai v66417f1 2015-12-10 Mbprop.txt: Retrain ... 821/992/1140 72.0%/87.0% mrr 0.777 avgtime 3573.315
+
+**Merged.**
 
 
 ### Migrating Freebase from Fuseki to Virtuoso
