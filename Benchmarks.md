@@ -90,6 +90,21 @@ Baselines
 
 We use the **master** branch to measure TREC-based QA.
 
+Master:
+
+	curated-test  ba7c567 2015-12-11 FindReqParse: Fix St... 138/279/430 32.1%/64.9% mrr 0.408 avgtime 4973.198
+	curated-test uba7c567 2015-12-11 FindReqParse: Fix St... 139/331/430 32.3%/77.0% mrr 0.408 avgtime 4719.761
+	curated-test vba7c567 2015-12-11 FindReqParse: Fix St... 136/279/430 31.6%/64.9% mrr 0.408 avgtime 4906.282
+	curated-trai  ba7c567 2015-12-11 FindReqParse: Fix St... 296/307/430 68.8%/71.4% mrr 0.698 avgtime 5625.474
+	curated-trai uba7c567 2015-12-11 FindReqParse: Fix St... 163/341/430 37.9%/79.3% mrr 0.471 avgtime 5247.320
+	curated-trai vba7c567 2015-12-11 FindReqParse: Fix St... 253/307/430 58.8%/71.4% mrr 0.642 avgtime 5526.486
+	large2180-te  69ecf84 2015-12-11 data/eval/large2180*... 213/426/694 30.7%/61.4% mrr 0.389 avgtime 7298.222
+	large2180-te u69ecf84 2015-12-11 data/eval/large2180*... 212/520/694 30.5%/74.9% mrr 0.383 avgtime 6918.574
+	large2180-te v69ecf84 2015-12-11 data/eval/large2180*... 211/426/694 30.4%/61.4% mrr 0.386 avgtime 7201.032
+	large2180-tr  69ecf84 2015-12-11 data/eval/large2180*... 715/917/1479 48.3%/62.0% mrr 0.540 avgtime 14670.285
+	large2180-tr u69ecf84 2015-12-11 data/eval/large2180*... 449/1074/1479 30.4%/72.6% mrr 0.386 avgtime 13554.080
+	large2180-tr v69ecf84 2015-12-11 data/eval/large2180*... 592/917/1479 40.0%/62.0% mrr 0.478 avgtime 14405.263
+
 **v1.4** --- curated APR **77.7%**, MRR **0.405**; large2180 APR **75.5%**, MRR **0.379**:
 
 	curated-test  2b85c94 2015-11-10 AnswerScoreDecisionF... 131/282/430 30.5%/65.6% mrr 0.401 avgtime 3596.696
@@ -236,20 +251,16 @@ this soon, though.
 
 Master:
 
+	moviesD-test  7e6767d 2015-12-10 AnswerScoreDecisionF... 134/202/260 51.5%/77.7% mrr 0.595 avgtime 694.315
+	moviesD-test u7e6767d 2015-12-10 AnswerScoreDecisionF... 135/218/260 51.9%/83.8% mrr 0.603 avgtime 582.854
+	moviesD-test v7e6767d 2015-12-10 AnswerScoreDecisionF... 135/202/260 51.9%/77.7% mrr 0.599 avgtime 652.902
+
 	moviesE-test  66417f1 2015-12-10 Mbprop.txt: Retrain ... 271/354/431 62.9%/82.1% mrr 0.690 avgtime 1247.231
 	moviesE-test u66417f1 2015-12-10 Mbprop.txt: Retrain ... 269/373/431 62.4%/86.5% mrr 0.690 avgtime 1026.623
 	moviesE-test v66417f1 2015-12-10 Mbprop.txt: Retrain ... 270/354/431 62.6%/82.1% mrr 0.690 avgtime 1171.421
 	moviesE-trai  66417f1 2015-12-10 Mbprop.txt: Retrain ... 856/992/1140 75.1%/87.0% mrr 0.800 avgtime 3827.673
 	moviesE-trai u66417f1 2015-12-10 Mbprop.txt: Retrain ... 770/1021/1140 67.5%/89.6% mrr 0.741 avgtime 3102.732
 	moviesE-trai v66417f1 2015-12-10 Mbprop.txt: Retrain ... 821/992/1140 72.0%/87.0% mrr 0.777 avgtime 3573.315
-
-	moviesD-test  7bbda27 2015-12-02 FocusGenerator addFo... 141/205/260 54.2%/78.8% mrr 0.614 avgtime 801.693
-	moviesD-test u7bbda27 2015-12-02 FocusGenerator addFo... 135/215/260 51.9%/82.7% mrr 0.604 avgtime 635.000
-	moviesD-test v7bbda27 2015-12-02 FocusGenerator addFo... 138/205/260 53.1%/78.8% mrr 0.613 avgtime 742.282
-	moviesD-trai  7bbda27 2015-12-02 FocusGenerator addFo... 454/513/624 72.8%/82.2% mrr 0.765 avgtime 2061.984
-	moviesD-trai u7bbda27 2015-12-02 FocusGenerator addFo... 356/527/624 57.1%/84.5% mrr 0.653 avgtime 1612.969
-	moviesD-trai v7bbda27 2015-12-02 FocusGenerator addFo... 413/513/624 66.2%/82.2% mrr 0.722 avgtime 1898.797
-	(will re-benchmark moviesD on 1.5)
 
 **v1.4** --- moviesD APR **81.9%**, MRR **0.590**:
 
