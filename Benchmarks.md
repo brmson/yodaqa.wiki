@@ -187,6 +187,15 @@ We don't do day-to-day development on this baseline, but this section
 records performance evolution on the Bing-enabled version running at
 http://live.ailao.eu/.
 
+Master:
+
+	large2180-te  c5d1968 2015-12-12 Merge branch 'master... 258/468/694 37.2%/67.4% mrr 0.451 avgtime 7940.420
+	large2180-te uc5d1968 2015-12-12 Merge branch 'master... 247/552/694 35.6%/79.5% mrr 0.439 avgtime 7550.901
+	large2180-te vc5d1968 2015-12-12 Merge branch 'master... 251/468/694 36.2%/67.4% mrr 0.444 avgtime 7844.306
+	large2180-tr  c5d1968 2015-12-12 Merge branch 'master... 761/967/1479 51.5%/65.4% mrr 0.573 avgtime 16064.049
+	large2180-tr uc5d1968 2015-12-12 Merge branch 'master... 479/1123/1479 32.4%/75.9% mrr 0.407 avgtime 14909.452
+	large2180-tr vc5d1968 2015-12-12 Merge branch 'master... 633/967/1479 42.8%/65.4% mrr 0.510 avgtime 15795.383
+
 Current version (v1.4):
 
 	large2180-te  6a040cb 2015-11-10 Merge remote-trackin... 255/470/694 36.7%/67.7% mrr 0.447 avgtime 8150.822
