@@ -271,6 +271,13 @@ Master:
 	moviesE-trai u66417f1 2015-12-10 Mbprop.txt: Retrain ... 770/1021/1140 67.5%/89.6% mrr 0.741 avgtime 3102.732
 	moviesE-trai v66417f1 2015-12-10 Mbprop.txt: Retrain ... 821/992/1140 72.0%/87.0% mrr 0.777 avgtime 3573.315
 
+	wq-test-ovt-  36515f6 2015-12-13 AnswerScoreDecisionF... 851/1392/2032 41.9%/68.5% mrr 0.496 avgtime 6156.863
+	wq-test-ovt- u36515f6 2015-12-13 AnswerScoreDecisionF... 790/1553/2032 38.9%/76.4% mrr 0.474 avgtime 4900.655
+	wq-test-ovt- v36515f6 2015-12-13 AnswerScoreDecisionF... 844/1392/2032 41.5%/68.5% mrr 0.494 avgtime 5689.644
+	wq-train-ovt  7e6767d 2015-12-10 AnswerScoreDecisionF... 1952/2805/3778 51.7%/74.2% mrr 0.594 avgtime 14614.412
+	wq-train-ovt u7e6767d 2015-12-10 AnswerScoreDecisionF... 1668/2990/3778 44.2%/79.1% mrr 0.532 avgtime 12335.248
+	wq-train-ovt v7e6767d 2015-12-10 AnswerScoreDecisionF... 1858/2805/3778 49.2%/74.2% mrr 0.574 avgtime 13939.751
+
 **v1.4** --- moviesD APR **81.9%**, MRR **0.590**:
 
 	moviesD-test  e10cf37 2015-11-03 Mbprop.txt: Retrain ... 138/206/260 53.1%/79.2% mrr 0.609 avgtime 1571.417
