@@ -541,6 +541,16 @@ Building witness-based relations:
 	moviesD-trai u99168ac 2015-12-08 Merge branch 'fbpath... 348/530/624 55.8%/84.9% mrr 0.641 avgtime 2254.485
 	moviesD-trai v99168ac 2015-12-08 Merge branch 'fbpath... 391/508/624 62.7%/81.4% mrr 0.700 avgtime 2570.305
 
+[99168ac] New witness selection mechanism - using a third matrix for determining CVT-witness relations, averaging total score across the whole triplet:
+
+	moviesD-test  9d78f56 2015-12-10 Merge branch 'fbpath... 115/203/260 44.2%/78.1% mrr 0.542 avgtime 1246.365
+	moviesD-test u9d78f56 2015-12-10 Merge branch 'fbpath... 114/214/260 43.8%/82.3% mrr 0.534 avgtime 1102.542
+	moviesD-test v9d78f56 2015-12-10 Merge branch 'fbpath... 116/203/260 44.6%/78.1% mrr 0.544 avgtime 1192.046
+	moviesD-trai  9d78f56 2015-12-10 Merge branch 'fbpath... 431/494/624 69.1%/79.2% mrr 0.734 avgtime 2638.022
+	moviesD-trai u9d78f56 2015-12-10 Merge branch 'fbpath... 321/514/624 51.4%/82.4% mrr 0.607 avgtime 2235.877
+	moviesD-trai v9d78f56 2015-12-10 Merge branch 'fbpath... 386/494/624 61.9%/79.2% mrr 0.685 avgtime 2493.626
+
+
 
 ### Transition moviesD->moviesE
 
