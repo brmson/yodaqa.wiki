@@ -557,6 +557,14 @@ Building witness-based relations:
 	moviesD-trai u9d78f56 2015-12-10 Merge branch 'fbpath... 321/514/624 51.4%/82.4% mrr 0.607 avgtime 2235.877
 	moviesD-trai v9d78f56 2015-12-10 Merge branch 'fbpath... 386/494/624 61.9%/79.2% mrr 0.685 avgtime 2493.626
 
+Retrained based on v1.5 master and fixed locale issues:
+
+	moviesD-test  c2969e9 2015-12-17 Merge branch 'fbpath... 121/203/260 46.5%/78.1% mrr 0.558 avgtime 1284.375
+	moviesD-test uc2969e9 2015-12-17 Merge branch 'fbpath... 114/217/260 43.8%/83.5% mrr 0.548 avgtime 1145.270
+	moviesD-test vc2969e9 2015-12-17 Merge branch 'fbpath... 122/203/260 46.9%/78.1% mrr 0.563 avgtime 1232.504
+	moviesD-trai  c2969e9 2015-12-17 Merge branch 'fbpath... 429/510/624 68.8%/81.7% mrr 0.744 avgtime 2586.251
+	moviesD-trai uc2969e9 2015-12-17 Merge branch 'fbpath... 326/525/624 52.2%/84.1% mrr 0.617 avgtime 2193.123
+	moviesD-trai vc2969e9 2015-12-17 Merge branch 'fbpath... 388/510/624 62.2%/81.7% mrr 0.696 avgtime 2441.263
 
 
 ### Transition moviesD->moviesE
