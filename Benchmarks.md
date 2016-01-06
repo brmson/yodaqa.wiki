@@ -90,7 +90,7 @@ Baselines
 
 We use the **master** branch to measure TREC-based QA.
 
-Master:
+**v1.5** --- curated APR **77.0%**, MRR **0.408**; large2180 APR **74.9%**, MRR **0.383**:
 
 	curated-test  ba7c567 2015-12-11 FindReqParse: Fix St... 138/279/430 32.1%/64.9% mrr 0.408 avgtime 4973.198
 	curated-test uba7c567 2015-12-11 FindReqParse: Fix St... 139/331/430 32.3%/77.0% mrr 0.408 avgtime 4719.761
@@ -258,7 +258,7 @@ or benchmark instructions yet --- for simplicity to keep the common
 approach for both TREC and WQ based scenarios.  We'll probably drop
 this soon, though.
 
-Master:
+**v1.5** --- moviesE APR **86.5%**, MRR **0.690**; moviesD APR **83.8%**, MRR **0.603**:
 
 	moviesD-test  7e6767d 2015-12-10 AnswerScoreDecisionF... 134/202/260 51.5%/77.7% mrr 0.595 avgtime 694.315
 	moviesD-test u7e6767d 2015-12-10 AnswerScoreDecisionF... 135/218/260 51.9%/83.8% mrr 0.603 avgtime 582.854
@@ -330,94 +330,6 @@ Feature Experiments
 -------------------
 
 This section will be probably quite fluid.
-
-### LAT by SV
-
-Baseline:
-
-	moviesD-test  e10cf37 2015-11-03 Mbprop.txt: Retrain ... 138/206/260 53.1%/79.2% mrr 0.609 avgtime 1571.417
-	moviesD-test ue10cf37 2015-11-03 Mbprop.txt: Retrain ... 130/213/260 50.0%/81.9% mrr 0.590 avgtime 1419.293
-	moviesD-test ve10cf37 2015-11-03 Mbprop.txt: Retrain ... 137/206/260 52.7%/79.2% mrr 0.609 avgtime 1512.312
-	moviesD-trai  e10cf37 2015-11-03 Mbprop.txt: Retrain ... 455/512/624 72.9%/82.1% mrr 0.766 avgtime 17632.270
-	moviesD-trai ue10cf37 2015-11-03 Mbprop.txt: Retrain ... 362/525/624 58.0%/84.1% mrr 0.658 avgtime 17203.644
-	moviesD-trai ve10cf37 2015-11-03 Mbprop.txt: Retrain ... 406/512/624 65.1%/82.1% mrr 0.715 avgtime 17474.994
-	large2180-te  2b85c94 2015-11-10 AnswerScoreDecisionF... 209/432/694 30.1%/62.2% mrr 0.387 avgtime 5137.313
-	large2180-te u2b85c94 2015-11-10 AnswerScoreDecisionF... 205/524/694 29.5%/75.5% mrr 0.379 avgtime 4828.143
-	large2180-te v2b85c94 2015-11-10 AnswerScoreDecisionF... 213/432/694 30.7%/62.2% mrr 0.389 avgtime 5076.575
-	large2180-tr  c92760c 2015-11-04 HIGHLEVEL.md constra... 726/926/1479 49.1%/62.6% mrr 0.543 avgtime 11820.064
-	large2180-tr uc92760c 2015-11-04 HIGHLEVEL.md constra... 453/1075/1479 30.6%/72.7% mrr 0.389 avgtime 10848.609
-	large2180-tr vc92760c 2015-11-04 HIGHLEVEL.md constra... 602/926/1479 40.7%/62.6% mrr 0.483 avgtime 11638.433
-
-LAT by SV nominalization in case of NSUBJ:
-
-	moviesD-test  43b438d 2015-11-12 AnswerScoreDecisionF... 127/203/260 48.8%/78.1% mrr 0.580 avgtime 1274.038
-	moviesD-test u43b438d 2015-11-12 AnswerScoreDecisionF... 130/213/260 50.0%/81.9% mrr 0.592 avgtime 1112.648
-	moviesD-test v43b438d 2015-11-12 AnswerScoreDecisionF... 131/203/260 50.4%/78.1% mrr 0.590 avgtime 1212.274
-	moviesD-test ud5233fa 2015-11-12 Merge remote-trackin... no answers generated
-	moviesD-trai  d5233fa 2015-11-12 Merge remote-trackin... 449/514/624 72.0%/82.4% mrr 0.761 avgtime 3496.390
-	moviesD-trai ud5233fa 2015-11-12 Merge remote-trackin... 355/525/624 56.9%/84.1% mrr 0.653 avgtime 3047.916
-	moviesD-trai vd5233fa 2015-11-12 Merge remote-trackin... 406/514/624 65.1%/82.4% mrr 0.714 avgtime 3338.435
-	large2180-te  d738df8 2015-11-12 LATBySV: Fix crash o... 206/434/694 29.7%/62.5% mrr 0.380 avgtime 4617.641
-	large2180-te ud738df8 2015-11-12 LATBySV: Fix crash o... 208/524/694 30.0%/75.5% mrr 0.382 avgtime 4313.823
-	large2180-te vd738df8 2015-11-12 LATBySV: Fix crash o... 206/434/694 29.7%/62.5% mrr 0.381 avgtime 4558.018
-	large2180-tr  d738df8 2015-11-12 LATBySV: Fix crash o... 718/921/1479 48.5%/62.3% mrr 0.544 avgtime 11262.440
-	large2180-tr ud738df8 2015-11-12 LATBySV: Fix crash o... 436/1075/1479 29.5%/72.7% mrr 0.383 avgtime 10310.996
-	large2180-tr vd738df8 2015-11-12 LATBySV: Fix crash o... 591/921/1479 40.0%/62.3% mrr 0.477 avgtime 11082.713
-
-**Merged.**
-
-### Concept Selection Semantic Enrichment
-
-Baseline:
-
-	moviesD-test  43b438d 2015-11-12 AnswerScoreDecisionF... 127/203/260 48.8%/78.1% mrr 0.580 avgtime 1274.038
-	moviesD-test u43b438d 2015-11-12 AnswerScoreDecisionF... 130/213/260 50.0%/81.9% mrr 0.592 avgtime 1112.648
-	moviesD-test v43b438d 2015-11-12 AnswerScoreDecisionF... 131/203/260 50.4%/78.1% mrr 0.590 avgtime 1212.274
-	moviesD-trai  d5233fa 2015-11-12 Merge remote-trackin... 449/514/624 72.0%/82.4% mrr 0.761 avgtime 3496.390
-	moviesD-trai ud5233fa 2015-11-12 Merge remote-trackin... 355/525/624 56.9%/84.1% mrr 0.653 avgtime 3047.916
-	moviesD-trai vd5233fa 2015-11-12 Merge remote-trackin... 406/514/624 65.1%/82.4% mrr 0.714 avgtime 3338.435
-
-Including question/description relatedness score in the concept classifier:
-
-	moviesD-test  e9f8721 2015-11-15 ConceptClassifier: R... 137/206/260 52.7%/79.2% mrr 0.605 avgtime 1251.465
-	moviesD-test ue9f8721 2015-11-15 ConceptClassifier: R... 132/215/260 50.8%/82.7% mrr 0.594 avgtime 1095.514
-	moviesD-test ve9f8721 2015-11-15 ConceptClassifier: R... 136/206/260 52.3%/79.2% mrr 0.609 avgtime 1192.673
-	moviesD-trai  e9f8721 2015-11-15 ConceptClassifier: R... 457/514/624 73.2%/82.4% mrr 0.769 avgtime 3616.423
-	moviesD-trai ue9f8721 2015-11-15 ConceptClassifier: R... 367/527/624 58.8%/84.5% mrr 0.664 avgtime 3182.397
-	moviesD-trai ve9f8721 2015-11-15 ConceptClassifier: R... 414/514/624 66.3%/82.4% mrr 0.724 avgtime 3459.919
-
-**Merged.**
-
-### Minor Tweaks
-
-Baseline:
-
-	moviesD-test  ea71748 2015-12-01 Merge branch 'master... 139/207/260 53.5%/79.6% mrr 0.612 avgtime 1240.304
-	moviesD-test uea71748 2015-12-01 Merge branch 'master... 136/215/260 52.3%/82.7% mrr 0.603 avgtime 1132.611
-	moviesD-test vea71748 2015-12-01 Merge branch 'master... 134/207/260 51.5%/79.6% mrr 0.602 avgtime 1202.870
-	moviesD-trai  ea71748 2015-12-01 Merge branch 'master... 447/514/624 71.6%/82.4% mrr 0.761 avgtime 3977.617
-	moviesD-trai uea71748 2015-12-01 Merge branch 'master... 358/527/624 57.4%/84.5% mrr 0.656 avgtime 3621.058
-	moviesD-trai vea71748 2015-12-01 Merge branch 'master... 401/514/624 64.3%/82.4% mrr 0.713 avgtime 3855.856
-
-Fix witness language multiplication of some branched properties:
-
-	moviesD-test  6b117b2 2015-12-01 Merge remote-trackin... 136/206/260 52.3%/79.2% mrr 0.601 avgtime 748.599
-	moviesD-test u6b117b2 2015-12-01 Merge remote-trackin... 133/215/260 51.2%/82.7% mrr 0.598 avgtime 588.144
-	moviesD-test v6b117b2 2015-12-01 Merge remote-trackin... 137/206/260 52.7%/79.2% mrr 0.606 avgtime 688.220
-	moviesD-trai  6b117b2 2015-12-01 Merge remote-trackin... 453/514/624 72.6%/82.4% mrr 0.766 avgtime 2215.680
-	moviesD-trai u6b117b2 2015-12-01 Merge remote-trackin... 355/527/624 56.9%/84.5% mrr 0.655 avgtime 1769.992
-	moviesD-trai v6b117b2 2015-12-01 Merge remote-trackin... 407/514/624 65.2%/82.4% mrr 0.720 avgtime 2056.199
-
-Adding features on nature of focus in answers:
-
-	moviesD-test  7bbda27 2015-12-02 FocusGenerator addFo... 141/205/260 54.2%/78.8% mrr 0.614 avgtime 801.693
-	moviesD-test u7bbda27 2015-12-02 FocusGenerator addFo... 135/215/260 51.9%/82.7% mrr 0.604 avgtime 635.000
-	moviesD-test v7bbda27 2015-12-02 FocusGenerator addFo... 138/205/260 53.1%/78.8% mrr 0.613 avgtime 742.282
-	moviesD-trai  7bbda27 2015-12-02 FocusGenerator addFo... 454/513/624 72.8%/82.2% mrr 0.765 avgtime 2061.984
-	moviesD-trai u7bbda27 2015-12-02 FocusGenerator addFo... 356/527/624 57.1%/84.5% mrr 0.653 avgtime 1612.969
-	moviesD-trai v7bbda27 2015-12-02 FocusGenerator addFo... 413/513/624 66.2%/82.2% mrr 0.722 avgtime 1898.797
-
-**Merged.**
 
 
 ### Explorative FBpath (Glove-based)
@@ -565,35 +477,6 @@ Retrained based on v1.5 master and fixed locale issues:
 	moviesD-trai  c2969e9 2015-12-17 Merge branch 'fbpath... 429/510/624 68.8%/81.7% mrr 0.744 avgtime 2586.251
 	moviesD-trai uc2969e9 2015-12-17 Merge branch 'fbpath... 326/525/624 52.2%/84.1% mrr 0.617 avgtime 2193.123
 	moviesD-trai vc2969e9 2015-12-17 Merge branch 'fbpath... 388/510/624 62.2%/81.7% mrr 0.696 avgtime 2441.263
-
-
-### Transition moviesD->moviesE
-
-When trained on moviesD:
-
-	moviesE-test  e497349 2015-12-10 data/eval/moviesE-*.... 209/328/431 48.5%/76.1% mrr 0.561 avgtime 1079.873
-	moviesE-test ue497349 2015-12-10 data/eval/moviesE-*.... 198/356/431 45.9%/82.6% mrr 0.548 avgtime 867.455
-	moviesE-test ve497349 2015-12-10 data/eval/moviesE-*.... 211/328/431 49.0%/76.1% mrr 0.570 avgtime 1002.851
-
-After retraining answer scoring model:
-
-	moviesE-test  e497349 2015-12-10 data/eval/moviesE-*.... 245/336/431 56.8%/78.0% mrr 0.630 avgtime 1083.526
-	moviesE-test ue497349 2015-12-10 data/eval/moviesE-*.... 233/356/431 54.1%/82.6% mrr 0.614 avgtime 875.855
-	moviesE-test ve497349 2015-12-10 data/eval/moviesE-*.... 247/336/431 57.3%/78.0% mrr 0.633 avgtime 1008.300
-	moviesE-trai  e497349 2015-12-10 data/eval/moviesE-*.... 771/928/1140 67.6%/81.4% mrr 0.731 avgtime 3930.017
-	moviesE-trai ue497349 2015-12-10 data/eval/moviesE-*.... 656/963/1140 57.5%/84.5% mrr 0.650 avgtime 3146.361
-	moviesE-trai ve497349 2015-12-10 data/eval/moviesE-*.... 723/928/1140 63.4%/81.4% mrr 0.699 avgtime 3627.867
-
-After retraining auxiliary models (fbpath, propsel):
-
-	moviesE-test  66417f1 2015-12-10 Mbprop.txt: Retrain ... 271/354/431 62.9%/82.1% mrr 0.690 avgtime 1247.231
-	moviesE-test u66417f1 2015-12-10 Mbprop.txt: Retrain ... 269/373/431 62.4%/86.5% mrr 0.690 avgtime 1026.623
-	moviesE-test v66417f1 2015-12-10 Mbprop.txt: Retrain ... 270/354/431 62.6%/82.1% mrr 0.690 avgtime 1171.421
-	moviesE-trai  66417f1 2015-12-10 Mbprop.txt: Retrain ... 856/992/1140 75.1%/87.0% mrr 0.800 avgtime 3827.673
-	moviesE-trai u66417f1 2015-12-10 Mbprop.txt: Retrain ... 770/1021/1140 67.5%/89.6% mrr 0.741 avgtime 3102.732
-	moviesE-trai v66417f1 2015-12-10 Mbprop.txt: Retrain ... 821/992/1140 72.0%/87.0% mrr 0.777 avgtime 3573.315
-
-**Merged.**
 
 
 ### Migrating Freebase from Fuseki to Virtuoso
