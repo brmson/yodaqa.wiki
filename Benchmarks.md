@@ -508,6 +508,42 @@ concepts).
 speedup)
 
 
+### Transition moviesE->moviesF
+
+Hypothesis - should be minimal change.
+
+v1.5 baseline --- not sure why different from reference v1.5 performance?
+
+	moviesE-test  7e6767d 2015-12-10 AnswerScoreDecisionF... 275/353/431 63.8%/81.9% mrr 0.696 avgtime 1526.400
+	moviesE-test u7e6767d 2015-12-10 AnswerScoreDecisionF... 267/370/431 61.9%/85.8% mrr 0.684 avgtime 1352.604
+	moviesE-test v7e6767d 2015-12-10 AnswerScoreDecisionF... 273/353/431 63.3%/81.9% mrr 0.694 avgtime 1459.361
+	moviesE-trai  7e6767d 2015-12-10 AnswerScoreDecisionF... 858/985/1140 75.3%/86.4% mrr 0.797 avgtime 4425.944
+	moviesE-trai u7e6767d 2015-12-10 AnswerScoreDecisionF... 763/1009/1140 66.9%/88.5% mrr 0.733 avgtime 3840.274
+	moviesE-trai v7e6767d 2015-12-10 AnswerScoreDecisionF... 810/985/1140 71.1%/86.4% mrr 0.769 avgtime 4210.753
+
+Concept classifier retrained with updated moviesE concept linking gold standard (other stuff not retrained):
+
+	moviesE-test  8e48ae8 2015-12-31 fixbug in escaping i... 266/356/431 61.7%/82.6% mrr 0.682 avgtime 1461.927
+	moviesE-test u8e48ae8 2015-12-31 fixbug in escaping i... 264/370/431 61.3%/85.8% mrr 0.678 avgtime 1288.620
+	moviesE-test v8e48ae8 2015-12-31 fixbug in escaping i... 267/356/431 61.9%/82.6% mrr 0.684 avgtime 1394.183
+	moviesE-trai  8e48ae8 2015-12-31 fixbug in escaping i... 859/983/1140 75.4%/86.2% mrr 0.799 avgtime 5508.779
+	moviesE-trai u8e48ae8 2015-12-31 fixbug in escaping i... 750/1011/1140 65.8%/88.7% mrr 0.728 avgtime 4926.112
+	moviesE-trai v8e48ae8 2015-12-31 fixbug in escaping i... 811/983/1140 71.1%/86.2% mrr 0.769 avgtime 5294.267
+
+moviesF with v1.5 baseline (trained on moviesE):
+
+	TODO
+
+moviesF with *everything* retrained:
+
+	moviesF-test  26ca387 2016-01-05 Mbprop.txt: Retrain ... 271/357/435 62.3%/82.1% mrr 0.687 avgtime 1087.737
+	moviesF-test u26ca387 2016-01-05 Mbprop.txt: Retrain ... 260/374/435 59.8%/86.0% mrr 0.673 avgtime 878.741
+	moviesF-test v26ca387 2016-01-05 Mbprop.txt: Retrain ... 273/357/435 62.8%/82.1% mrr 0.691 avgtime 1011.634
+	moviesF-trai  26ca387 2016-01-05 Mbprop.txt: Retrain ... 866/996/1150 75.3%/86.6% mrr 0.798 avgtime 3534.727
+	moviesF-trai u26ca387 2016-01-05 Mbprop.txt: Retrain ... 775/1023/1150 67.4%/89.0% mrr 0.737 avgtime 2805.718
+	moviesF-trai v26ca387 2016-01-05 Mbprop.txt: Retrain ... 825/996/1150 71.7%/86.6% mrr 0.774 avgtime 3277.016
+
+
 Hold-out Experiments
 --------------------
 
