@@ -532,7 +532,9 @@ Concept classifier retrained with updated moviesE concept linking gold standard 
 
 moviesF with v1.5 baseline (trained on moviesE):
 
-	TODO
+	moviesF-test  7e6767d 2015-12-10 AnswerScoreDecisionF... 272/357/435 62.5%/82.1% mrr 0.687 avgtime 1114.250
+	moviesF-test u7e6767d 2015-12-10 AnswerScoreDecisionF... 269/376/435 61.8%/86.4% mrr 0.685 avgtime 902.714
+	moviesF-test v7e6767d 2015-12-10 AnswerScoreDecisionF... 272/357/435 62.5%/82.1% mrr 0.688 avgtime 1038.073
 
 moviesF with *everything* retrained:
 
