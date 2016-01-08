@@ -636,6 +636,28 @@ curated main new version:
 **TODO:** webquestions retest baseline, new
 
 
+On moviesE, d/movies (443920b), using moviesE-train-ovt-u66417f1.tsv:
+
+	:: per-question statistics (macro measure)
+	exact match: 303 questions (26.579%)
+	partial_match (extra): 745 questions (65.351%)
+	partial_match (missing): 40 questions (3.509%)
+	not found: 51 questions (4.474%)
+	precision 44.901%, recall 95.928%, F2.0 63.612%
+
+	:: per-entity statistics (micro measure)
+	precision: 1305/12209, 10.689% 
+	recall: 1305/1368, 95.395% 
+	F2.0 36.904%
+
+	:: answer MRR per entity error type (wΔ is MRR drop against correct weighted by question proportion)
+	MRR for questions with exact match of concepts: 0.830
+	MRR for questions with superfluous concepts:    0.756 (wΔ 0.048)
+	MRR for questions with missing concepts:        0.524 (wΔ 0.011)
+	MRR for questions with no concepts at all:      0.143 (wΔ 0.031)
+	total MRR: 0.741
+
+
 DBpedia Spotlight Experiments
 -----------------------------
 
@@ -669,3 +691,4 @@ performance(''spotlight_performance.py'')
 	F1 54.570%
 
 **Verdict:** Too weak recall, slow.
+
