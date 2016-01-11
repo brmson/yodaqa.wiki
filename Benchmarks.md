@@ -90,6 +90,15 @@ Baselines
 
 We use the **master** branch to measure TREC-based QA.
 
+**master**:
+
+	large2180-te  ff978d3 2015-12-19 AnswerEvidencingAE: ... 222/430/694 32.0%/62.0% mrr 0.399 avgtime 5614.054
+	large2180-te uff978d3 2015-12-19 AnswerEvidencingAE: ... 218/523/694 31.4%/75.4% mrr 0.391 avgtime 4517.436
+	large2180-te vff978d3 2015-12-19 AnswerEvidencingAE: ... 206/430/694 29.7%/62.0% mrr 0.383 avgtime 4817.015
+	large2180-tr  ff978d3 2015-12-19 AnswerEvidencingAE: ... 757/915/1479 51.2%/61.9% mrr 0.555 avgtime 12855.026
+	large2180-tr uff978d3 2015-12-19 AnswerEvidencingAE: ... 461/1074/1479 31.2%/72.6% mrr 0.389 avgtime 10284.209
+	large2180-tr vff978d3 2015-12-19 AnswerEvidencingAE: ... 591/915/1479 40.0%/61.9% mrr 0.476 avgtime 11194.545
+
 **v1.5** --- curated APR **77.0%**, MRR **0.408**; large2180 APR **74.9%**, MRR **0.383**:
 
 	curated-test  ba7c567 2015-12-11 FindReqParse: Fix St... 138/279/430 32.1%/64.9% mrr 0.408 avgtime 4973.198
@@ -506,6 +515,30 @@ concepts).
 
 (work in progress - this is actually a slowdown, while the goal was performance
 speedup)
+
+
+### Re-enabling Solr-based AnswerEvidencing
+
+Baseline:
+
+	large2180-te  69ecf84 2015-12-11 data/eval/large2180*... 213/426/694 30.7%/61.4% mrr 0.389 avgtime 7298.222
+	large2180-te u69ecf84 2015-12-11 data/eval/large2180*... 212/520/694 30.5%/74.9% mrr 0.383 avgtime 6918.574
+	large2180-te v69ecf84 2015-12-11 data/eval/large2180*... 211/426/694 30.4%/61.4% mrr 0.386 avgtime 7201.032
+	large2180-tr  69ecf84 2015-12-11 data/eval/large2180*... 715/917/1479 48.3%/62.0% mrr 0.540 avgtime 14670.285
+	large2180-tr u69ecf84 2015-12-11 data/eval/large2180*... 449/1074/1479 30.4%/72.6% mrr 0.386 avgtime 13554.080
+	large2180-tr v69ecf84 2015-12-11 data/eval/large2180*... 592/917/1479 40.0%/62.0% mrr 0.478 avgtime 14405.263
+
+Reenabling the AnswerTopMarker + SolrHitsCounter (now that we have a better
+scoring model and train on large2180):
+
+	large2180-te  ff978d3 2015-12-19 AnswerEvidencingAE: ... 222/430/694 32.0%/62.0% mrr 0.399 avgtime 5614.054
+	large2180-te uff978d3 2015-12-19 AnswerEvidencingAE: ... 218/523/694 31.4%/75.4% mrr 0.391 avgtime 4517.436
+	large2180-te vff978d3 2015-12-19 AnswerEvidencingAE: ... 206/430/694 29.7%/62.0% mrr 0.383 avgtime 4817.015
+	large2180-tr  ff978d3 2015-12-19 AnswerEvidencingAE: ... 757/915/1479 51.2%/61.9% mrr 0.555 avgtime 12855.026
+	large2180-tr uff978d3 2015-12-19 AnswerEvidencingAE: ... 461/1074/1479 31.2%/72.6% mrr 0.389 avgtime 10284.209
+	large2180-tr vff978d3 2015-12-19 AnswerEvidencingAE: ... 591/915/1479 40.0%/61.9% mrr 0.476 avgtime 11194.545
+
+**Merged** - but we'll disable this in d/movies, of course
 
 
 ### Transition moviesE->moviesF
