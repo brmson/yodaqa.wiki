@@ -269,12 +269,12 @@ this soon, though.
 
 **master**:
 
-	moviesF-test  26ca387 2016-01-05 Mbprop.txt: Retrain ... 271/357/435 62.3%/82.1% mrr 0.687 avgtime 1087.737
-	moviesF-test u26ca387 2016-01-05 Mbprop.txt: Retrain ... 260/374/435 59.8%/86.0% mrr 0.673 avgtime 878.741
-	moviesF-test v26ca387 2016-01-05 Mbprop.txt: Retrain ... 273/357/435 62.8%/82.1% mrr 0.691 avgtime 1011.634
-	moviesF-trai  26ca387 2016-01-05 Mbprop.txt: Retrain ... 866/996/1150 75.3%/86.6% mrr 0.798 avgtime 3534.727
-	moviesF-trai u26ca387 2016-01-05 Mbprop.txt: Retrain ... 775/1023/1150 67.4%/89.0% mrr 0.737 avgtime 2805.718
-	moviesF-trai v26ca387 2016-01-05 Mbprop.txt: Retrain ... 825/996/1150 71.7%/86.6% mrr 0.774 avgtime 3277.016
+	moviesF-test  88bb307 2016-01-12 StructuredPrimarySea... 281/361/435 64.6%/83.0% mrr 0.700 avgtime 1266.148
+	moviesF-test u88bb307 2016-01-12 StructuredPrimarySea... 265/374/435 60.9%/86.0% mrr 0.678 avgtime 1060.979
+	moviesF-test v88bb307 2016-01-12 StructuredPrimarySea... 271/361/435 62.3%/83.0% mrr 0.690 avgtime 1187.615
+	moviesF-trai  88bb307 2016-01-12 StructuredPrimarySea... 869/994/1150 75.6%/86.4% mrr 0.799 avgtime 5482.466
+	moviesF-trai u88bb307 2016-01-12 StructuredPrimarySea... 774/1023/1150 67.3%/89.0% mrr 0.739 avgtime 4764.607
+	moviesF-trai v88bb307 2016-01-12 StructuredPrimarySea... 832/994/1150 72.3%/86.4% mrr 0.777 avgtime 5221.205
 
 **v1.5** --- moviesE APR **86.5%**, MRR **0.690**; moviesD APR **83.8%**, MRR **0.603**:
 
@@ -611,6 +611,29 @@ New model:
 	large2180-tr  2e40239 2016-01-11 movies[CDE] -> movie... 742/928/1479 50.2%/62.7% mrr 0.554 avgtime 16916.617
 	large2180-tr u2e40239 2016-01-11 movies[CDE] -> movie... 460/1071/1479 31.1%/72.4% mrr 0.391 avgtime 13126.313
 	large2180-tr v2e40239 2016-01-11 movies[CDE] -> movie... 598/928/1479 40.4%/62.7% mrr 0.481 avgtime 14068.439
+
+**Merged**
+
+
+### LAT by compound property bugfix
+
+Baseline:
+
+	moviesF-test  26ca387 2016-01-05 Mbprop.txt: Retrain ... 271/357/435 62.3%/82.1% mrr 0.687 avgtime 1087.737
+	moviesF-test u26ca387 2016-01-05 Mbprop.txt: Retrain ... 260/374/435 59.8%/86.0% mrr 0.673 avgtime 878.741
+	moviesF-test v26ca387 2016-01-05 Mbprop.txt: Retrain ... 273/357/435 62.8%/82.1% mrr 0.691 avgtime 1011.634
+	moviesF-trai  26ca387 2016-01-05 Mbprop.txt: Retrain ... 866/996/1150 75.3%/86.6% mrr 0.798 avgtime 3534.727
+	moviesF-trai u26ca387 2016-01-05 Mbprop.txt: Retrain ... 775/1023/1150 67.4%/89.0% mrr 0.737 avgtime 2805.718
+	moviesF-trai v26ca387 2016-01-05 Mbprop.txt: Retrain ... 825/996/1150 71.7%/86.6% mrr 0.774 avgtime 3277.016
+
+Just the piece after colon:
+
+	moviesF-test  88bb307 2016-01-12 StructuredPrimarySea... 281/361/435 64.6%/83.0% mrr 0.700 avgtime 1266.148
+	moviesF-test u88bb307 2016-01-12 StructuredPrimarySea... 265/374/435 60.9%/86.0% mrr 0.678 avgtime 1060.979
+	moviesF-test v88bb307 2016-01-12 StructuredPrimarySea... 271/361/435 62.3%/83.0% mrr 0.690 avgtime 1187.615
+	moviesF-trai  88bb307 2016-01-12 StructuredPrimarySea... 869/994/1150 75.6%/86.4% mrr 0.799 avgtime 5482.466
+	moviesF-trai u88bb307 2016-01-12 StructuredPrimarySea... 774/1023/1150 67.3%/89.0% mrr 0.739 avgtime 4764.607
+	moviesF-trai v88bb307 2016-01-12 StructuredPrimarySea... 832/994/1150 72.3%/86.4% mrr 0.777 avgtime 5221.205
 
 **Merged**
 
