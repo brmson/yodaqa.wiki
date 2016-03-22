@@ -90,14 +90,20 @@ Baselines
 
 We use the **master** branch to measure TREC-based QA.
 
-**master**:
+**v1.6** --- curated v2(!) APR **81.2%**, MRR **36.5**; large2470 APR **83.0%**, MRR **0.473**; large2180 APR **75.4%**, MRR **0.395**:
 
-	large2180-te  2e40239 2016-01-11 movies[CDE] -> movie... 227/429/694 32.7%/61.8% mrr 0.404 avgtime 9942.451
-	large2180-te u2e40239 2016-01-11 movies[CDE] -> movie... 228/523/694 32.9%/75.4% mrr 0.401 avgtime 8717.903
-	large2180-te v2e40239 2016-01-11 movies[CDE] -> movie... 223/429/694 32.1%/61.8% mrr 0.397 avgtime 9020.591
-	large2180-tr  2e40239 2016-01-11 movies[CDE] -> movie... 742/928/1479 50.2%/62.7% mrr 0.554 avgtime 16916.617
-	large2180-tr u2e40239 2016-01-11 movies[CDE] -> movie... 460/1071/1479 31.1%/72.4% mrr 0.391 avgtime 13126.313
-	large2180-tr v2e40239 2016-01-11 movies[CDE] -> movie... 598/928/1479 40.4%/62.7% mrr 0.481 avgtime 14068.439
+	large2470-te  36fcfa0 2016-02-28 data/eval/large2470*... 317/545/766 41.4%/71.1% mrr 0.498 avgtime 5670.130
+	large2470-te u36fcfa0 2016-02-28 data/eval/large2470*... 296/636/766 38.6%/83.0% mrr 0.473 avgtime 4522.831
+	large2470-te v36fcfa0 2016-02-28 data/eval/large2470*... 305/545/766 39.8%/71.1% mrr 0.488 avgtime 4833.464
+	large2470-tr  36fcfa0 2016-02-28 data/eval/large2470*... 963/1228/1704 56.5%/72.1% mrr 0.627 avgtime 16620.185
+	large2470-tr u36fcfa0 2016-02-28 data/eval/large2470*... 668/1383/1704 39.2%/81.2% mrr 0.480 avgtime 13713.557
+	large2470-tr v36fcfa0 2016-02-28 data/eval/large2470*... 826/1228/1704 48.5%/72.1% mrr 0.568 avgtime 14780.889
+	large2180-te  f7d72fa 2016-02-27 AnswerScoreDecisionF... 238/434/694 34.3%/62.5% mrr 0.412 avgtime 5494.607
+	large2180-te uf7d72fa 2016-02-27 AnswerScoreDecisionF... 217/523/694 31.3%/75.4% mrr 0.395 avgtime 4423.663
+	large2180-te vf7d72fa 2016-02-27 AnswerScoreDecisionF... 225/434/694 32.4%/62.5% mrr 0.401 avgtime 4725.367
+	curated-test  45e6eed 2016-02-27 data/eval/curated: A... 178/299/430 41.4%/69.5% mrr 0.487 avgtime 3568.611
+	curated-test u45e6eed 2016-02-27 data/eval/curated: A... 157/349/430 36.5%/81.2% mrr 0.452 avgtime 2830.443
+	curated-test v45e6eed 2016-02-27 data/eval/curated: A... 171/299/430 39.8%/69.5% mrr 0.481 avgtime 3035.325
 
 **v1.5** --- curated APR **77.0%**, MRR **0.408**; large2180 APR **74.9%**, MRR **0.383**:
 
@@ -196,7 +202,16 @@ We don't do day-to-day development on this baseline, but this section
 records performance evolution on the Bing-enabled version running at
 http://live.ailao.eu/.
 
-Master:
+Current version (v1.6):
+
+	large2470-te  37309c8 2016-03-01 Merge branch 'master... 359/599/766 46.9%/78.2% mrr 0.558 avgtime 15024.982
+	large2470-te u37309c8 2016-03-01 Merge branch 'master... 329/673/766 43.0%/87.9% mrr 0.522 avgtime 11167.556
+	large2470-te v37309c8 2016-03-01 Merge branch 'master... 349/599/766 45.6%/78.2% mrr 0.546 avgtime 11389.205
+	large2470-tr  37309c8 2016-03-01 Merge branch 'master... 1051/1317/1704 61.7%/77.3% mrr 0.680 avgtime 26346.896
+	large2470-tr u37309c8 2016-03-01 Merge branch 'master... 703/1466/1704 41.3%/86.0% mrr 0.510 avgtime 17176.143
+	large2470-tr v37309c8 2016-03-01 Merge branch 'master... 913/1317/1704 53.6%/77.3% mrr 0.621 avgtime 17987.875
+
+Older versions:
 
 	large2180-te  c5d1968 2015-12-12 Merge branch 'master... 258/468/694 37.2%/67.4% mrr 0.451 avgtime 7940.420
 	large2180-te uc5d1968 2015-12-12 Merge branch 'master... 247/552/694 35.6%/79.5% mrr 0.439 avgtime 7550.901
@@ -205,7 +220,7 @@ Master:
 	large2180-tr uc5d1968 2015-12-12 Merge branch 'master... 479/1123/1479 32.4%/75.9% mrr 0.407 avgtime 14909.452
 	large2180-tr vc5d1968 2015-12-12 Merge branch 'master... 633/967/1479 42.8%/65.4% mrr 0.510 avgtime 15795.383
 
-Current version (v1.4):
+v1.4:
 
 	large2180-te  6a040cb 2015-11-10 Merge remote-trackin... 255/470/694 36.7%/67.7% mrr 0.447 avgtime 8150.822
 	large2180-te u6a040cb 2015-11-10 Merge remote-trackin... 242/553/694 34.9%/79.7% mrr 0.439 avgtime 7758.923
@@ -213,8 +228,6 @@ Current version (v1.4):
 	large2180-tr  6a040cb 2015-11-10 Merge remote-trackin... 766/981/1479 51.8%/66.3% mrr 0.579 avgtime 16448.392
 	large2180-tr u6a040cb 2015-11-10 Merge remote-trackin... 467/1131/1479 31.6%/76.5% mrr 0.409 avgtime 15269.455
 	large2180-tr v6a040cb 2015-11-10 Merge remote-trackin... 635/981/1479 42.9%/66.3% mrr 0.514 avgtime 16181.728
-
-A bit later version:
 
 	large2180-te  35a4484 2015-10-16 Merge branch 'master... 260/469/694 37.5%/67.6% mrr 0.454 avgtime 11034.758
 	large2180-te u35a4484 2015-10-16 Merge branch 'master... 227/558/694 32.7%/80.4% mrr 0.422 avgtime 10687.774
@@ -267,7 +280,7 @@ or benchmark instructions yet --- for simplicity to keep the common
 approach for both TREC and WQ based scenarios.  We'll probably drop
 this soon, though.
 
-**master**:
+**v1.6** --- moviesF APR **86.0%**, MRR **0.678**:
 
 	moviesF-test  88bb307 2016-01-12 StructuredPrimarySea... 281/361/435 64.6%/83.0% mrr 0.700 avgtime 1266.148
 	moviesF-test u88bb307 2016-01-12 StructuredPrimarySea... 265/374/435 60.9%/86.0% mrr 0.678 avgtime 1060.979
@@ -276,7 +289,7 @@ this soon, though.
 	moviesF-trai u88bb307 2016-01-12 StructuredPrimarySea... 774/1023/1150 67.3%/89.0% mrr 0.739 avgtime 4764.607
 	moviesF-trai v88bb307 2016-01-12 StructuredPrimarySea... 832/994/1150 72.3%/86.4% mrr 0.777 avgtime 5221.205
 
-**v1.5** --- moviesE APR **86.5%**, MRR **0.690**; moviesD APR **83.8%**, MRR **0.603**:
+**v1.5** --- moviesF APR **86.4%**, MRR **0.685**; moviesD APR **83.8%**, MRR **0.603**:
 
 	moviesD-test  7e6767d 2015-12-10 AnswerScoreDecisionF... 134/202/260 51.5%/77.7% mrr 0.595 avgtime 694.315
 	moviesD-test u7e6767d 2015-12-10 AnswerScoreDecisionF... 135/218/260 51.9%/83.8% mrr 0.603 avgtime 582.854
@@ -528,114 +541,6 @@ concepts).
 
 (work in progress - this is actually a slowdown, while the goal was performance
 speedup)
-
-
-### Re-enabling Solr-based AnswerEvidencing
-
-Baseline:
-
-	large2180-te  69ecf84 2015-12-11 data/eval/large2180*... 213/426/694 30.7%/61.4% mrr 0.389 avgtime 7298.222
-	large2180-te u69ecf84 2015-12-11 data/eval/large2180*... 212/520/694 30.5%/74.9% mrr 0.383 avgtime 6918.574
-	large2180-te v69ecf84 2015-12-11 data/eval/large2180*... 211/426/694 30.4%/61.4% mrr 0.386 avgtime 7201.032
-	large2180-tr  69ecf84 2015-12-11 data/eval/large2180*... 715/917/1479 48.3%/62.0% mrr 0.540 avgtime 14670.285
-	large2180-tr u69ecf84 2015-12-11 data/eval/large2180*... 449/1074/1479 30.4%/72.6% mrr 0.386 avgtime 13554.080
-	large2180-tr v69ecf84 2015-12-11 data/eval/large2180*... 592/917/1479 40.0%/62.0% mrr 0.478 avgtime 14405.263
-
-Reenabling the AnswerTopMarker + SolrHitsCounter (now that we have a better
-scoring model and train on large2180):
-
-	large2180-te  ff978d3 2015-12-19 AnswerEvidencingAE: ... 222/430/694 32.0%/62.0% mrr 0.399 avgtime 5614.054
-	large2180-te uff978d3 2015-12-19 AnswerEvidencingAE: ... 218/523/694 31.4%/75.4% mrr 0.391 avgtime 4517.436
-	large2180-te vff978d3 2015-12-19 AnswerEvidencingAE: ... 206/430/694 29.7%/62.0% mrr 0.383 avgtime 4817.015
-	large2180-tr  ff978d3 2015-12-19 AnswerEvidencingAE: ... 757/915/1479 51.2%/61.9% mrr 0.555 avgtime 12855.026
-	large2180-tr uff978d3 2015-12-19 AnswerEvidencingAE: ... 461/1074/1479 31.2%/72.6% mrr 0.389 avgtime 10284.209
-	large2180-tr vff978d3 2015-12-19 AnswerEvidencingAE: ... 591/915/1479 40.0%/61.9% mrr 0.476 avgtime 11194.545
-
-**Merged** - but we'll disable this in d/movies, of course
-
-
-### Transition moviesE->moviesF
-
-Hypothesis - should be minimal change.
-
-v1.5 baseline --- not sure why different from reference v1.5 performance?
-
-	moviesE-test  7e6767d 2015-12-10 AnswerScoreDecisionF... 275/353/431 63.8%/81.9% mrr 0.696 avgtime 1526.400
-	moviesE-test u7e6767d 2015-12-10 AnswerScoreDecisionF... 267/370/431 61.9%/85.8% mrr 0.684 avgtime 1352.604
-	moviesE-test v7e6767d 2015-12-10 AnswerScoreDecisionF... 273/353/431 63.3%/81.9% mrr 0.694 avgtime 1459.361
-	moviesE-trai  7e6767d 2015-12-10 AnswerScoreDecisionF... 858/985/1140 75.3%/86.4% mrr 0.797 avgtime 4425.944
-	moviesE-trai u7e6767d 2015-12-10 AnswerScoreDecisionF... 763/1009/1140 66.9%/88.5% mrr 0.733 avgtime 3840.274
-	moviesE-trai v7e6767d 2015-12-10 AnswerScoreDecisionF... 810/985/1140 71.1%/86.4% mrr 0.769 avgtime 4210.753
-
-Concept classifier retrained with updated moviesE concept linking gold standard (other stuff not retrained):
-
-	moviesE-test  8e48ae8 2015-12-31 fixbug in escaping i... 266/356/431 61.7%/82.6% mrr 0.682 avgtime 1461.927
-	moviesE-test u8e48ae8 2015-12-31 fixbug in escaping i... 264/370/431 61.3%/85.8% mrr 0.678 avgtime 1288.620
-	moviesE-test v8e48ae8 2015-12-31 fixbug in escaping i... 267/356/431 61.9%/82.6% mrr 0.684 avgtime 1394.183
-	moviesE-trai  8e48ae8 2015-12-31 fixbug in escaping i... 859/983/1140 75.4%/86.2% mrr 0.799 avgtime 5508.779
-	moviesE-trai u8e48ae8 2015-12-31 fixbug in escaping i... 750/1011/1140 65.8%/88.7% mrr 0.728 avgtime 4926.112
-	moviesE-trai v8e48ae8 2015-12-31 fixbug in escaping i... 811/983/1140 71.1%/86.2% mrr 0.769 avgtime 5294.267
-
-moviesF with v1.5 baseline (trained on moviesE):
-
-	moviesF-test  7e6767d 2015-12-10 AnswerScoreDecisionF... 272/357/435 62.5%/82.1% mrr 0.687 avgtime 1114.250
-	moviesF-test u7e6767d 2015-12-10 AnswerScoreDecisionF... 269/376/435 61.8%/86.4% mrr 0.685 avgtime 902.714
-	moviesF-test v7e6767d 2015-12-10 AnswerScoreDecisionF... 272/357/435 62.5%/82.1% mrr 0.688 avgtime 1038.073
-
-moviesF with *everything* retrained:
-
-	moviesF-test  26ca387 2016-01-05 Mbprop.txt: Retrain ... 271/357/435 62.3%/82.1% mrr 0.687 avgtime 1087.737
-	moviesF-test u26ca387 2016-01-05 Mbprop.txt: Retrain ... 260/374/435 59.8%/86.0% mrr 0.673 avgtime 878.741
-	moviesF-test v26ca387 2016-01-05 Mbprop.txt: Retrain ... 273/357/435 62.8%/82.1% mrr 0.691 avgtime 1011.634
-	moviesF-trai  26ca387 2016-01-05 Mbprop.txt: Retrain ... 866/996/1150 75.3%/86.6% mrr 0.798 avgtime 3534.727
-	moviesF-trai u26ca387 2016-01-05 Mbprop.txt: Retrain ... 775/1023/1150 67.4%/89.0% mrr 0.737 avgtime 2805.718
-	moviesF-trai v26ca387 2016-01-05 Mbprop.txt: Retrain ... 825/996/1150 71.7%/86.6% mrr 0.774 avgtime 3277.016
-
-A little more suspectible to overfitting maybe, but nothing to sweat about,
-the difference is apparently just noise.
-
-Master sanity check - baseline:
-
-	large2180-te  ff978d3 2015-12-19 AnswerEvidencingAE: ... 222/430/694 32.0%/62.0% mrr 0.399 avgtime 5614.054
-	large2180-te uff978d3 2015-12-19 AnswerEvidencingAE: ... 218/523/694 31.4%/75.4% mrr 0.391 avgtime 4517.436
-	large2180-te vff978d3 2015-12-19 AnswerEvidencingAE: ... 206/430/694 29.7%/62.0% mrr 0.383 avgtime 4817.015
-	large2180-tr  ff978d3 2015-12-19 AnswerEvidencingAE: ... 757/915/1479 51.2%/61.9% mrr 0.555 avgtime 12855.026
-	large2180-tr uff978d3 2015-12-19 AnswerEvidencingAE: ... 461/1074/1479 31.2%/72.6% mrr 0.389 avgtime 10284.209
-	large2180-tr vff978d3 2015-12-19 AnswerEvidencingAE: ... 591/915/1479 40.0%/61.9% mrr 0.476 avgtime 11194.545
-
-New model:
-
-	large2180-te  2e40239 2016-01-11 movies[CDE] -> movie... 227/429/694 32.7%/61.8% mrr 0.404 avgtime 9942.451
-	large2180-te u2e40239 2016-01-11 movies[CDE] -> movie... 228/523/694 32.9%/75.4% mrr 0.401 avgtime 8717.903
-	large2180-te v2e40239 2016-01-11 movies[CDE] -> movie... 223/429/694 32.1%/61.8% mrr 0.397 avgtime 9020.591
-	large2180-tr  2e40239 2016-01-11 movies[CDE] -> movie... 742/928/1479 50.2%/62.7% mrr 0.554 avgtime 16916.617
-	large2180-tr u2e40239 2016-01-11 movies[CDE] -> movie... 460/1071/1479 31.1%/72.4% mrr 0.391 avgtime 13126.313
-	large2180-tr v2e40239 2016-01-11 movies[CDE] -> movie... 598/928/1479 40.4%/62.7% mrr 0.481 avgtime 14068.439
-
-**Merged**
-
-
-### LAT by compound property bugfix
-
-Baseline:
-
-	moviesF-test  26ca387 2016-01-05 Mbprop.txt: Retrain ... 271/357/435 62.3%/82.1% mrr 0.687 avgtime 1087.737
-	moviesF-test u26ca387 2016-01-05 Mbprop.txt: Retrain ... 260/374/435 59.8%/86.0% mrr 0.673 avgtime 878.741
-	moviesF-test v26ca387 2016-01-05 Mbprop.txt: Retrain ... 273/357/435 62.8%/82.1% mrr 0.691 avgtime 1011.634
-	moviesF-trai  26ca387 2016-01-05 Mbprop.txt: Retrain ... 866/996/1150 75.3%/86.6% mrr 0.798 avgtime 3534.727
-	moviesF-trai u26ca387 2016-01-05 Mbprop.txt: Retrain ... 775/1023/1150 67.4%/89.0% mrr 0.737 avgtime 2805.718
-	moviesF-trai v26ca387 2016-01-05 Mbprop.txt: Retrain ... 825/996/1150 71.7%/86.6% mrr 0.774 avgtime 3277.016
-
-Just the piece after colon:
-
-	moviesF-test  88bb307 2016-01-12 StructuredPrimarySea... 281/361/435 64.6%/83.0% mrr 0.700 avgtime 1266.148
-	moviesF-test u88bb307 2016-01-12 StructuredPrimarySea... 265/374/435 60.9%/86.0% mrr 0.678 avgtime 1060.979
-	moviesF-test v88bb307 2016-01-12 StructuredPrimarySea... 271/361/435 62.3%/83.0% mrr 0.690 avgtime 1187.615
-	moviesF-trai  88bb307 2016-01-12 StructuredPrimarySea... 869/994/1150 75.6%/86.4% mrr 0.799 avgtime 5482.466
-	moviesF-trai u88bb307 2016-01-12 StructuredPrimarySea... 774/1023/1150 67.3%/89.0% mrr 0.739 avgtime 4764.607
-	moviesF-trai v88bb307 2016-01-12 StructuredPrimarySea... 832/994/1150 72.3%/86.4% mrr 0.777 avgtime 5221.205
-
-**Merged**
 
 
 Hold-out Experiments
