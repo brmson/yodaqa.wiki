@@ -90,7 +90,7 @@ Baselines
 
 We use the **master** branch to measure TREC-based QA.
 
-**v1.6** --- curated v2(!) APR **81.2%**, MRR **36.5**; large2470 APR **83.0%**, MRR **0.473**; large2180 APR **75.4%**, MRR **0.395**:
+**v1.6** --- curated v2(!) APR **81.2%**, MRR **0.452**; large2470 APR **83.0%**, MRR **0.473**; large2180 APR **75.4%**, MRR **0.395**:
 
 	large2470-te  36fcfa0 2016-02-28 data/eval/large2470*... 317/545/766 41.4%/71.1% mrr 0.498 avgtime 5670.130
 	large2470-te u36fcfa0 2016-02-28 data/eval/large2470*... 296/636/766 38.6%/83.0% mrr 0.473 avgtime 4522.831
@@ -98,14 +98,21 @@ We use the **master** branch to measure TREC-based QA.
 	large2470-tr  36fcfa0 2016-02-28 data/eval/large2470*... 963/1228/1704 56.5%/72.1% mrr 0.627 avgtime 16620.185
 	large2470-tr u36fcfa0 2016-02-28 data/eval/large2470*... 668/1383/1704 39.2%/81.2% mrr 0.480 avgtime 13713.557
 	large2470-tr v36fcfa0 2016-02-28 data/eval/large2470*... 826/1228/1704 48.5%/72.1% mrr 0.568 avgtime 14780.889
-	large2180-te  f7d72fa 2016-02-27 AnswerScoreDecisionF... 238/434/694 34.3%/62.5% mrr 0.412 avgtime 5494.607
+	large2180-te  f7d72fa 2016-02-27 AnswerScoreDecisionF... 238/434/694 34.3%/62.5% mrr 0.412 avgtime 5494.607 (trained on large2470)
 	large2180-te uf7d72fa 2016-02-27 AnswerScoreDecisionF... 217/523/694 31.3%/75.4% mrr 0.395 avgtime 4423.663
 	large2180-te vf7d72fa 2016-02-27 AnswerScoreDecisionF... 225/434/694 32.4%/62.5% mrr 0.401 avgtime 4725.367
-	curated-test  45e6eed 2016-02-27 data/eval/curated: A... 178/299/430 41.4%/69.5% mrr 0.487 avgtime 3568.611
+	curated-test  45e6eed 2016-02-27 data/eval/curated: A... 178/299/430 41.4%/69.5% mrr 0.487 avgtime 3568.611 (trained on large2470)
 	curated-test u45e6eed 2016-02-27 data/eval/curated: A... 157/349/430 36.5%/81.2% mrr 0.452 avgtime 2830.443
 	curated-test v45e6eed 2016-02-27 data/eval/curated: A... 171/299/430 39.8%/69.5% mrr 0.481 avgtime 3035.325
 
-**v1.5** --- curated APR **77.0%**, MRR **0.408**; large2180 APR **74.9%**, MRR **0.383**:
+	curated-test  5ffddf9 2016-04-01 AnswerFV +originPsgB... 158/296/430 36.7%/68.8% mrr 0.456 avgtime 8127.067
+	curated-test u5ffddf9 2016-04-01 AnswerFV +originPsgB... 156/348/430 36.3%/80.9% mrr 0.449 avgtime 5806.669
+	curated-test v5ffddf9 2016-04-01 AnswerFV +originPsgB... 157/296/430 36.5%/68.8% mrr 0.455 avgtime 5918.403
+	curated-trai  5ffddf9 2016-04-01 AnswerFV +originPsgB... 321/328/430 74.7%/76.3% mrr 0.754 avgtime 14838.503
+	curated-trai u5ffddf9 2016-04-01 AnswerFV +originPsgB... 186/360/430 43.3%/83.7% mrr 0.529 avgtime 11158.011
+	curated-trai v5ffddf9 2016-04-01 AnswerFV +originPsgB... 274/328/430 63.7%/76.3% mrr 0.692 avgtime 11364.936
+
+**v1.5** --- curated (v1 up to now!) APR **77.0%**, MRR **0.408**; large2180 APR **74.9%**, MRR **0.383**:
 
 	curated-test  ba7c567 2015-12-11 FindReqParse: Fix St... 138/279/430 32.1%/64.9% mrr 0.408 avgtime 4973.198
 	curated-test uba7c567 2015-12-11 FindReqParse: Fix St... 139/331/430 32.3%/77.0% mrr 0.408 avgtime 4719.761
@@ -113,6 +120,7 @@ We use the **master** branch to measure TREC-based QA.
 	curated-trai  ba7c567 2015-12-11 FindReqParse: Fix St... 296/307/430 68.8%/71.4% mrr 0.698 avgtime 5625.474
 	curated-trai uba7c567 2015-12-11 FindReqParse: Fix St... 163/341/430 37.9%/79.3% mrr 0.471 avgtime 5247.320
 	curated-trai vba7c567 2015-12-11 FindReqParse: Fix St... 253/307/430 58.8%/71.4% mrr 0.642 avgtime 5526.486
+
 	large2180-te  69ecf84 2015-12-11 data/eval/large2180*... 213/426/694 30.7%/61.4% mrr 0.389 avgtime 7298.222
 	large2180-te u69ecf84 2015-12-11 data/eval/large2180*... 212/520/694 30.5%/74.9% mrr 0.383 avgtime 6918.574
 	large2180-te v69ecf84 2015-12-11 data/eval/large2180*... 211/426/694 30.4%/61.4% mrr 0.386 avgtime 7201.032
