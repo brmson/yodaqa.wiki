@@ -550,6 +550,28 @@ concepts).
 (work in progress - this is actually a slowdown, while the goal was performance
 speedup)
 
+### Answer Sentence Selection using STS
+
+Based on the attn1511 model.
+
+Baseline:
+
+	curated-test  5ffddf9 2016-04-01 AnswerFV +originPsgB... 158/296/430 36.7%/68.8% mrr 0.456 avgtime 8127.067
+	curated-test u5ffddf9 2016-04-01 AnswerFV +originPsgB... 156/348/430 36.3%/80.9% mrr 0.449 avgtime 5806.669
+	curated-test v5ffddf9 2016-04-01 AnswerFV +originPsgB... 157/296/430 36.5%/68.8% mrr 0.455 avgtime 5918.403
+	curated-trai  5ffddf9 2016-04-01 AnswerFV +originPsgB... 321/328/430 74.7%/76.3% mrr 0.754 avgtime 14838.503
+	curated-trai u5ffddf9 2016-04-01 AnswerFV +originPsgB... 186/360/430 43.3%/83.7% mrr 0.529 avgtime 11158.011
+	curated-trai v5ffddf9 2016-04-01 AnswerFV +originPsgB... 274/328/430 63.7%/76.3% mrr 0.692 avgtime 11364.936
+
+Replacing Simple, raw scores:
+
+	curated-test  31cbd7f 2016-04-01 CandidateGenerator: ... 163/287/430 37.9%/66.7% mrr 0.462 avgtime 6386.322
+	curated-test u31cbd7f 2016-04-01 CandidateGenerator: ... 160/339/430 37.2%/78.8% mrr 0.447 avgtime 5726.030
+	curated-test v31cbd7f 2016-04-01 CandidateGenerator: ... 160/287/430 37.2%/66.7% mrr 0.455 avgtime 5924.471
+	curated-trai  31cbd7f 2016-04-01 CandidateGenerator: ... 314/318/430 73.0%/74.0% mrr 0.734 avgtime 8401.669
+	curated-trai u31cbd7f 2016-04-01 CandidateGenerator: ... 184/349/430 42.8%/81.2% mrr 0.518 avgtime 7591.174
+	curated-trai v31cbd7f 2016-04-01 CandidateGenerator: ... 275/318/430 64.0%/74.0% mrr 0.680 avgtime 7908.613
+
 
 Hold-out Experiments
 --------------------
