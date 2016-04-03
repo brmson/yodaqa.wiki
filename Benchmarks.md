@@ -572,6 +572,25 @@ Replacing Simple, raw scores:
 	curated-trai u31cbd7f 2016-04-01 CandidateGenerator: ... 184/349/430 42.8%/81.2% mrr 0.518 avgtime 7591.174
 	curated-trai v31cbd7f 2016-04-01 CandidateGenerator: ... 275/318/430 64.0%/74.0% mrr 0.680 avgtime 7908.613
 
+...and sigmoid scores:
+
+	curated-test  d511db5 2016-04-02 +AF PassageRR... 150/281/430 34.9%/65.3% mrr 0.434 avgtime 5966.079
+	curated-test ud511db5 2016-04-02 +AF PassageRR... 157/339/430 36.5%/78.8% mrr 0.437 avgtime 5278.153
+	curated-test vd511db5 2016-04-02 +AF PassageRR... 145/281/430 33.7%/65.3% mrr 0.426 avgtime 5481.323
+	curated-trai  d511db5 2016-04-02 +AF PassageRR... 314/316/430 73.0%/73.5% mrr 0.732 avgtime 8287.556
+	curated-trai ud511db5 2016-04-02 +AF PassageRR... 182/349/430 42.3%/81.2% mrr 0.510 avgtime 7423.897
+	curated-trai vd511db5 2016-04-02 +AF PassageRR... 277/316/430 64.4%/73.5% mrr 0.683 avgtime 7754.667
+
+...and merged passages from all sources (top 36):
+
+	curated-test  6b3baee 2016-04-03 Merge branch 'f/pass... 157/299/430 36.5%/69.5% mrr 0.452 avgtime 6703.583
+	curated-test u6b3baee 2016-04-03 Merge branch 'f/pass... 150/351/430 34.9%/81.6% mrr 0.434 avgtime 5851.819
+	curated-test v6b3baee 2016-04-03 Merge branch 'f/pass... 153/299/430 35.6%/69.5% mrr 0.449 avgtime 6113.069
+	curated-trai  6b3baee 2016-04-03 Merge branch 'f/pass... 321/326/430 74.7%/75.8% mrr 0.751 avgtime 7812.992
+	curated-trai u6b3baee 2016-04-03 Merge branch 'f/pass... 185/360/430 43.0%/83.7% mrr 0.526 avgtime 6828.653
+	curated-trai v6b3baee 2016-04-03 Merge branch 'f/pass... 274/326/430 63.7%/75.8% mrr 0.686 avgtime 7218.447
+
+
 
 Hold-out Experiments
 --------------------
