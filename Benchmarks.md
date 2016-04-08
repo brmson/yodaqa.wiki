@@ -572,7 +572,7 @@ Replacing Simple, raw scores:
 	curated-trai u31cbd7f 2016-04-01 CandidateGenerator: ... 184/349/430 42.8%/81.2% mrr 0.518 avgtime 7591.174
 	curated-trai v31cbd7f 2016-04-01 CandidateGenerator: ... 275/318/430 64.0%/74.0% mrr 0.680 avgtime 7908.613
 
-...and sigmoid scores:
+...and sigmoid scores (default from now on):
 
 	curated-test  d511db5 2016-04-02 +AF PassageRR... 150/281/430 34.9%/65.3% mrr 0.434 avgtime 5966.079
 	curated-test ud511db5 2016-04-02 +AF PassageRR... 157/339/430 36.5%/78.8% mrr 0.437 avgtime 5278.153
@@ -581,7 +581,25 @@ Replacing Simple, raw scores:
 	curated-trai ud511db5 2016-04-02 +AF PassageRR... 182/349/430 42.3%/81.2% mrr 0.510 avgtime 7423.897
 	curated-trai vd511db5 2016-04-02 +AF PassageRR... 277/316/430 64.4%/73.5% mrr 0.683 avgtime 7754.667
 
-...and merged passages from all sources (top 36):
+MRR +0.1 (transfer learning based model) in sts:
+
+	curated-test  acbee3d 2016-04-04 data/sts/: Switch fr... 144/267/430 33.5%/62.1% mrr 0.416 avgtime 5216.086
+	curated-test uacbee3d 2016-04-04 data/sts/: Switch fr... 141/326/430 32.8%/75.8% mrr 0.409 avgtime 4400.990
+	curated-test vacbee3d 2016-04-04 data/sts/: Switch fr... 143/267/430 33.3%/62.1% mrr 0.415 avgtime 4600.891
+	curated-trai  acbee3d 2016-04-04 data/sts/: Switch fr... 310/312/430 72.1%/72.6% mrr 0.723 avgtime 6712.507
+	curated-trai uacbee3d 2016-04-04 data/sts/: Switch fr... 176/343/430 40.9%/79.8% mrr 0.499 avgtime 5365.896
+	curated-trai vacbee3d 2016-04-04 data/sts/: Switch fr... 274/312/430 63.7%/72.6% mrr 0.674 avgtime 5688.107
+
+BM25 in sts:
+
+	curated-test  803d377 2016-04-08 data/sts: Switch to ... 164/285/430 38.1%/66.3% mrr 0.466 avgtime 4270.254
+	curated-test u803d377 2016-04-08 data/sts: Switch to ... 159/336/430 37.0%/78.1% mrr 0.447 avgtime 3537.001
+	curated-test v803d377 2016-04-08 data/sts: Switch to ... 159/285/430 37.0%/66.3% mrr 0.458 avgtime 3739.071
+	curated-trai  803d377 2016-04-08 data/sts: Switch to ... 315/317/430 73.3%/73.7% mrr 0.734 avgtime 4745.415
+	curated-trai u803d377 2016-04-08 data/sts: Switch to ... 181/352/430 42.1%/81.9% mrr 0.521 avgtime 3752.468
+	curated-trai v803d377 2016-04-08 data/sts: Switch to ... 275/317/430 64.0%/73.7% mrr 0.682 avgtime 4069.240
+
+Merged passages from all sources (top 36):
 
 	curated-test  6b3baee 2016-04-03 Merge branch 'f/pass... 157/299/430 36.5%/69.5% mrr 0.452 avgtime 6703.583
 	curated-test u6b3baee 2016-04-03 Merge branch 'f/pass... 150/351/430 34.9%/81.6% mrr 0.434 avgtime 5851.819
@@ -589,6 +607,15 @@ Replacing Simple, raw scores:
 	curated-trai  6b3baee 2016-04-03 Merge branch 'f/pass... 321/326/430 74.7%/75.8% mrr 0.751 avgtime 7812.992
 	curated-trai u6b3baee 2016-04-03 Merge branch 'f/pass... 185/360/430 43.0%/83.7% mrr 0.526 avgtime 6828.653
 	curated-trai v6b3baee 2016-04-03 Merge branch 'f/pass... 274/326/430 63.7%/75.8% mrr 0.686 avgtime 7218.447
+
+Merged passages, MRR +0.1 (transfer learning based model) in sts:
+
+	curated-test  6589ed0 2016-04-04 data/sts/: Switch fr... 165/276/430 38.4%/64.2% mrr 0.455 avgtime 4998.423
+	curated-test u6589ed0 2016-04-04 data/sts/: Switch fr... 155/337/430 36.0%/78.4% mrr 0.436 avgtime 4190.877
+	curated-test v6589ed0 2016-04-04 data/sts/: Switch fr... 159/276/430 37.0%/64.2% mrr 0.452 avgtime 4433.142
+	curated-trai  6589ed0 2016-04-04 data/sts/: Switch fr... 314/318/430 73.0%/74.0% mrr 0.735 avgtime 6167.510
+	curated-trai u6589ed0 2016-04-04 data/sts/: Switch fr... 198/349/430 46.0%/81.2% mrr 0.533 avgtime 5209.310
+	curated-trai v6589ed0 2016-04-04 data/sts/: Switch fr... 274/318/430 63.7%/74.0% mrr 0.681 avgtime 5578.838
 
 
 
