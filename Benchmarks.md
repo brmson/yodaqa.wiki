@@ -521,6 +521,56 @@ Retrained based on v1.5 master and fixed locale issues:
 	moviesD-trai uc2969e9 2015-12-17 Merge branch 'fbpath... 326/525/624 52.2%/84.1% mrr 0.617 avgtime 2193.123
 	moviesD-trai vc2969e9 2015-12-17 Merge branch 'fbpath... 388/510/624 62.2%/81.7% mrr 0.696 avgtime 2441.263
 
+#### Explorative FBpath - RNN scoring
+
+Scoring freebase path using recurent neural network. Scored full path instead of single property separately. Path representation: property labels joined using '#' symbol. 
+
+Model: anssel-rnn-4ed6120cf26d1a50, without apriori:
+
+	moviesD-test  8873002 2016-04-04 Send questions and p... 138/208/260 53.1%/80.0% mrr 0.599 avgtime 2252.302
+	moviesD-test u8873002 2016-04-04 Send questions and p... 125/219/260 48.1%/84.2% mrr 0.575 avgtime 2140.293
+	moviesD-test v8873002 2016-04-04 Send questions and p... 132/208/260 50.8%/80.0% mrr 0.588 avgtime 2210.604
+	moviesD-trai  8873002 2016-04-04 Send questions and p... 445/519/624 71.3%/83.2% mrr 0.764 avgtime 6037.148
+	moviesD-trai u8873002 2016-04-04 Send questions and p... 336/533/624 53.8%/85.4% mrr 0.636 avgtime 5679.596
+	moviesD-trai v8873002 2016-04-04 Send questions and p... 390/519/624 62.5%/83.2% mrr 0.704 avgtime 5910.183
+
+	wq-test-ovt-  19e6b71 2016-04-04 Send questions and p... 736/1382/2032 36.2%/68.0% mrr 0.449 avgtime 12566.977
+	wq-test-ovt- u19e6b71 2016-04-04 Send questions and p... 649/1500/2032 31.9%/73.8% mrr 0.414 avgtime 12121.319
+	wq-test-ovt- v19e6b71 2016-04-04 Send questions and p... 701/1382/2032 34.5%/68.0% mrr 0.436 avgtime 12444.624
+	wq-train-ovt  19e6b71 2016-04-04 Send questions and p... 1637/2680/3778 43.3%/70.9% mrr 0.524 avgtime 24967.739
+	wq-train-ovt u19e6b71 2016-04-04 Send questions and p... 1346/2878/3778 35.6%/76.2% mrr 0.453 avgtime 23614.558
+	wq-train-ovt v19e6b71 2016-04-04 Send questions and p... 1530/2680/3778 40.5%/70.9% mrr 0.497 avgtime 24604.205
+
+	moviesF-test  c14d0b9 2016-04-04 Dummy commit for con... 250/362/435 57.5%/83.2% mrr 0.655 avgtime 2208.916
+	moviesF-test uc14d0b9 2016-04-04 Dummy commit for con... 244/386/435 56.1%/88.7% mrr 0.638 avgtime 2090.540
+	moviesF-test vc14d0b9 2016-04-04 Dummy commit for con... 251/362/435 57.7%/83.2% mrr 0.655 avgtime 2170.652
+	moviesF-trai  c14d0b9 2016-04-04 Dummy commit for con... 798/981/1150 69.4%/85.3% mrr 0.755 avgtime 6037.362
+	moviesF-trai uc14d0b9 2016-04-04 Dummy commit for con... 679/1033/1150 59.0%/89.8% mrr 0.672 avgtime 5595.132
+	moviesF-trai vc14d0b9 2016-04-04 Dummy commit for con... 758/981/1150 65.9%/85.3% mrr 0.726 avgtime 5905.740
+
+Model: anssel-rnn-4ed6120cf26d1a50, including apriori:
+
+	moviesD-test  30b6f3f 2016-04-07 Added apriori paths... 136/209/260 52.3%/80.4% mrr 0.610 avgtime 2347.566
+	moviesD-test u30b6f3f 2016-04-07 Added apriori paths... 129/221/260 49.6%/85.0% mrr 0.594 avgtime 2225.090
+	moviesD-test v30b6f3f 2016-04-07 Added apriori paths... 136/209/260 52.3%/80.4% mrr 0.613 avgtime 2303.449
+	moviesD-trai  30b6f3f 2016-04-07 Added apriori paths... 454/528/624 72.8%/84.6% mrr 0.779 avgtime 4722.102
+	moviesD-trai u30b6f3f 2016-04-07 Added apriori paths... 349/543/624 55.9%/87.0% mrr 0.652 avgtime 4361.742
+	moviesD-trai v30b6f3f 2016-04-07 Added apriori paths... 402/528/624 64.4%/84.6% mrr 0.723 avgtime 4598.365
+
+	moviesF-test  5fac8e3 2016-04-07 Added a priori fbpat... 272/364/435 62.5%/83.7% mrr 0.693 avgtime 2268.621
+	moviesF-test u5fac8e3 2016-04-07 Added a priori fbpat... 263/390/435 60.5%/89.7% mrr 0.677 avgtime 2118.615
+	moviesF-test v5fac8e3 2016-04-07 Added a priori fbpat... 264/364/435 60.7%/83.7% mrr 0.683 avgtime 2224.328
+	moviesF-trai  5fac8e3 2016-04-07 Added a priori fbpat... 856/1011/1150 74.4%/87.9% mrr 0.796 avgtime 6209.810
+	moviesF-trai u5fac8e3 2016-04-07 Added a priori fbpat... 721/1050/1150 62.7%/91.3% mrr 0.712 avgtime 5744.865
+	moviesF-trai v5fac8e3 2016-04-07 Added a priori fbpat... 811/1011/1150 70.5%/87.9% mrr 0.768 avgtime 6078.353
+
+	wq-test-ovt-  5fac8e3 2016-04-07 Added a priori fbpat... 773/1461/2032 38.0%/71.9% mrr 0.479 avgtime 11418.613
+	wq-test-ovt- u5fac8e3 2016-04-07 Added a priori fbpat... 689/1619/2032 33.9%/79.7% mrr 0.444 avgtime 10613.653
+	wq-test-ovt- v5fac8e3 2016-04-07 Added a priori fbpat... 782/1461/2032 38.5%/71.9% mrr 0.478 avgtime 11141.899
+	wq-train-ovt  5fac8e3 2016-04-07 Added a priori fbpat... 1738/2863/3778 46.0%/75.8% mrr 0.558 avgtime 33960.838
+	wq-train-ovt u5fac8e3 2016-04-07 Added a priori fbpat... 1400/3129/3778 37.1%/82.8% mrr 0.481 avgtime 31675.068
+	wq-train-ovt v5fac8e3 2016-04-07 Added a priori fbpat... 1655/2863/3778 43.8%/75.8% mrr 0.538 avgtime 33288.027
+
 
 ### Migrating Freebase from Fuseki to Virtuoso
 
