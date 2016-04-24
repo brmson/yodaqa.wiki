@@ -572,6 +572,15 @@ Model: anssel-rnn-4ed6120cf26d1a50, including apriori:
 	wq-train-ovt v5fac8e3 2016-04-07 Added a priori fbpat... 1655/2863/3778 43.8%/75.8% mrr 0.538 avgtime 33288.027
 
 
+Model: anssel-rnn-4ed6120cf26d1a50, including apriori, neighbourhood exploring using freebase API (new baseline):
+	moviesD-test  01e0961 2016-04-23 Merge branch 'fbpath... 141/211/260 54.2%/81.2% mrr 0.621 avgtime 2016.305
+	moviesD-test u01e0961 2016-04-23 Merge branch 'fbpath... 134/223/260 51.5%/85.8% mrr 0.608 avgtime 1132.468
+	moviesD-test v01e0961 2016-04-23 Merge branch 'fbpath... 140/211/260 53.8%/81.2% mrr 0.621 avgtime 1195.288
+	moviesD-trai  01e0961 2016-04-23 Merge branch 'fbpath... 468/523/624 75.0%/83.8% mrr 0.790 avgtime 4514.283
+	moviesD-trai u01e0961 2016-04-23 Merge branch 'fbpath... 355/541/624 56.9%/86.7% mrr 0.656 avgtime 2210.902
+	moviesD-trai v01e0961 2016-04-23 Merge branch 'fbpath... 407/523/624 65.2%/83.8% mrr 0.723 avgtime 2396.282
+
+
 ### Migrating Freebase from Fuseki to Virtuoso
 
 Baseline:
