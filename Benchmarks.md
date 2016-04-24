@@ -573,6 +573,7 @@ Model: anssel-rnn-4ed6120cf26d1a50, including apriori:
 
 
 Model: anssel-rnn-4ed6120cf26d1a50, including apriori, neighbourhood exploring using freebase API (new baseline):
+
 	moviesD-test  01e0961 2016-04-23 Merge branch 'fbpath... 141/211/260 54.2%/81.2% mrr 0.621 avgtime 2016.305
 	moviesD-test u01e0961 2016-04-23 Merge branch 'fbpath... 134/223/260 51.5%/85.8% mrr 0.608 avgtime 1132.468
 	moviesD-test v01e0961 2016-04-23 Merge branch 'fbpath... 140/211/260 53.8%/81.2% mrr 0.621 avgtime 1195.288
