@@ -1,0 +1,7 @@
+![](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/how-yodaQA-builds-pipeline-page-001.jpg)
+![](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/how-yodaQA-builds-pipeline-page-002.jpg)
+![](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/how-yodaQA-builds-pipeline-page-003.jpg)
+![](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/how-yodaQA-builds-pipeline-page-004.jpg)
+![](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/how-yodaQA-builds-pipeline-page-005.jpg)
+![](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/how-yodaQA-builds-pipeline-page-006.jpg)
+![](https://raw.githubusercontent.com/wiki/vineetk1/yodaqa/how-yodaQA-builds-pipeline-page-007.jpg)
